@@ -5,7 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import { KnowledgeCard, type CardData } from "@/components/knowledge/knowledge-card";
 import { snippet, useSearch } from "@/components/search/use-search";
-import { DifficultyMark, EvidenceMark, TypeMark } from "@/components/ui/marks";
+import { DifficultyMark, EvidenceMark, StatusMark, TypeMark } from "@/components/ui/marks";
 import { catClass } from "@/lib/content/categories";
 import { Icon } from "@/components/shell/icons";
 import { DIFFICULTY_LABEL, EVIDENCE_LABEL, EVIDENCE_ORDER, TYPE_LABEL } from "@/lib/content/labels";
@@ -345,6 +345,7 @@ export function LibraryExplorer({
                       <>
                         <p className="mt-1 max-w-read text-ink-2">{snip ?? d.summary}</p>
                         <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+                          {d.status !== "published" && <StatusMark status={d.status} />}
                           {d.evidence && <EvidenceMark evidence={d.evidence} />}
                           {d.difficulty && <DifficultyMark level={d.difficulty} />}
                         </div>

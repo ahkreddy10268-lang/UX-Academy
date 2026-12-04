@@ -14,10 +14,10 @@
  */
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { DifficultyMark, EvidenceMark } from "@/components/ui/marks";
+import { DifficultyMark, EvidenceMark, StatusMark } from "@/components/ui/marks";
 import { catClass } from "@/lib/content/categories";
 import { TYPE_LABEL } from "@/lib/content/labels";
-import type { Difficulty, EvidenceClass, KnowledgeType } from "@/lib/content/schema";
+import type { ContentStatus, Difficulty, EvidenceClass, KnowledgeType } from "@/lib/content/schema";
 import { BookmarkToggle } from "./bookmark-toggle";
 
 export type CardData = {
@@ -32,6 +32,8 @@ export type CardData = {
   difficulty?: Difficulty;
   evidence?: EvidenceClass;
   planned?: boolean;
+  /** content status; a mark is shown for anything between planned and published (e.g. drafted) */
+  status?: ContentStatus;
   expression?: string;
   hasLab?: boolean;
   hasCalculator?: boolean;
@@ -96,6 +98,7 @@ export function KnowledgeCard({ d, variant, plate, headingLevel = 3 }: { d: Card
 
   const meta = (
     <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-rule pt-3">
+      {d.status && d.status !== "published" && d.status !== "planned" && <StatusMark status={d.status} />}
       {d.evidence && <EvidenceMark evidence={d.evidence} />}
       {d.difficulty && <DifficultyMark level={d.difficulty} />}
       <Features d={d} />

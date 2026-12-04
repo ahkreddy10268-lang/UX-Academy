@@ -44,7 +44,8 @@ export default function LibraryPage() {
   ].sort((a, b) => a.title.localeCompare(b.title, "en", { sensitivity: "base" }));
 
   // Plates are rendered here, on the server, and handed to the client explorer as nodes.
-  const plates = Object.fromEntries(published.map((e) => [e.slug, <ConceptIllustration key={e.slug} slug={e.slug} title={e.title} domain={e.domain} decorative />]));
+  // Every entry gets its plate, as on its own page; non-published entries carry a status mark on the card.
+  const plates = Object.fromEntries(entries.map((e) => [e.slug, <ConceptIllustration key={e.slug} slug={e.slug} title={e.title} domain={e.domain} decorative />]));
 
   const typeCounts = DISCOVERY_TYPES.map((t) => ({
     type: t,

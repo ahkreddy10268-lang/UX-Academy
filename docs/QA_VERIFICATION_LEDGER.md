@@ -982,3 +982,16 @@ Context: original batch (local commit `6b3e2ee`, 2026-11-24) lost with the conta
 | Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 | see commit |
 
 Source limits: SQB-1.
+
+### LIB-1 fix — library plates and status marks for drafted entries (2026-12-04, base `157acfb`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Type-check / lint | `npx tsc --noEmit -p .`; `npx eslint` on the three changed files | Clean | PASS |
+| Check | `npm run check` | 23 files, 649 tests | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| e2e-redesign | `node tests/browser/e2e-redesign.cjs` | **66/66** (first page 24 plates; "Show more" 48 plates); test unchanged | PASS |
+| e2e / atlas / keyboard / colour-studio / devices | site-wide suites | 44/44, 36/36, 45/45, 46/46, 155/155 | PASS |
+| Crawl / a11y | `/library`, `/library?view=list`, `/library/{anchoring-effect,framing-effect,loss-aversion}`, `/` | 0 problems / 0 violations | PASS |
+| Visual | Playwright screenshots of the `anchoring-effect` card (grid, list) at 1280 | Plate shown; 'Drafted' mark beside evidence and level | PASS |
+

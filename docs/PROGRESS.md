@@ -584,3 +584,9 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - QA in disposable Vercel sandbox from the feature branch: `npm ci` PASS (0 vulnerabilities); `npm run check` PASS (23 test files / 626 tests, typecheck, lint); taxonomy PASS (1,046 links, Design Systems 29/29); `npm run docs:generate` PASS; `npm run build` PASS (998 static pages).
 - Browser review: `entry-review.cjs colour-systems` PASS 8/8 across 1440/768/390 px in light/dark; axe 0, overflow 0, browser errors 0, clipped figure text 0, internal links 12/12 and keyboard flashcards 7/7.
 - Accepted upgrades now total 12/29; 17 topics remain, plus the final site-wide change-impact suite. No taxonomy/schema/progress identity changes, main-branch write, merge or production deployment.
+
+## Session 77 (cont.) — Known issue LIB-1 fixed (2026-12-04)
+
+- The library built plates only for published entries while its default scope also lists drafted ones, so drafted cards had no plate and no status label, unlike their entry pages. Now every entry gets its plate and non-published cards show the existing `StatusMark` in grid and list views (D-134). Files: `app/library/page.tsx`, `components/knowledge/knowledge-card.tsx`, `components/library/library-explorer.tsx`.
+- e2e-redesign 66/66 (was 65/66); all other suites unchanged.
+- **Next:** the uncited-reference warnings, then the site-wide UI consistency audit (findings to the owner before any larger redesign).
