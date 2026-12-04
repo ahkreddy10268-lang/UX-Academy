@@ -94,6 +94,14 @@
     "registeredContainer": "Psychological Review",
     "similarity": 1
   },
+  "anderson-2003": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The psychology of doing nothing: Forms of decision avoidance result from reason and emotion.",
+    "registeredYear": 2003,
+    "registeredContainer": "Psychological Bulletin",
+    "similarity": 1
+  },
   "anderson-2004": {
     "status": "doi-verified",
     "checkedAt": "2026-11-11",
@@ -819,6 +827,14 @@
     "checkedAt": "2026-11-19",
     "httpStatus": 200
   },
+  "eidelman-crandall-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Bias in Favor of the Status Quo",
+    "registeredYear": 2012,
+    "registeredContainer": "Social and Personality Psychology Compass",
+    "similarity": 1
+  },
   "engelbart-1962": {
     "status": "url-reachable",
     "checkedAt": "2026-11-04",
@@ -1062,6 +1078,14 @@
     "registeredContainer": "Judgment and Decision Making",
     "similarity": 1
   },
+  "godefroid-plattfaut-niehaves-2022": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "How to measure the status quo bias? A review of current literature",
+    "registeredYear": 2022,
+    "registeredContainer": "Management Review Quarterly",
+    "similarity": 1
+  },
   "goldstein-cialdini-griskevicius-2008": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -1296,6 +1320,14 @@
     "registeredTitle": "Mental models and problem solving in using a calculator",
     "registeredYear": 1983,
     "registeredContainer": "Proceedings of the SIGCHI conference on Human Factors in Computing Systems  - CHI '83",
+    "similarity": 1
+  },
+  "han-quadflieg-ludwig-2023": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Decision avoidance and post-decision regret: A systematic review and meta-analysis",
+    "registeredYear": 2023,
+    "registeredContainer": "PLOS ONE",
     "similarity": 1
   },
   "harel-1987": {
@@ -1679,6 +1711,14 @@
     "registeredContainer": "Psychological Science",
     "similarity": 1
   },
+  "kahneman-knetsch-thaler-1991": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias",
+    "registeredYear": 1991,
+    "registeredContainer": "Journal of Economic Perspectives",
+    "similarity": 1
+  },
   "kahneman-tversky-1979": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -1736,6 +1776,14 @@
     "registeredYear": 1984,
     "registeredContainer": "Cognitive Science",
     "similarity": 1
+  },
+  "kim-kankanhalli-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Investigating User Resistance to Information Systems Implementation: A Status Quo Bias Perspective1",
+    "registeredYear": 2009,
+    "registeredContainer": "MIS Quarterly",
+    "similarity": 0.9
   },
   "kimbell-2011": {
     "status": "doi-verified",
@@ -2994,6 +3042,14 @@
     "registeredContainer": "Science",
     "similarity": 1
   },
+  "samuelson-zeckhauser-1988": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Status quo bias in decision making",
+    "registeredYear": 1988,
+    "registeredContainer": "Journal of Risk and Uncertainty",
+    "similarity": 1
+  },
   "sauro-lewis-2005": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -3712,6 +3768,14 @@
     "registeredTitle": "Process models in design and development",
     "registeredYear": 2017,
     "registeredContainer": "Research in Engineering Design",
+    "similarity": 1
+  },
+  "xiao-et-al-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Revisiting status quo bias: Replication of Samuelson and Zeckhauser (1988)‎",
+    "registeredYear": 2021,
+    "registeredContainer": "Meta-Psychology",
     "similarity": 1
   },
   "yagi-kasagi-inoue-2023": {

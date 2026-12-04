@@ -959,3 +959,26 @@ Context: original batch (local commit `6ed24b6`, 2026-11-24) lost with the conta
 | Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 | see commit |
 
 Source limits: DF-1.
+
+### Domain 2 Batch 12 — Status Quo Bias, rebuild (2026-12-04, branch `claude/domain-completion-20261123`, base `70d8d57`)
+
+Context: original batch (local commit `6b3e2ee`, 2026-11-24) lost with the container. Rebuilt from the reviewed text; bibliographic fields re-fetched from Crossref; abstracts re-read (two attribution corrections, recorded in the plan).
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Source verification | `npm run sources:verify -- samuelson-zeckhauser-1988 kahneman-knetsch-thaler-1991 anderson-2003 eidelman-crandall-2012 kim-kankanhalli-2009 xiao-et-al-2021 godefroid-plattfaut-niehaves-2022 han-quadflieg-ludwig-2023` | 8/8 `doi-verified` | PASS |
+| Schema | `vitest tests/content.test.ts` | First run: summary 327 > 320 characters; shortened to 272 | PASS (after fix) |
+| Entry integrity | `npx tsx scripts/entry-integrity.ts status-quo-bias mere-exposure-effect` | No problems; Level-2 figure `status-quo-bias.explanations`; plate register true | PASS |
+| Check | `npm run check` | Exit 0; 23 files, 649 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | 1105 links; 125 published at three depths; Domain 2: 24 published, 10 addressed within | PASS |
+| Generated docs | `npm run docs:generate` | Exit 0; Domain 2: 9 planned, 3 drafted, 24 published, 10 addressed within | PASS |
+| Plate render | `render-plates.tsx status-quo-bias` | Clean; no overlap | PASS |
+| Level-2 figure | Playwright at 390 light and 1440 dark | Smallest text 13.5 px at 390 px; second lines of the cognitive and commitment boxes changed from muted to ink (they are examples, not notes) | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs status-quo-bias mere-exposure-effect default-effect` | 24/24; re-run after the figure fix 8/8 | PASS |
+| e2e / atlas / keyboard / colour-studio / devices | site-wide suites | 44/44, 36/36, 45/45, 46/46, 155/155 | PASS |
+| e2e-redesign | `node tests/browser/e2e-redesign.cjs` | 65/66; count (36) passes; remaining FAIL is LIB-1, pre-existing | FAIL (pre-existing, LIB-1) |
+| Crawl / a11y | `/library/{status-quo-bias,mere-exposure-effect,default-effect,decision-fatigue}`, `/library`, `/learn` | 0 problems / 0 violations | PASS |
+| Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 | see commit |
+
+Source limits: SQB-1.

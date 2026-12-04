@@ -14,6 +14,7 @@ import { WeberMeasurement } from "./concepts/webers-law";
 import { FluencyJudgement } from "./concepts/cognitive-ease";
 import { ExposureCurves } from "./concepts/mere-exposure-effect";
 import { FatigueExplanations } from "./concepts/decision-fatigue";
+import { StatusQuoExplanations } from "./concepts/status-quo-bias";
 import { generalisedWeberThreshold, weberFraction, weberThreshold } from "@/lib/formulas/psychophysics";
 import { GestaltAnnotated, GestaltSpacing } from "./concepts/gestalt-principles";
 import { HeuristicDecision, HeuristicFlow } from "./concepts/heuristic-evaluation";
@@ -325,6 +326,27 @@ export const visualExplanations: VisualExplanation[] = [
     verification: "content-checked",
     sources: ["maier-et-al-2025", "hagger-et-al-2016", "pignatiello-martin-hickman-2018", "glockner-2016"],
     Component: FatigueExplanations,
+  },
+  {
+    id: "status-quo-bias.explanations",
+    language: "sheet",
+    slug: "status-quo-bias",
+    type: "conceptual",
+    method: "relationship",
+    level: 2,
+    title: "Reasons to stay, and what people do",
+    objective: "Show the three families of reasons people stay with the current option, which of them are rational, and the outcomes a decision about the status quo can take.",
+    takeaway: "Some reasons to stay are rational; status quo bias is only the pull beyond what real costs justify, and it did not appear in every scenario tested.",
+    summary: [
+      "Rational decision making: real costs and risks of changing, such as switching costs, which were central to user resistance before a new enterprise system (Kim & Kankanhalli, 2009). These can justify staying.",
+      "Cognitive misperception: for example losses from changing weighing more than equal gains, and treating existence as a sign of goodness. The three families follow a review of status quo bias research (Godefroid et al., 2022).",
+      "Psychological commitment: for example consistency with past choices; in the information-systems study, colleagues' opinions and self-efficacy for change acted through switching costs (Kim & Kankanhalli, 2009).",
+      "Possible outcomes: stay with the status quo, switch, defer or delegate. Staying, deferring and delegating are forms of decision avoidance; status quo preservation reliably reduced regret in a meta-analysis (Han et al., 2023).",
+      "Staying is a bias only beyond what real costs justify, and the bias appeared in three of four replicated scenarios, not all (Xiao et al., 2021).",
+    ],
+    verification: "content-checked",
+    sources: ["xiao-et-al-2021", "kim-kankanhalli-2009", "godefroid-plattfaut-niehaves-2022", "han-quadflieg-ludwig-2023"],
+    Component: StatusQuoExplanations,
   },
   {
     id: "double-diamond.process",
@@ -1065,6 +1087,7 @@ export const quickTakeaways: Record<string, string> = {
   "information-foraging-theory": "People weigh the gain they expect from a source against the cost of reaching it, judged from the cues in front of them: that estimate decides which link they follow, what they consume and when they leave.",
   "information-scent": "Scent is the visitor's estimate, made before the click, of whether a page will meet their need; judge a label by whether people reach the right page and find what they expected, not by how many click it.",
   "power-law-of-practice": "Practice usually makes a task faster, quickly at first and then more slowly towards a floor; the exact curve differs between people, so measure individuals and do not treat one curve as a law.",
+  "status-quo-bias": "People stay with the current option more than its merits explain, but many reasons to stay are rational; diagnose switching costs first, make change easy and reversible, and never exploit inertia.",
   "decision-fatigue": "After many decisions people may choose more easily, but the evidence is mixed and the willpower explanation failed replication; remove unnecessary decisions, put important ones first and make easy options safe.",
   "mere-exposure-effect": "Seeing something repeatedly can make people like it more, but the rise can level off or reverse and depends on the stimulus; liking is not trust, usability or quality, so measure each separately.",
   "cognitive-ease": "Ease of processing feels like evidence but is not: it can make claims seem familiar, true or likeable, so design for real understanding and test comprehension and calibrated trust, not only how easy something felt.",

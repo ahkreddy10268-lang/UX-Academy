@@ -2,7 +2,7 @@
 
 The current state in one page. Read it first every session, then verify it against `git` (the repo wins; record any discrepancy here). Update it at the end of every meaningful task. History lives in `docs/PROGRESS.md`; decisions in `docs/DECISION_LOG.md`; open items in `docs/OPEN_ISSUES.md`; test results in `docs/QA_VERIFICATION_LEDGER.md`.
 
-Last updated: **2026-12-04** (Domain 2 Batches 9–11 `cognitive-ease`, `mere-exposure-effect` and `decision-fatigue` rebuilt and pushed to `claude/domain-completion-20261123`. The four lessons first built on 2026-11-24 — Cognitive Ease, Mere Exposure Effect, Decision Fatigue, Status Quo Bias — were lost with an unpushed local branch when the session container was replaced; the owner chose to rebuild all four and push after each passes its gates, accepting a Vercel preview build per push. No production deployment or merge to `main`.)
+Last updated: **2026-12-04** (Domain 2 Batches 9–12 `cognitive-ease`, `mere-exposure-effect`, `decision-fatigue` and `status-quo-bias` rebuilt and pushed to `claude/domain-completion-20261123`. The four lessons first built on 2026-11-24 — Cognitive Ease, Mere Exposure Effect, Decision Fatigue, Status Quo Bias — were lost with an unpushed local branch when the session container was replaced; the owner chose to rebuild all four and push after each passes its gates, accepting a Vercel preview build per push. No production deployment or merge to `main`.)
 
 **Merge note (2026-11-24):** the three branches were merged on the owner's instruction. Conflicts: `human-computer-interaction.ts` kept `main`'s Domain 1 closeout wording (context-of-use vocabulary without the detailed ISO attribution, D1-2 closed); log files kept both sides, then duplicate issue rows were reduced to `main`'s current row; generated docs were regenerated. Sections below dated before 2026-11-24 that came from those branches (for example 'Current approved work (2026-11-23)' and its 'Next authorised action') are historical; the current next action is the D-133 line in the Owner direction section.
 
@@ -36,7 +36,8 @@ The owner has directed completion of all 20 domains in the canonical taxonomy or
 - Batch 9: **cognitive-ease published** (rebuilt 2026-12-04) — `concept` in `memory-attention-effects`, 9 sources, Level-1 plate and Level-2 figure; all gates and site-wide suites re-run (QA ledger). Pushed.
 - Batch 10: **mere-exposure-effect published** (rebuilt 2026-12-04) — `concept` in `memory-attention-effects`, 8 sources (7 new), Level-1 plate and Level-2 figure; all gates re-run (QA ledger). Pushed.
 - Batch 11: **decision-fatigue published** (rebuilt 2026-12-04) — `cognitive-bias` in `decision-biases`, evidence `contested`, 5 sources, Level-1 plate and Level-2 figure; all gates re-run (QA ledger). Pushed.
-- **Next authorised action (D-133):** rebuild `status-quo-bias`, pushing after each; then fix known issues (LIB-1 first). Separately outstanding: the three drafts (D2-B1-1, D2-B2-1).
+- Batch 12: **status-quo-bias published** (rebuilt 2026-12-04) — `cognitive-bias` in `decision-biases`, 8 sources, Level-1 plate and Level-2 figure; all gates re-run (QA ledger). Pushed.
+- **Next authorised action (D-133):** fix known issues, LIB-1 first, then the uncited-reference warnings, then a site-wide UI consistency audit reported to the owner before any larger redesign (owner decision 2026-12-04). `confirmation-bias` is next in the D-133 plan but not authorised. Separately outstanding: the three drafts (D2-B1-1, D2-B2-1).
 - Domain inventory and priority order: `docs/DOMAIN_COMPLETION_PLAN.md`.
 | Working branch | `claude/batch1-constraints` | 2026-11-19 |
 | Local HEAD | `bdfa5ee` plus this records commit (local until approved) | 2026-11-20 |

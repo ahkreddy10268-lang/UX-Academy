@@ -199,6 +199,7 @@ export default defineEntry({
     { target: "consistency-principle", type: "applied-in", note: "Consistent elements are encountered repeatedly; the exposure effect is one reason they may feel comfortable (design interpretation)." },
     { target: "recognition-over-recall", type: "contrasts-with", note: "Recognition is a memory judgement used to find options; the exposure effect concerns liking, which can occur without recognition." },
     { target: "power-law-of-practice", type: "contrasts-with", note: "Repeated use makes people faster through practice; mere exposure changes liking without practice or new knowledge." },
+    { target: "status-quo-bias", type: "contrasts-with", note: "Status quo bias is a preference for the current option with several proposed causes; repeated exposure, and the liking it can bring, is only one of them." },
     { target: "icon-systems", type: "applied-in", note: "Familiar icons can feel comfortable through repeated exposure, but familiarity does not guarantee that their meaning is understood (design interpretation)." },
   ],
 

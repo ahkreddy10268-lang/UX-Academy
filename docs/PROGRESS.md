@@ -476,6 +476,12 @@ Owner: approve the push of the status fix, set Vercel's production branch to `ma
 - Restored from the reviewed text; 5 sources with bibliographic fields re-fetched from Crossref and DOI-verified 5/5; Level-1 plate (two-line card bodies after a render check found an overflow) and Level-2 figure; back-link from `default-effect`; e2e detailed-diagram count 34 → 35.
 - All gates passed (QA ledger).
 - **Next:** rebuild `status-quo-bias`.
+
+## Session 77 (cont.) — Domain 2 Batch 12 Status Quo Bias rebuilt and pushed (2026-12-04)
+
+- Restored from the reviewed text; 8 sources with bibliographic fields re-fetched from Crossref and DOI-verified 8/8; abstracts re-read, which tightened two attributions (switching costs → Kim & Kankanhalli; dropped an unsupported note on Han et al.); summary shortened to the 320-character limit; figure line weights made consistent; back-link from `mere-exposure-effect`; e2e detailed-diagram count 35 → 36.
+- All four lost lessons are now rebuilt and pushed.
+- **Next:** known issues, LIB-1 first (owner decision 2026-12-04). `confirmation-bias` is not authorised.
 Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Content candidates awaiting approval: `loss-aversion`, `findability`.
 
 ## Session 66 — UX & UI Fundamentals educational quality audit (2026-11-23)

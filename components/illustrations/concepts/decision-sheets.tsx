@@ -378,5 +378,48 @@ export const decisionFatiguePlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate];
+export const statusQuoBiasPlate: IllustrationEntry = {
+  slug: "status-quo-bias",
+  title: "Status quo bias plate",
+  canvas: "sheet",
+  description:
+    "Top, 'Same options, one labelled current': two chips, 'Plan A · current' (selected) and 'Plan B', with the note 'the current option is chosen more often than when neither is current'. Below, two cards. 'Rational continuity': switching costs, learning time, risk of change. 'Possible bias': losses loom larger, regret avoidance, 'it exists, so it's good'. A caption reads 'Diagnose the reason before labelling it bias'.",
+  key: [
+    { n: "1", label: "A labelled status quo", detail: "describing one option as the current state shifted choices toward it in three of four replicated scenarios, but not in all (Xiao et al., 2021)" },
+    { n: "2", label: "Rational continuity", detail: "real switching costs can make staying the right choice; in one information-systems study they were central to user resistance (Kim and Kankanhalli, 2009)" },
+    { n: "3", label: "Possible bias", detail: "losses from changing can weigh more than gains (Kahneman, Knetsch and Thaler, 1991), keeping the status quo reliably reduced regret (Han et al., 2023), and existence and longevity can be taken as signs of goodness (Eidelman and Crandall, 2012)" },
+    { n: "4", label: "Diagnose first", detail: "the bias is only the pull beyond what real costs justify, so list reasons to stay before calling resistance bias" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={384} h={124} title="Same options, one labelled current">
+        <UiChip x={20} y={50} w={150} label="Plan A · current" selected />
+        <UiChip x={182} y={50} w={150} label="Plan B" />
+        <UiText x={20} y={100} tone="ink2">the current option is chosen more often</UiText>
+        <UiText x={20} y={120} tone="ink2">than when neither is current</UiText>
+      </Card>
+      <Card x={8} y={140} w={188} h={118} title="Rational continuity">
+        <UiText x={20} y={186}>switching costs</UiText>
+        <UiText x={20} y={208}>learning time</UiText>
+        <UiText x={20} y={230}>risk of change</UiText>
+      </Card>
+      <Card x={204} y={140} w={188} h={118} title="Possible bias">
+        <UiText x={216} y={186}>losses loom larger</UiText>
+        <UiText x={216} y={208}>regret avoidance</UiText>
+        <UiText x={216} y={230}>{"it exists, so it's good"}</UiText>
+      </Card>
+      <UiText x={200} y={282} anchor="middle">Diagnose the reason before labelling it bias</UiText>
+      {detail && (
+        <>
+          <Marker x={380} y={20} n={1} />
+          <Marker x={184} y={152} n={2} />
+          <Marker x={380} y={152} n={3} />
+          <Marker x={380} y={276} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate];
 export default plates;
