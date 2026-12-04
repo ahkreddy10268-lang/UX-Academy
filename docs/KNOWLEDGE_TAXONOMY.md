@@ -102,7 +102,7 @@ Empirical laws of human performance and the cognitive effects popularised as 'la
 - ◻️ Status Quo Bias — *Cognitive bias* · `status-quo-bias`
 - ◻️ Availability Heuristic — *Cognitive bias* · `availability-heuristic`
 - ◻️ Confirmation Bias — *Cognitive bias* · `confirmation-bias`
-- ◻️ Decision Fatigue — *Cognitive bias* · `decision-fatigue`
+- ✅ Decision Fatigue — *Cognitive bias* · `decision-fatigue`
 
 ## 3. Cognition, Behaviour & Human Factors (`psychology`)
 

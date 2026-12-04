@@ -937,3 +937,25 @@ Context: original batch (local commit `6350cd2`, 2026-11-24) lost with the conta
 | Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 | see commit |
 
 Source limits: ME-1.
+
+### Domain 2 Batch 11 — Decision Fatigue, rebuild (2026-12-04, branch `claude/domain-completion-20261123`, base `5dc902e`)
+
+Context: original batch (local commit `6ed24b6`, 2026-11-24) lost with the container. Rebuilt from the reviewed text; bibliographic fields re-fetched from Crossref.
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Source verification | `npm run sources:verify -- maier-et-al-2025 pignatiello-martin-hickman-2018 danziger-levav-avnaim-pesso-2011 glockner-2016 hagger-et-al-2016` | 5/5 `doi-verified` | PASS |
+| Entry integrity | `npx tsx scripts/entry-integrity.ts decision-fatigue` | No problems; Level-2 figure `decision-fatigue.explanations`; plate register true | PASS |
+| Check | `npm run check` | Exit 0; 23 files, 647 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | 1098 links; 124 published at three depths; Domain 2: 23 published, 10 addressed within | PASS |
+| Generated docs | `npm run docs:generate` | Exit 0; Domain 2: 10 planned, 3 drafted, 23 published, 10 addressed within | PASS |
+| Plate render | `render-plates.tsx decision-fatigue` | First render: 'working-memory demand now' overflowed its card and marker 2 crowded the caption; fixed with two-line card bodies and a moved marker; re-render clean | PASS (after fix) |
+| Level-2 figure | Playwright at 390 light and 1440 dark | Smallest text 13.5 px at 390 px; no overlap | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs decision-fatigue default-effect choice-overload` | 24/24 | PASS |
+| e2e / atlas / keyboard / colour-studio / devices | site-wide suites | 44/44, 36/36, 45/45, 46/46, 155/155 | PASS |
+| e2e-redesign | `node tests/browser/e2e-redesign.cjs` | 65/66; count (35) passes; remaining FAIL is LIB-1, pre-existing | FAIL (pre-existing, LIB-1) |
+| Crawl / a11y | `/library/{decision-fatigue,default-effect,choice-overload}`, `/library`, `/learn` | 0 problems / 0 violations | PASS |
+| Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 | see commit |
+
+Source limits: DF-1.

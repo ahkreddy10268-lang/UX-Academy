@@ -324,5 +324,59 @@ export const goalGradientPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate];
+export const decisionFatiguePlate: IllustrationEntry = {
+  slug: "decision-fatigue",
+  title: "Decision fatigue plate",
+  canvas: "sheet",
+  description:
+    "Top, 'Decision fatigue': the definition 'a tendency toward less effortful decisions as effortful decisions pile up'. Five decision boxes run from 'first' to 'later'; the last is shaded, labelled 'simplify, default, defer?'. Below, four cards distinguish related ideas: 'Choice overload: many options, one decision'; 'Cognitive load: working-memory demand now'; 'Mental fatigue: a state that may contribute'; 'Ego depletion: a contested theory, not the effect'.",
+  key: [
+    { n: "1", label: "An observed tendency", detail: "later decisions are sometimes less effortful (accepting defaults, deferring, the status quo); supported in 45% of tested cases in one review of healthcare studies (Maier et al., 2025)" },
+    { n: "2", label: "Easier options later", detail: "a shift that order, timing and task differences can also produce (Glöckner, 2016)" },
+    { n: "3", label: "Related but different", detail: "choice overload is about one decision; cognitive load is momentary demand; mental fatigue is a state that may contribute (Pignatiello et al., 2018)" },
+    { n: "4", label: "Not the mechanism", detail: "ego depletion is a proposed explanation that a 23-lab replication did not support (Hagger et al., 2016)" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={384} h={132} title="Decision fatigue">
+        <UiText x={20} y={56}>a tendency toward less effortful decisions</UiText>
+        <UiText x={20} y={76}>as effortful decisions pile up</UiText>
+        {[0, 1, 2, 3, 4].map((i) => (
+          <rect key={i} x={20 + i * 40} y={90} width={30} height={22} rx={3} fill={i === 4 ? S.soft : "none"} stroke={S.ink} strokeWidth="1.3" {...hair} />
+        ))}
+        <UiText x={20} y={130} tone="ink2">first</UiText>
+        <UiText x={210} y={130} anchor="end" tone="ink2">later</UiText>
+        <Arrow x1={222} x2={246} y={101} />
+        <UiText x={254} y={98}>simplify, default,</UiText>
+        <UiText x={254} y={118}>defer?</UiText>
+      </Card>
+      <Card x={8} y={148} w={188} h={70} title="Choice overload">
+        <UiText x={20} y={188} tone="ink2">many options,</UiText>
+        <UiText x={20} y={206} tone="ink2">one decision</UiText>
+      </Card>
+      <Card x={204} y={148} w={188} h={70} title="Cognitive load">
+        <UiText x={216} y={188} tone="ink2">working-memory</UiText>
+        <UiText x={216} y={206} tone="ink2">demand now</UiText>
+      </Card>
+      <Card x={8} y={226} w={188} h={70} title="Mental fatigue">
+        <UiText x={20} y={266} tone="ink2">a state that</UiText>
+        <UiText x={20} y={284} tone="ink2">may contribute</UiText>
+      </Card>
+      <Card x={204} y={226} w={188} h={70} title="Ego depletion">
+        <UiText x={216} y={266} tone="ink2">a contested theory,</UiText>
+        <UiText x={216} y={284} tone="ink2">not the effect</UiText>
+      </Card>
+      {detail && (
+        <>
+          <Marker x={380} y={20} n={1} />
+          <Marker x={232} y={124} n={2} />
+          <Marker x={184} y={160} n={3} />
+          <Marker x={380} y={238} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate];
 export default plates;

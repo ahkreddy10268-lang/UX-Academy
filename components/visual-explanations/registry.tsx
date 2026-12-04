@@ -13,6 +13,7 @@ import { PracticeModels } from "./concepts/power-law-of-practice";
 import { WeberMeasurement } from "./concepts/webers-law";
 import { FluencyJudgement } from "./concepts/cognitive-ease";
 import { ExposureCurves } from "./concepts/mere-exposure-effect";
+import { FatigueExplanations } from "./concepts/decision-fatigue";
 import { generalisedWeberThreshold, weberFraction, weberThreshold } from "@/lib/formulas/psychophysics";
 import { GestaltAnnotated, GestaltSpacing } from "./concepts/gestalt-principles";
 import { HeuristicDecision, HeuristicFlow } from "./concepts/heuristic-evaluation";
@@ -303,6 +304,27 @@ export const visualExplanations: VisualExplanation[] = [
     verification: "illustrative",
     sources: ["zajonc-1968", "montoya-et-al-2017", "hekkert-thurgood-whitfield-2013"],
     Component: ExposureCurves,
+  },
+  {
+    id: "decision-fatigue.explanations",
+    language: "sheet",
+    slug: "decision-fatigue",
+    type: "conceptual",
+    method: "relationship",
+    level: 2,
+    title: "What is observed, and what might explain it",
+    objective: "Separate the observed shift toward less effortful decisions from the theories proposed to explain it and from context that can produce the same pattern.",
+    takeaway: "A late-session shift toward easier choices is an observation; resource depletion is not supported, and case order and session timing can produce the pattern without fatigue.",
+    summary: [
+      "1. Observed in some studies: later decisions shift toward less effortful options such as defaults, deferral or the status quo; supported in 45% of quantitatively tested cases in a review of healthcare studies (Maier et al., 2025).",
+      "2. Possible explanations, which are theories: resource depletion (ego depletion), which a 23-lab replication found close to zero (Hagger et al., 2016); and shifts in attention or motivation, which need testing. A concept analysis frames decision fatigue through ego depletion while noting doubts (Pignatiello et al., 2018).",
+      "3. Alternative explanations: non-random case order, sessions that end at a time limit and harder cases placed earlier can produce the same declining pattern without fatigue (Glöckner, 2016).",
+      "4. Context to record: time, order, workload and breaks; randomise order where fair, so that patterns can be tested.",
+      "Observed is not explained, and no fixed decision budget follows from the evidence.",
+    ],
+    verification: "content-checked",
+    sources: ["maier-et-al-2025", "hagger-et-al-2016", "pignatiello-martin-hickman-2018", "glockner-2016"],
+    Component: FatigueExplanations,
   },
   {
     id: "double-diamond.process",
@@ -1043,6 +1065,7 @@ export const quickTakeaways: Record<string, string> = {
   "information-foraging-theory": "People weigh the gain they expect from a source against the cost of reaching it, judged from the cues in front of them: that estimate decides which link they follow, what they consume and when they leave.",
   "information-scent": "Scent is the visitor's estimate, made before the click, of whether a page will meet their need; judge a label by whether people reach the right page and find what they expected, not by how many click it.",
   "power-law-of-practice": "Practice usually makes a task faster, quickly at first and then more slowly towards a floor; the exact curve differs between people, so measure individuals and do not treat one curve as a law.",
+  "decision-fatigue": "After many decisions people may choose more easily, but the evidence is mixed and the willpower explanation failed replication; remove unnecessary decisions, put important ones first and make easy options safe.",
   "mere-exposure-effect": "Seeing something repeatedly can make people like it more, but the rise can level off or reverse and depends on the stimulus; liking is not trust, usability or quality, so measure each separately.",
   "cognitive-ease": "Ease of processing feels like evidence but is not: it can make claims seem familiar, true or likeable, so design for real understanding and test comprehension and calibrated trust, not only how easy something felt.",
   "webers-law": "The smallest change people can notice tends to grow in proportion to the starting level, but only over a range and with a fraction that differs by sense and method: measure thresholds on the real device instead of assuming a value.",

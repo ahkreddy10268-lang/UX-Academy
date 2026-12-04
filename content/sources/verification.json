@@ -682,6 +682,14 @@
     "checkedAt": "2026-11-11",
     "httpStatus": 200
   },
+  "danziger-levav-avnaim-pesso-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Extraneous factors in judicial decisions",
+    "registeredYear": 2011,
+    "registeredContainer": "Proceedings of the National Academy of Sciences",
+    "similarity": 1
+  },
   "davis-1989": {
     "status": "doi-verified",
     "checkedAt": "2026-11-19",
@@ -1046,6 +1054,14 @@
     "registeredContainer": "Journal of Verbal Learning and Verbal Behavior",
     "similarity": 1
   },
+  "glockner-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The irrational hungry judge effect revisited: Simulations reveal that the magnitude of the effect is overestimated",
+    "registeredYear": 2016,
+    "registeredContainer": "Judgment and Decision Making",
+    "similarity": 1
+  },
   "goldstein-cialdini-griskevicius-2008": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -1256,6 +1272,14 @@
     "registeredTitle": "How Many Interviews Are Enough?: An Experiment with Data Saturation and Variability",
     "registeredYear": 2006,
     "registeredContainer": "Field Methods",
+    "similarity": 1
+  },
+  "hagger-et-al-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "A Multilab Preregistered Replication of the Ego-Depletion Effect",
+    "registeredYear": 2016,
+    "registeredContainer": "Perspectives on Psychological Science",
     "similarity": 1
   },
   "haigh-apthorp-bizo-2021": {
@@ -1961,6 +1985,14 @@
     "registeredTitle": "State of the Art on the Cognitive Walkthrough Method, Its Variants and Evolutions",
     "registeredYear": 2010,
     "registeredContainer": "International Journal of Human–Computer Interaction",
+    "similarity": 1
+  },
+  "maier-et-al-2025": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Systematic review of the effects of decision fatigue in healthcare professionals on medical decision-making",
+    "registeredYear": 2025,
+    "registeredContainer": "Health Psychology Review",
     "similarity": 1
   },
   "mailchimp-voice-and-tone": {
@@ -2673,6 +2705,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
     "httpStatus": 200
+  },
+  "pignatiello-martin-hickman-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Decision fatigue: A conceptual analysis",
+    "registeredYear": 2018,
+    "registeredContainer": "Journal of Health Psychology",
+    "similarity": 1
   },
   "pirolli-2007": {
     "status": "doi-verified",

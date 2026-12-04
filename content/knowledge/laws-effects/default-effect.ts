@@ -195,6 +195,7 @@ export default defineEntry({
   ],
 
   relations: [
+    { target: "decision-fatigue", type: "related-to", note: "Accepting a default is one of the less effortful choices decision fatigue describes; that defaults may be accepted late in a flow is a reason to make them safe, not to exploit them." },
     { target: "choice-overload", type: "complementary-to", note: "With many options, a well-chosen default reduces the burden of choosing; the CMA review reports defaults having stronger effects with many alternatives." },
     { target: "teslers-law", type: "related-to", note: "Defaults move a decision from the user to the system, which is useful only when the system decides in the user's interest." },
     { target: "hick-hyman-law", type: "related-to", note: "A default makes one option far more likely, so the person often skips the comparison altogether." },
