@@ -595,3 +595,8 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 
 - Scanned all 128 entries: 9 substantive references were attributed in prose without a citation marker; markers added where the text already named the source (CIT-1). 30 further-reading references were being counted as integrity problems by `scripts/entry-integrity.ts`; the script now reports them separately, matching the schema's `further` role. Integrity: 0 problems in 128 entries.
 - **Next:** site-wide UI consistency audit; findings to the owner before any larger redesign.
+
+## Session 77 (cont.) — Site-wide UI consistency audit (2026-12-04)
+
+- Rendered DOM audit of 22 routes at 390 and 1440 px plus source scans and screenshots, against the CLAUDE.md design rules. Six findings (UI-A1–A6) in `docs/UI_CONSISTENCY_AUDIT_2026-12-04.md`; none implemented, per the owner's instruction to list findings before any larger redesign. No overflow, transforms, gradients or third-party icons; axe 0 violations.
+- **Next:** owner decides which findings to fix and the 11 px question (UI-A3).
