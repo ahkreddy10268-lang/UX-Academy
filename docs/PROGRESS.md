@@ -590,3 +590,8 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - The library built plates only for published entries while its default scope also lists drafted ones, so drafted cards had no plate and no status label, unlike their entry pages. Now every entry gets its plate and non-published cards show the existing `StatusMark` in grid and list views (D-134). Files: `app/library/page.tsx`, `components/knowledge/knowledge-card.tsx`, `components/library/library-explorer.tsx`.
 - e2e-redesign 66/66 (was 65/66); all other suites unchanged.
 - **Next:** the uncited-reference warnings, then the site-wide UI consistency audit (findings to the owner before any larger redesign).
+
+## Session 77 (cont.) — Citation integrity fixed across the library (2026-12-04)
+
+- Scanned all 128 entries: 9 substantive references were attributed in prose without a citation marker; markers added where the text already named the source (CIT-1). 30 further-reading references were being counted as integrity problems by `scripts/entry-integrity.ts`; the script now reports them separately, matching the schema's `further` role. Integrity: 0 problems in 128 entries.
+- **Next:** site-wide UI consistency audit; findings to the owner before any larger redesign.

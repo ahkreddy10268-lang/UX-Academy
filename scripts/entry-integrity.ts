@@ -37,7 +37,8 @@ for (const slug of slugs) {
   const links = [...new Set([...text.matchAll(/\[\[([^|\]]+)/g)].map((m) => m[1]))];
   const missing = {
     citedNotReferenced: cited.filter((c) => !refs.includes(c)),
-    referencedNotCited: refs.filter((r) => !cited.includes(r)),
+    // "further" references are further reading by definition (schema REFERENCE_ROLES) and need no inline citation.
+    referencedNotCited: e.references.filter((r) => r.role !== "further" && !cited.includes(r.source)).map((r) => r.source),
     unknownSources: refs.filter((r) => !sourceById.has(r)),
     linksNotInTaxonomy: links.filter((l) => !taxonomy.has(l)),
     relationTargetsNotInTaxonomy: e.relations.map((r) => r.target).filter((t) => !taxonomy.has(t)),
@@ -53,6 +54,8 @@ for (const slug of slugs) {
   console.log(`\n== ${slug} [${e.primaryType} · ${e.domain}/${e.subcategory} · ${e.evidence} · ${e.status}] in taxonomy: ${taxonomy.has(slug)}`);
   for (const [k, v] of Object.entries(missing)) if (v.length) console.log(`  ${k}: ${v.join(", ")}`);
   if (figureSourcesOutside.length) console.log(`  figureSourcesOutsideReferences: ${figureSourcesOutside.join(", ")}`);
+  const furtherReading = e.references.filter((r) => r.role === "further" && !cited.includes(r.source)).map((r) => r.source);
+  if (furtherReading.length) console.log(`  further reading (not cited inline, by design): ${furtherReading.join(", ")}`);
   console.log(`  outgoing: ${e.relations.map((r) => `${r.type} → ${r.target}`).join("; ")}`);
   console.log(`  incoming: ${incoming.join("; ") || "none"}`);
   console.log(`  practice: ${e.exercises.length} exercises (${e.exercises.map((x) => `${x.kind}/${x.level}`).join(", ")}) · ${e.quiz.length} quiz at levels ${[...new Set(e.quiz.map((q) => q.level))].join("/")} · ${e.flashcards.length} flashcards`);

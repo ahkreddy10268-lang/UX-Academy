@@ -38,7 +38,8 @@ The owner has directed completion of all 20 domains in the canonical taxonomy or
 - Batch 11: **decision-fatigue published** (rebuilt 2026-12-04) — `cognitive-bias` in `decision-biases`, evidence `contested`, 5 sources, Level-1 plate and Level-2 figure; all gates re-run (QA ledger). Pushed.
 - Batch 12: **status-quo-bias published** (rebuilt 2026-12-04) — `cognitive-bias` in `decision-biases`, 8 sources, Level-1 plate and Level-2 figure; all gates re-run (QA ledger). Pushed.
 - LIB-1 **fixed** 2026-12-04 (D-134): library cards show plates and a status mark for drafted entries, as the entry page does; e2e-redesign 66/66.
-- **Next authorised action (D-133):** the uncited-reference warnings, then a site-wide UI consistency audit reported to the owner before any larger redesign (owner decision 2026-12-04). `confirmation-bias` is next in the D-133 plan but not authorised. Separately outstanding: the three drafts (D2-B1-1, D2-B2-1).
+- Uncited references **fixed** 2026-12-04 (CIT-1): 9 citation markers added; integrity script treats further reading as designed; 0 problems in 128 entries.
+- **Next authorised action (D-133):** a site-wide UI consistency audit reported to the owner before any larger redesign (owner decision 2026-12-04). `confirmation-bias` is next in the D-133 plan but not authorised. Separately outstanding: the three drafts (D2-B1-1, D2-B2-1).
 - Domain inventory and priority order: `docs/DOMAIN_COMPLETION_PLAN.md`.
 | Working branch | `claude/batch1-constraints` | 2026-11-19 |
 | Local HEAD | `bdfa5ee` plus this records commit (local until approved) | 2026-11-20 |

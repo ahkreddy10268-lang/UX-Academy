@@ -58,7 +58,7 @@ export default defineEntry({
       implementation: [
         "Give each view one primary action; style secondary actions consistently and quietly so the primary stands out.",
         "Reserve the strongest emphasis treatment in your design system (e.g., filled accent button, alert colour) for a small set of meanings, and document it.",
-        "Use more than one cue for emphasis — not colour alone — so the distinction survives colour-vision differences and greyscale (WCAG 2.2 SC 1.4.1 *Use of Color*).",
+        "Use more than one cue for emphasis — not colour alone — so the distinction survives colour-vision differences and greyscale (WCAG 2.2 SC 1.4.1 *Use of Color*) {{src:w3c-wcag-22}}.",
         "Avoid styling important content to resemble advertising, which users habitually ignore.",
         "Audit pages periodically for 'emphasis inflation' as features accumulate badges and highlights.",
       ],
@@ -162,7 +162,7 @@ export default defineEntry({
     },
     {
       myth: "A red button is enough to make an error obvious.",
-      reality: "Colour alone fails for many users; WCAG 2.2 requires that colour is not the only means of conveying information (SC 1.4.1).",
+      reality: "Colour alone fails for many users; WCAG 2.2 requires that colour is not the only means of conveying information (SC 1.4.1) {{src:w3c-wcag-22}}.",
     },
   ],
 

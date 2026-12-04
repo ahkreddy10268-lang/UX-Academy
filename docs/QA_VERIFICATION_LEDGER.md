@@ -995,3 +995,15 @@ Source limits: SQB-1.
 | Crawl / a11y | `/library`, `/library?view=list`, `/library/{anchoring-effect,framing-effect,loss-aversion}`, `/` | 0 problems / 0 violations | PASS |
 | Visual | Playwright screenshots of the `anchoring-effect` card (grid, list) at 1280 | Plate shown; 'Drafted' mark beside evidence and level | PASS |
 
+### CIT-1 fix — citation markers and integrity script (2026-12-04, base `3f686d0`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Integrity, all entries | `npx tsx scripts/entry-integrity.ts <all 128 slugs>` | 0 problems (was 39 flagged: 9 substantive, 30 further reading) | PASS |
+| Check | `npm run check` | 23 files, 649 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | 1105 links; 125 published | PASS |
+| Generated docs | `npm run docs:generate` | Exit 0 | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs` on the 7 changed entries | 56/56 | PASS |
+| Crawl / a11y | the 7 changed entry pages | 0 problems / 0 violations | PASS |
+
