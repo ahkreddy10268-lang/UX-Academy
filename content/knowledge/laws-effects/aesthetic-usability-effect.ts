@@ -165,6 +165,7 @@ export default defineEntry({
   ],
 
   relations: [
+    { target: "cognitive-ease", type: "related-to", note: "Processing fluency raises aesthetic judgements and may be one reason attractive designs are judged more usable (academy interpretation); perceived ease is not measured usability." },
     { target: "usability", type: "contrasts-with", note: "The effect concerns perceived usability, which can diverge from usability measured by effectiveness and efficiency." },
     { target: "usability-testing", type: "related-to", note: "Visual polish can inflate ratings in tests; behavioural measures guard against this confound." },
     { target: "system-usability-scale", type: "related-to", note: "SUS measures perceived usability and is therefore susceptible to aesthetic influence." },

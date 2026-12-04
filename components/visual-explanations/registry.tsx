@@ -11,6 +11,7 @@ import { DoubleDiamondProcess } from "./concepts/double-diamond";
 import { FittsAnatomy, FittsComparison } from "./concepts/fitts-law";
 import { PracticeModels } from "./concepts/power-law-of-practice";
 import { WeberMeasurement } from "./concepts/webers-law";
+import { FluencyJudgement } from "./concepts/cognitive-ease";
 import { generalisedWeberThreshold, weberFraction, weberThreshold } from "@/lib/formulas/psychophysics";
 import { GestaltAnnotated, GestaltSpacing } from "./concepts/gestalt-principles";
 import { HeuristicDecision, HeuristicFlow } from "./concepts/heuristic-evaluation";
@@ -259,6 +260,27 @@ export const visualExplanations: VisualExplanation[] = [
     verification: "illustrative",
     sources: ["haigh-apthorp-bizo-2021", "penconek-2025"],
     Component: WeberMeasurement,
+  },
+  {
+    id: "cognitive-ease.judgement",
+    language: "sheet",
+    slug: "cognitive-ease",
+    type: "process",
+    method: "process",
+    level: 2,
+    title: "From processing ease to a possible judgement",
+    objective: "How processing conditions produce a feeling of fluency, how that feeling is interpreted, and how it can influence a judgement that knowledge, source evidence and context can qualify.",
+    takeaway: "Ease becomes a judgement only through interpretation, so the same feeling can be read as familiarity, truth or liking, and evidence about the claim or its source can outweigh it.",
+    summary: [
+      "Conceptual sketch, not a measured model. 1. Processing conditions: perceptual clarity, conceptual priming, simple wording, repetition and easy recall can each make processing smoother (Alter & Oppenheimer, 2009).",
+      "2. Felt fluency: the person experiences the processing as easy, or, without those conditions, as hard.",
+      "3. Interpretation: the feeling carries no label saying where it came from, so it is read as a signal, for example that the claim is familiar or true. Ease caused by repetition or presentation can be misattributed.",
+      "4. Possible judgement: statements can seem more true (Dechêne et al., 2010) and material more familiar, likeable or certain. These are tendencies, not rules.",
+      "Moderators: knowledge, source evidence and context can qualify or override the interpretation and the judgement; people can check claims against facts and sources in memory but do not always do so (Brashier & Marsh, 2020). Noticing why something feels easy may also reduce how much the feeling counts; that last step is the academy's interpretation, not tested in the sources cited.",
+    ],
+    verification: "content-checked",
+    sources: ["alter-oppenheimer-2009", "dechene-et-al-2010", "brashier-marsh-2020"],
+    Component: FluencyJudgement,
   },
   {
     id: "double-diamond.process",
@@ -999,6 +1021,7 @@ export const quickTakeaways: Record<string, string> = {
   "information-foraging-theory": "People weigh the gain they expect from a source against the cost of reaching it, judged from the cues in front of them: that estimate decides which link they follow, what they consume and when they leave.",
   "information-scent": "Scent is the visitor's estimate, made before the click, of whether a page will meet their need; judge a label by whether people reach the right page and find what they expected, not by how many click it.",
   "power-law-of-practice": "Practice usually makes a task faster, quickly at first and then more slowly towards a floor; the exact curve differs between people, so measure individuals and do not treat one curve as a law.",
+  "cognitive-ease": "Ease of processing feels like evidence but is not: it can make claims seem familiar, true or likeable, so design for real understanding and test comprehension and calibrated trust, not only how easy something felt.",
   "webers-law": "The smallest change people can notice tends to grow in proportion to the starting level, but only over a range and with a fraction that differs by sense and method: measure thresholds on the real device instead of assuming a value.",
   "postels-law": "Be flexible about harmless variation, precise about meaning, strict about safety and consistent in what you send: accept different formats of the same value, ask when meaning is unclear, and never let tolerance bypass validation.",
   "zeigarnik-effect": "Interrupted tasks are not generally remembered better, but people often return to them: save the work, show the next step and let people choose when to be reminded, rather than keeping them feeling unfinished.",

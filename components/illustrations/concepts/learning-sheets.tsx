@@ -2556,6 +2556,62 @@ export const webersLawPlate: IllustrationEntry = {
 };
 
 /* ------------------------------------------------------------------ */
+/* Cognitive ease: sources of fluency, the feeling, possible judgements */
+/* ------------------------------------------------------------------ */
+export const cognitiveEasePlate: IllustrationEntry = {
+  slug: "cognitive-ease",
+  title: "Cognitive ease plate",
+  canvas: "sheet",
+  description:
+    "A conceptual sheet in four panels, not data. Top left, 'Sources of ease': perceptual (clear type), conceptual (primed meaning), linguistic (simple words), repetition (seen before) and retrieval (comes to mind). An arrow leads to the top right panel, 'Felt ease', showing a chip 'Feels smooth' and the line 'a feeling, not a fact'. An arrow leads down to the bottom right panel, 'Can influence': familiar, true, liked, confident, each a possible judgement. Bottom left, 'Attribution check': the question 'Why does it feel easy?', then 'Knowledge and source' and 'can qualify or override it', linked by a dashed line to the judgements.",
+  key: [
+    { n: "1", label: "Five sources of ease", detail: "clarity, primed meaning, simple wording, repetition and easy recall can all make processing feel smooth (Alter & Oppenheimer, 2009)" },
+    { n: "2", label: "A feeling, not a fact", detail: "cognitive ease is the experience of processing, studied as processing fluency; it is not the same as objective simplicity or low cognitive load" },
+    { n: "3", label: "Possible judgements", detail: "fluency can make statements seem more true (Dechêne et al., 2010) and objects more pleasing (Reber et al., 2004), and influences a wide array of other judgements (Oppenheimer, 2008); these are tendencies, not guaranteed outcomes" },
+    { n: "4", label: "Attribution check", detail: "ease from repetition or neat presentation can be mistaken for truth; knowledge and source information can qualify or override the feeling (Brashier & Marsh, 2020)" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={188} h={146} title="Sources of ease">
+        <UiText x={20} y={58}>Perceptual · clear type</UiText>
+        <UiText x={20} y={79}>Conceptual · primed</UiText>
+        <UiText x={20} y={100}>Linguistic · simple words</UiText>
+        <UiText x={20} y={121}>Repetition · seen before</UiText>
+        <UiText x={20} y={142}>Retrieval · comes to mind</UiText>
+      </Card>
+      <Link from={[196, 81]} to={[210, 81]} />
+      <Card x={212} y={8} w={180} h={146} title="Felt ease">
+        <UiChip x={224} y={52} w={132} label="Feels smooth" selected />
+        <UiText x={224} y={110} tone="ink2">a feeling,</UiText>
+        <UiText x={224} y={130} tone="ink2">not a fact</UiText>
+      </Card>
+      <Link from={[302, 154]} to={[302, 168]} />
+      <Card x={212} y={170} w={180} h={122} title="Can influence">
+        <UiText x={224} y={218}>seems familiar</UiText>
+        <UiText x={224} y={238}>seems true</UiText>
+        <UiText x={224} y={258}>seems likeable</UiText>
+        <UiText x={224} y={278}>feels certain</UiText>
+      </Card>
+      <Card x={8} y={170} w={188} h={122} title="Attribution check">
+        <UiText x={20} y={220} weight={700}>Why does it feel easy?</UiText>
+        <UiText x={20} y={246}>Knowledge and source</UiText>
+        <UiText x={20} y={265} tone="ink2">can qualify or</UiText>
+        <UiText x={20} y={284} tone="ink2">override it</UiText>
+      </Card>
+      <Link from={[196, 231]} to={[210, 231]} dashed />
+      {detail && (
+        <>
+          <Marker x={184} y={20} n={1} />
+          <Marker x={380} y={20} n={2} />
+          <Marker x={380} y={182} n={3} />
+          <Marker x={184} y={182} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+/* ------------------------------------------------------------------ */
 /* Postel's Law: tolerant input, strict checks, consistent output       */
 /* ------------------------------------------------------------------ */
 export const postelsLawPlate: IllustrationEntry = {

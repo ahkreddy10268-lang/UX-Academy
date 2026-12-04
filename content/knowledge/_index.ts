@@ -79,51 +79,52 @@ import m75 from "./interaction/visibility-of-system-status";
 import m76 from "./laws-effects/aesthetic-usability-effect";
 import m77 from "./laws-effects/anchoring-effect";
 import m78 from "./laws-effects/choice-overload";
-import m79 from "./laws-effects/default-effect";
-import m80 from "./laws-effects/doherty-threshold";
-import m81 from "./laws-effects/fitts-law";
-import m82 from "./laws-effects/framing-effect";
-import m83 from "./laws-effects/gestalt-principles";
-import m84 from "./laws-effects/goal-gradient-effect";
-import m85 from "./laws-effects/hick-hyman-law";
-import m86 from "./laws-effects/jakobs-law";
-import m87 from "./laws-effects/loss-aversion";
-import m88 from "./laws-effects/millers-law";
-import m89 from "./laws-effects/peak-end-rule";
-import m90 from "./laws-effects/postels-law";
-import m91 from "./laws-effects/power-law-of-practice";
-import m92 from "./laws-effects/serial-position-effect";
-import m93 from "./laws-effects/social-proof";
-import m94 from "./laws-effects/steering-law";
-import m95 from "./laws-effects/teslers-law";
-import m96 from "./laws-effects/von-restorff-effect";
-import m97 from "./laws-effects/webers-law";
-import m98 from "./laws-effects/zeigarnik-effect";
-import m99 from "./metrics/confidence-intervals";
-import m100 from "./metrics/nasa-tlx";
-import m101 from "./metrics/net-promoter-score";
-import m102 from "./metrics/sample-size-estimation";
-import m103 from "./metrics/system-usability-scale";
-import m104 from "./metrics/task-success-rate";
-import m105 from "./psychology/affordances";
-import m106 from "./psychology/cognitive-load-theory";
-import m107 from "./psychology/gulfs-of-execution-and-evaluation";
-import m108 from "./psychology/mental-models";
-import m109 from "./psychology/recognition-over-recall";
-import m110 from "./psychology/signifiers";
-import m111 from "./psychology/working-memory-model";
-import m112 from "./research/ab-testing";
-import m113 from "./research/card-sorting";
-import m114 from "./research/cognitive-walkthrough";
-import m115 from "./research/contextual-inquiry";
-import m116 from "./research/heuristic-evaluation";
-import m117 from "./research/in-depth-interviews";
-import m118 from "./research/think-aloud-protocol";
-import m119 from "./research/tree-testing";
-import m120 from "./research/usability-testing";
-import m121 from "./type-colour/colour-contrast-ratio";
-import m122 from "./type-colour/modular-type-scale";
-import m123 from "./visual/visual-hierarchy";
+import m79 from "./laws-effects/cognitive-ease";
+import m80 from "./laws-effects/default-effect";
+import m81 from "./laws-effects/doherty-threshold";
+import m82 from "./laws-effects/fitts-law";
+import m83 from "./laws-effects/framing-effect";
+import m84 from "./laws-effects/gestalt-principles";
+import m85 from "./laws-effects/goal-gradient-effect";
+import m86 from "./laws-effects/hick-hyman-law";
+import m87 from "./laws-effects/jakobs-law";
+import m88 from "./laws-effects/loss-aversion";
+import m89 from "./laws-effects/millers-law";
+import m90 from "./laws-effects/peak-end-rule";
+import m91 from "./laws-effects/postels-law";
+import m92 from "./laws-effects/power-law-of-practice";
+import m93 from "./laws-effects/serial-position-effect";
+import m94 from "./laws-effects/social-proof";
+import m95 from "./laws-effects/steering-law";
+import m96 from "./laws-effects/teslers-law";
+import m97 from "./laws-effects/von-restorff-effect";
+import m98 from "./laws-effects/webers-law";
+import m99 from "./laws-effects/zeigarnik-effect";
+import m100 from "./metrics/confidence-intervals";
+import m101 from "./metrics/nasa-tlx";
+import m102 from "./metrics/net-promoter-score";
+import m103 from "./metrics/sample-size-estimation";
+import m104 from "./metrics/system-usability-scale";
+import m105 from "./metrics/task-success-rate";
+import m106 from "./psychology/affordances";
+import m107 from "./psychology/cognitive-load-theory";
+import m108 from "./psychology/gulfs-of-execution-and-evaluation";
+import m109 from "./psychology/mental-models";
+import m110 from "./psychology/recognition-over-recall";
+import m111 from "./psychology/signifiers";
+import m112 from "./psychology/working-memory-model";
+import m113 from "./research/ab-testing";
+import m114 from "./research/card-sorting";
+import m115 from "./research/cognitive-walkthrough";
+import m116 from "./research/contextual-inquiry";
+import m117 from "./research/heuristic-evaluation";
+import m118 from "./research/in-depth-interviews";
+import m119 from "./research/think-aloud-protocol";
+import m120 from "./research/tree-testing";
+import m121 from "./research/usability-testing";
+import m122 from "./type-colour/colour-contrast-ratio";
+import m123 from "./type-colour/modular-type-scale";
+import m124 from "./visual/visual-hierarchy";
 
 export const rawEntries: KnowledgeEntryInput[] = [
   m0,
@@ -249,5 +250,6 @@ export const rawEntries: KnowledgeEntryInput[] = [
   m120,
   m121,
   m122,
-  m123
+  m123,
+  m124
 ];

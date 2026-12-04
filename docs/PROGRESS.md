@@ -457,6 +457,13 @@ Owner: approve the push of the status fix, set Vercel's production branch to `ma
 - Back-links from `colour-contrast-ratio` and `feedback-principle`; `modular-type-scale` already linked and its "Weber–Fechner-type psychophysics" wording was corrected.
 - All gates and every site-wide browser suite run (shared `lib/**` change). e2e count 31 → 32; LIB-1 still the only e2e-redesign failure.
 - **Next:** `cognitive-ease`.
+
+## Session 77 — Container loss; Domain 2 Batch 9 Cognitive Ease rebuilt and pushed (2026-12-04)
+
+- The session container was replaced; the local branch holding four unpushed lessons (Cognitive Ease, Mere Exposure Effect, Decision Fatigue, Status Quo Bias; commits `f8fde56`, `6350cd2`, `6ed24b6`, `6b3e2ee`) was lost. GitHub had everything to `d96b423` (`main`).
+- Owner decisions (2026-12-04): rebuild all four; push to the work branch after each passes its gates, accepting a Vercel preview; then fix known issues, LIB-1 first.
+- Work branch recreated from `origin/main` (a fast-forward of the remote branch). Cognitive Ease restored from the reviewed text, DOIs re-verified (8/8), all gates re-run with the same results as the original batch.
+- **Next:** rebuild `mere-exposure-effect`.
 Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Content candidates awaiting approval: `loss-aversion`, `findability`.
 
 ## Session 66 — UX & UI Fundamentals educational quality audit (2026-11-23)

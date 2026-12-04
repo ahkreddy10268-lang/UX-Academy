@@ -892,3 +892,26 @@ Owner instruction: merge. PR #7 gained 20 commits after the earlier merge (Spaci
 **Re-run at snapshot `bdb125c`** (15 more commits arrived during testing: the Colour Systems upgrade). Conflicts in generated docs and `verification.json` regenerated or re-verified. Results: check 641 tests PASS; taxonomy PASS; 8 new sources 8/8 `url-reachable`; build 1000/1000; entry review (spacing-scales, typography-scales, colour-systems) 24/24; e2e 44/44; atlas 36/36; keyboard 45/45; colour-studio 46/46; devices 155/155; e2e-redesign 65/66 (LIB-1 only); crawl 0 problems and a11y 0 violations on 9 routes. Commits pushed to PR #7 after `bdb125c` are not included.
 
 Content of the three enriched entries was checked by automated gates only, not editorially reviewed in this session.
+
+### Domain 2 Batch 9 — Cognitive Ease, rebuild (2026-12-04, branch `claude/domain-completion-20261123`, base `d96b423`)
+
+Context: the original batch (local commit `f8fde56`, 2026-11-24) was lost with the session container before it could be pushed. Rebuilt from the reviewed text recorded in the session; nothing was re-authored. Work branch recreated with `git checkout -b claude/domain-completion-20261123 origin/main` (a fast-forward of the remote branch at `472c20b`). Dependencies reinstalled with `npm ci`.
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Baseline | `npm run check` on `d96b423` | 23 files, 641 tests | PASS |
+| Source verification | `npm run sources:verify -- kahneman-2011 alter-oppenheimer-2009 oppenheimer-2008 dechene-et-al-2010 brashier-marsh-2020 reber-schwarz-winkielman-2004 yagi-kasagi-inoue-2023 taylor-et-al-2020 muhmenthaler-meier-2026` (live Crossref) | 8/8 `doi-verified`; `kahneman-2011` bibliographic (no DOI or URL) | PASS |
+| Entry integrity | `npx tsx scripts/entry-integrity.ts cognitive-ease` | No problems; Level-2 figure `cognitive-ease.judgement`; plate register true | PASS |
+| Check | `npm run check` | Exit 0; 23 files, 643 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | 1082 links; 122 published at three depths; Domain 2: 21 published, 10 addressed within | PASS |
+| Generated docs | `npm run docs:generate` | Exit 0; Domain 2: 12 planned, 3 drafted, 21 published, 10 addressed within | PASS |
+| Plate render | `NODE_PATH=$(npm root -g) npx tsx scripts/render-plates.tsx cognitive-ease` | Matches the reviewed plate; no overlap | PASS |
+| Level-2 figure | Playwright screenshots at 390 light and 1440 dark | Smallest text 13.5 px at 390 px; no overlap | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `node tests/browser/entry-review.cjs cognitive-ease aesthetic-usability-effect cognitive-load-theory recognition-over-recall` | 32/32 | PASS |
+| e2e / atlas / keyboard / colour-studio / devices | `node tests/browser/{e2e,atlas,keyboard,colour-studio,devices}.cjs` | 44/44, 36/36, 45/45, 46/46, 155/155 | PASS |
+| e2e-redesign | `node tests/browser/e2e-redesign.cjs` | 65/66; count (33) passes; remaining FAIL is LIB-1, pre-existing | FAIL (pre-existing, LIB-1) |
+| Crawl / a11y | 11 routes incl. the new entry and its back-linked entries | 0 problems / 0 violations | PASS |
+| Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 (preview build accepted) | see commit |
+
+Review: the original targeted review and correction pass (2026-11-24) are carried over unchanged; the restored text includes all of its corrections. Source limits: CE-1.

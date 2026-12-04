@@ -2,7 +2,7 @@
 
 The current state in one page. Read it first every session, then verify it against `git` (the repo wins; record any discrepancy here). Update it at the end of every meaningful task. History lives in `docs/PROGRESS.md`; decisions in `docs/DECISION_LOG.md`; open items in `docs/OPEN_ISSUES.md`; test results in `docs/QA_VERIFICATION_LEDGER.md`.
 
-Last updated: **2026-11-24** (owner asked to merge all outstanding work: PR #8 — Power Law of Practice and Weber's Law — merged as `601bb96`; then `claude/batch1-constraints`, PR #4 `codex/domain-1-educational-quality` and PR #7 `codex/design-systems-mastery-build` merged together via `claude/merge-all-20261124`; D-133 domain-by-domain completion).
+Last updated: **2026-12-04** (Domain 2 Batch 9 `cognitive-ease` rebuilt and pushed to `claude/domain-completion-20261123`. The four lessons first built on 2026-11-24 — Cognitive Ease, Mere Exposure Effect, Decision Fatigue, Status Quo Bias — were lost with an unpushed local branch when the session container was replaced; the owner chose to rebuild all four and push after each passes its gates, accepting a Vercel preview build per push. No production deployment or merge to `main`.)
 
 **Merge note (2026-11-24):** the three branches were merged on the owner's instruction. Conflicts: `human-computer-interaction.ts` kept `main`'s Domain 1 closeout wording (context-of-use vocabulary without the detailed ISO attribution, D1-2 closed); log files kept both sides, then duplicate issue rows were reduced to `main`'s current row; generated docs were regenerated. Sections below dated before 2026-11-24 that came from those branches (for example 'Current approved work (2026-11-23)' and its 'Next authorised action') are historical; the current next action is the D-133 line in the Owner direction section.
 
@@ -33,7 +33,8 @@ The owner has directed completion of all 20 domains in the canonical taxonomy or
 - Batch 6: **postels-law published** — `principle` in `popular-ux-laws`, 8 new sources, all gates PASS; merged to `main` via PR #6 (`777640d`, owner-approved) and verified on production.
 - Batch 7: **power-law-of-practice published** — `law`, contested evidence, 7 new sources, formula functions in `lib/formulas`, Level-1 plate and Level-2 figure; all gates and site-wide suites run.
 - Batch 8: **webers-law published** — `law` in `performance-laws`, evidence `original-empirical`, 4 new sources (Weber 1834 located but not read; Algom 2021 abstract only), formula functions in `lib/formulas/psychophysics.ts`, Level-1 plate and Level-2 measurement figure; `modular-type-scale` misnomer corrected; all gates and site-wide suites run (QA ledger).
-- **Next authorised action (D-133):** `cognitive-ease` (taxonomy: `concept`, `memory-attention-effects`). Separately outstanding: verification and QA of the three drafts (D2-B1-1, D2-B2-1) and LIB-1.
+- Batch 9: **cognitive-ease published** (rebuilt 2026-12-04) — `concept` in `memory-attention-effects`, 9 sources, Level-1 plate and Level-2 figure; all gates and site-wide suites re-run (QA ledger). Pushed.
+- **Next authorised action (D-133):** rebuild `mere-exposure-effect`, `decision-fatigue` and `status-quo-bias` in that order, pushing after each; then fix known issues (LIB-1 first). Separately outstanding: the three drafts (D2-B1-1, D2-B2-1).
 - Domain inventory and priority order: `docs/DOMAIN_COMPLETION_PLAN.md`.
 | Working branch | `claude/batch1-constraints` | 2026-11-19 |
 | Local HEAD | `bdfa5ee` plus this records commit (local until approved) | 2026-11-20 |

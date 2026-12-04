@@ -70,6 +70,14 @@
     "registeredContainer": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
+  "alter-oppenheimer-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Uniting the Tribes of Fluency to Form a Metacognitive Nation",
+    "registeredYear": 2009,
+    "registeredContainer": "Personality and Social Psychology Review",
+    "similarity": 1
+  },
   "amershi-et-al-2019": {
     "status": "doi-verified",
     "checkedAt": "2026-11-04",
@@ -316,6 +324,14 @@
     "registeredTitle": "Thinking aloud: reconciling theory and practice",
     "registeredYear": 2000,
     "registeredContainer": "IEEE Transactions on Professional Communication",
+    "similarity": 1
+  },
+  "brashier-marsh-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Judging Truth",
+    "registeredYear": 2020,
+    "registeredContainer": "Annual Review of Psychology",
     "similarity": 1
   },
   "braun-clarke-2006": {
@@ -664,6 +680,14 @@
     "registeredTitle": "Cognitive load theory, educational research, and instructional design: some food for thought",
     "registeredYear": 2009,
     "registeredContainer": "Instructional Science",
+    "similarity": 1
+  },
+  "dechene-et-al-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The Truth About the Truth: A Meta-Analytic Review of the Truth Effect",
+    "registeredYear": 2009,
+    "registeredContainer": "Personality and Social Psychology Review",
     "similarity": 1
   },
   "defra-research-methods": {
@@ -2116,6 +2140,14 @@
     "registeredContainer": "Science",
     "similarity": 1
   },
+  "muhmenthaler-meier-2026": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The disfluency effect revisited: processing demands moderate memory performance",
+    "registeredYear": 2026,
+    "registeredContainer": "Memory",
+    "similarity": 1
+  },
   "mui-overview": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
@@ -2531,6 +2563,14 @@
     "checkedAt": "2026-11-11",
     "httpStatus": 200
   },
+  "oppenheimer-2008": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The secret life of fluency",
+    "registeredYear": 2008,
+    "registeredContainer": "Trends in Cognitive Sciences",
+    "similarity": 1
+  },
   "ovsiankina-1928": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -2715,6 +2755,14 @@
     "checkedAt": "2026-11-11",
     "registeredTitle": "Human Error",
     "registeredYear": 1990,
+    "similarity": 1
+  },
+  "reber-schwarz-winkielman-2004": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Processing Fluency and Aesthetic Pleasure: Is Beauty in the Perceiver's Processing Experience?",
+    "registeredYear": 2004,
+    "registeredContainer": "Personality and Social Psychology Review",
     "similarity": 1
   },
   "redelmeier-kahneman-1996": {
@@ -3143,6 +3191,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "taylor-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Disfluent difficulties are not desirable difficulties: the (lack of) effect of Sans Forgetica on memory",
+    "registeredYear": 2020,
+    "registeredContainer": "Memory",
+    "similarity": 1
   },
   "tesler-nomodes": {
     "status": "url-reachable",
@@ -3576,6 +3632,14 @@
     "registeredTitle": "Process models in design and development",
     "registeredYear": 2017,
     "registeredContainer": "Research in Engineering Design",
+    "similarity": 1
+  },
+  "yagi-kasagi-inoue-2023": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "A review of the theoretical models of processing fluency",
+    "registeredYear": 2023,
+    "registeredContainer": "The Japanese journal of psychology",
     "similarity": 1
   },
   "yonelinas-2002": {

@@ -183,6 +183,7 @@ export default defineEntry({
   ],
 
   relations: [
+    { target: "cognitive-ease", type: "contrasts-with", note: "Cognitive ease is the felt experience of processing; CLT concerns the working-memory resources a task demands, which the feeling may not track." },
     { target: "working-memory-model", type: "derived-from", note: "CLT's central assumption is a working memory with limited capacity and duration for novel information." },
     { target: "progressive-disclosure", type: "applied-in", note: "Staging complex options manages intrinsic load by reducing the number of elements handled at once." },
     { target: "recognition-over-recall", type: "complementary-to", note: "Keeping information visible removes the extraneous load of holding it in working memory." },
