@@ -12,6 +12,7 @@ import { FittsAnatomy, FittsComparison } from "./concepts/fitts-law";
 import { PracticeModels } from "./concepts/power-law-of-practice";
 import { WeberMeasurement } from "./concepts/webers-law";
 import { FluencyJudgement } from "./concepts/cognitive-ease";
+import { ExposureCurves } from "./concepts/mere-exposure-effect";
 import { generalisedWeberThreshold, weberFraction, weberThreshold } from "@/lib/formulas/psychophysics";
 import { GestaltAnnotated, GestaltSpacing } from "./concepts/gestalt-principles";
 import { HeuristicDecision, HeuristicFlow } from "./concepts/heuristic-evaluation";
@@ -281,6 +282,27 @@ export const visualExplanations: VisualExplanation[] = [
     verification: "content-checked",
     sources: ["alter-oppenheimer-2009", "dechene-et-al-2010", "brashier-marsh-2020"],
     Component: FluencyJudgement,
+  },
+  {
+    id: "mere-exposure-effect.curves",
+    language: "sheet",
+    slug: "mere-exposure-effect",
+    type: "comparison",
+    method: "comparison",
+    level: 2,
+    title: "Possible shapes of the exposure-liking relationship",
+    objective: "Compare the shapes the relationship between repeated exposure and liking can take, and the conditions that change the shape, without implying a universal curve or number.",
+    takeaway: "Liking can rise with exposure, level off, decline or barely change; the shape depends on the stimulus and procedure, so no fixed number of exposures follows from the research.",
+    summary: [
+      "Illustrative shapes, not data; the axes have no scale.",
+      "Rises, then levels off: ratings rose roughly with the logarithm of frequency in Zajonc's experiments, so early exposures made the biggest difference (Zajonc, 1968); product images showed a linear rise over the tested range (Hekkert et al., 2013).",
+      "Rises, then declines: across 268 curve estimates the average pattern was an inverted-U under particular conditions (Montoya et al., 2017).",
+      "Little change: Zajonc expected little or no effect for stimuli that are already very familiar (Zajonc, 1968).",
+      "Conditions that can change the shape: visual or auditory stimuli, exposure duration, sequence, when ratings are taken (Montoya et al., 2017), prior familiarity and attention to design (Hekkert et al., 2013). There is no universal peak or number of exposures.",
+    ],
+    verification: "illustrative",
+    sources: ["zajonc-1968", "montoya-et-al-2017", "hekkert-thurgood-whitfield-2013"],
+    Component: ExposureCurves,
   },
   {
     id: "double-diamond.process",
@@ -1021,6 +1043,7 @@ export const quickTakeaways: Record<string, string> = {
   "information-foraging-theory": "People weigh the gain they expect from a source against the cost of reaching it, judged from the cues in front of them: that estimate decides which link they follow, what they consume and when they leave.",
   "information-scent": "Scent is the visitor's estimate, made before the click, of whether a page will meet their need; judge a label by whether people reach the right page and find what they expected, not by how many click it.",
   "power-law-of-practice": "Practice usually makes a task faster, quickly at first and then more slowly towards a floor; the exact curve differs between people, so measure individuals and do not treat one curve as a law.",
+  "mere-exposure-effect": "Seeing something repeatedly can make people like it more, but the rise can level off or reverse and depends on the stimulus; liking is not trust, usability or quality, so measure each separately.",
   "cognitive-ease": "Ease of processing feels like evidence but is not: it can make claims seem familiar, true or likeable, so design for real understanding and test comprehension and calibrated trust, not only how easy something felt.",
   "webers-law": "The smallest change people can notice tends to grow in proportion to the starting level, but only over a range and with a fraction that differs by sense and method: measure thresholds on the real device instead of assuming a value.",
   "postels-law": "Be flexible about harmless variation, precise about meaning, strict about safety and consistent in what you send: accept different formats of the same value, ask when meaning is unclear, and never let tolerance bypass validation.",

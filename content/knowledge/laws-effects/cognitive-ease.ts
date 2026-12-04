@@ -195,6 +195,7 @@ export default defineEntry({
   ],
 
   relations: [
+    { target: "mere-exposure-effect", type: "related-to", note: "Repetition is one source of fluency; the mere exposure effect concerns liking that can rise with repeated exposure, and fluency is only one proposed explanation of it." },
     { target: "aesthetic-usability-effect", type: "related-to", note: "Attractive designs tend to be judged more usable; the academy suggests processing fluency may be one reason, since fluency raises aesthetic judgements." },
     { target: "cognitive-load-theory", type: "contrasts-with", note: "Cognitive Load Theory concerns limited working-memory resources a task demands; cognitive ease is the felt experience of processing, which may not track that demand." },
     { target: "recognition-over-recall", type: "related-to", note: "Recognising visible options is easier than recalling them; that real ease of retrieval is one source of fluency." },

@@ -915,3 +915,25 @@ Context: the original batch (local commit `f8fde56`, 2026-11-24) was lost with t
 | Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 (preview build accepted) | see commit |
 
 Review: the original targeted review and correction pass (2026-11-24) are carried over unchanged; the restored text includes all of its corrections. Source limits: CE-1.
+
+### Domain 2 Batch 10 — Mere Exposure Effect, rebuild (2026-12-04, branch `claude/domain-completion-20261123`, base `719cb49`)
+
+Context: original batch (local commit `6350cd2`, 2026-11-24) lost with the container. Rebuilt from the reviewed text; nothing re-authored beyond the recorded review corrections.
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Source verification | `npm run sources:verify -- zajonc-1968 bornstein-1989 bornstein-dagostino-1992 monahan-murphy-zajonc-2000 montoya-et-al-2017 hekkert-thurgood-whitfield-2013 zajonc-2001` (live Crossref) | 7/7 `doi-verified`; `reber-schwarz-winkielman-2004` already verified | PASS |
+| Entry integrity | `npx tsx scripts/entry-integrity.ts mere-exposure-effect` | No problems; Level-2 figure `mere-exposure-effect.curves`; plate register true | PASS |
+| Check | `npm run check` | Exit 0; 23 files, 645 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | 1091 links; 123 published at three depths; Domain 2: 22 published, 10 addressed within | PASS |
+| Generated docs | `npm run docs:generate` | Exit 0; Domain 2: 11 planned, 3 drafted, 22 published, 10 addressed within | PASS |
+| Plate render | `render-plates.tsx mere-exposure-effect` | Matches the reviewed plate; no overlap | PASS |
+| Level-2 figure | Playwright at 390 light and 1440 dark | Smallest text 13.5 px at 390 px; no overlap | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs mere-exposure-effect cognitive-ease aesthetic-usability-effect` | 24/24 | PASS |
+| e2e / atlas / keyboard / colour-studio / devices | site-wide suites | 44/44, 36/36, 45/45, 46/46, 155/155 | PASS |
+| e2e-redesign | `node tests/browser/e2e-redesign.cjs` | 65/66; count (34) passes; remaining FAIL is LIB-1, pre-existing | FAIL (pre-existing, LIB-1) |
+| Crawl / a11y | `/library/{mere-exposure-effect,cognitive-ease,aesthetic-usability-effect}`, `/library`, `/learn` | 0 problems / 0 violations | PASS |
+| Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 | see commit |
+
+Source limits: ME-1.

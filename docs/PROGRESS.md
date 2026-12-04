@@ -464,6 +464,12 @@ Owner: approve the push of the status fix, set Vercel's production branch to `ma
 - Owner decisions (2026-12-04): rebuild all four; push to the work branch after each passes its gates, accepting a Vercel preview; then fix known issues, LIB-1 first.
 - Work branch recreated from `origin/main` (a fast-forward of the remote branch). Cognitive Ease restored from the reviewed text, DOIs re-verified (8/8), all gates re-run with the same results as the original batch.
 - **Next:** rebuild `mere-exposure-effect`.
+
+## Session 77 (cont.) — Domain 2 Batch 10 Mere Exposure Effect rebuilt and pushed (2026-12-04)
+
+- Restored from the reviewed text (contributors as initials); 7 new sources re-verified live (7/7 DOIs) plus Reber et al. 2004; Level-1 plate and Level-2 figure (illustrative curve shapes) restored; back-links from `cognitive-ease` and `aesthetic-usability-effect`; e2e detailed-diagram count 33 → 34.
+- All gates re-run with the same results as the original batch (QA ledger).
+- **Next:** rebuild `decision-fatigue`.
 Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Content candidates awaiting approval: `loss-aversion`, `findability`.
 
 ## Session 66 — UX & UI Fundamentals educational quality audit (2026-11-23)

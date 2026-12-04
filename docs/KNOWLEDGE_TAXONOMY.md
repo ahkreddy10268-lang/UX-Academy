@@ -71,7 +71,7 @@ Empirical laws of human performance and the cognitive effects popularised as 'la
 - ✅ Von Restorff Effect — *Concept* · `von-restorff-effect`
 - ✅ Zeigarnik Effect — *Concept* · `zeigarnik-effect`
 - ✅ Peak-End Rule — *Concept* · `peak-end-rule`
-- ◻️ Mere Exposure Effect — *Concept* · `mere-exposure-effect`
+- ✅ Mere Exposure Effect — *Concept* · `mere-exposure-effect`
 - ✅ Aesthetic-Usability Effect — *Concept* · `aesthetic-usability-effect`
 - ✅ Cognitive Ease — *Concept* · `cognitive-ease`
 

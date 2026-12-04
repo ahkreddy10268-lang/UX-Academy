@@ -89,42 +89,43 @@ import m85 from "./laws-effects/goal-gradient-effect";
 import m86 from "./laws-effects/hick-hyman-law";
 import m87 from "./laws-effects/jakobs-law";
 import m88 from "./laws-effects/loss-aversion";
-import m89 from "./laws-effects/millers-law";
-import m90 from "./laws-effects/peak-end-rule";
-import m91 from "./laws-effects/postels-law";
-import m92 from "./laws-effects/power-law-of-practice";
-import m93 from "./laws-effects/serial-position-effect";
-import m94 from "./laws-effects/social-proof";
-import m95 from "./laws-effects/steering-law";
-import m96 from "./laws-effects/teslers-law";
-import m97 from "./laws-effects/von-restorff-effect";
-import m98 from "./laws-effects/webers-law";
-import m99 from "./laws-effects/zeigarnik-effect";
-import m100 from "./metrics/confidence-intervals";
-import m101 from "./metrics/nasa-tlx";
-import m102 from "./metrics/net-promoter-score";
-import m103 from "./metrics/sample-size-estimation";
-import m104 from "./metrics/system-usability-scale";
-import m105 from "./metrics/task-success-rate";
-import m106 from "./psychology/affordances";
-import m107 from "./psychology/cognitive-load-theory";
-import m108 from "./psychology/gulfs-of-execution-and-evaluation";
-import m109 from "./psychology/mental-models";
-import m110 from "./psychology/recognition-over-recall";
-import m111 from "./psychology/signifiers";
-import m112 from "./psychology/working-memory-model";
-import m113 from "./research/ab-testing";
-import m114 from "./research/card-sorting";
-import m115 from "./research/cognitive-walkthrough";
-import m116 from "./research/contextual-inquiry";
-import m117 from "./research/heuristic-evaluation";
-import m118 from "./research/in-depth-interviews";
-import m119 from "./research/think-aloud-protocol";
-import m120 from "./research/tree-testing";
-import m121 from "./research/usability-testing";
-import m122 from "./type-colour/colour-contrast-ratio";
-import m123 from "./type-colour/modular-type-scale";
-import m124 from "./visual/visual-hierarchy";
+import m89 from "./laws-effects/mere-exposure-effect";
+import m90 from "./laws-effects/millers-law";
+import m91 from "./laws-effects/peak-end-rule";
+import m92 from "./laws-effects/postels-law";
+import m93 from "./laws-effects/power-law-of-practice";
+import m94 from "./laws-effects/serial-position-effect";
+import m95 from "./laws-effects/social-proof";
+import m96 from "./laws-effects/steering-law";
+import m97 from "./laws-effects/teslers-law";
+import m98 from "./laws-effects/von-restorff-effect";
+import m99 from "./laws-effects/webers-law";
+import m100 from "./laws-effects/zeigarnik-effect";
+import m101 from "./metrics/confidence-intervals";
+import m102 from "./metrics/nasa-tlx";
+import m103 from "./metrics/net-promoter-score";
+import m104 from "./metrics/sample-size-estimation";
+import m105 from "./metrics/system-usability-scale";
+import m106 from "./metrics/task-success-rate";
+import m107 from "./psychology/affordances";
+import m108 from "./psychology/cognitive-load-theory";
+import m109 from "./psychology/gulfs-of-execution-and-evaluation";
+import m110 from "./psychology/mental-models";
+import m111 from "./psychology/recognition-over-recall";
+import m112 from "./psychology/signifiers";
+import m113 from "./psychology/working-memory-model";
+import m114 from "./research/ab-testing";
+import m115 from "./research/card-sorting";
+import m116 from "./research/cognitive-walkthrough";
+import m117 from "./research/contextual-inquiry";
+import m118 from "./research/heuristic-evaluation";
+import m119 from "./research/in-depth-interviews";
+import m120 from "./research/think-aloud-protocol";
+import m121 from "./research/tree-testing";
+import m122 from "./research/usability-testing";
+import m123 from "./type-colour/colour-contrast-ratio";
+import m124 from "./type-colour/modular-type-scale";
+import m125 from "./visual/visual-hierarchy";
 
 export const rawEntries: KnowledgeEntryInput[] = [
   m0,
@@ -251,5 +252,6 @@ export const rawEntries: KnowledgeEntryInput[] = [
   m121,
   m122,
   m123,
-  m124
+  m124,
+  m125
 ];

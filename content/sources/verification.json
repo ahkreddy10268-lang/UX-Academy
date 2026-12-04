@@ -326,6 +326,22 @@
     "registeredContainer": "IEEE Transactions on Professional Communication",
     "similarity": 1
   },
+  "bornstein-1989": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Exposure and affect: Overview and meta-analysis of research, 1968–1987.",
+    "registeredYear": 1989,
+    "registeredContainer": "Psychological Bulletin",
+    "similarity": 1
+  },
+  "bornstein-dagostino-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Stimulus recognition and the mere exposure effect.",
+    "registeredYear": 1992,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
   "brashier-marsh-2020": {
     "status": "doi-verified",
     "checkedAt": "2026-12-04",
@@ -1382,6 +1398,14 @@
     "registeredContainer": "Journal of Educational Statistics",
     "similarity": 1
   },
+  "hekkert-thurgood-whitfield-2013": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The mere exposure effect for consumer products as a consequence of existing familiarity and controlled exposure",
+    "registeredYear": 2013,
+    "registeredContainer": "Acta Psychologica",
+    "similarity": 1
+  },
   "hennink-kaiser-2022": {
     "status": "doi-verified",
     "checkedAt": "2026-11-16",
@@ -2105,6 +2129,22 @@
     "registeredTitle": "Improving a human-computer dialogue",
     "registeredYear": 1990,
     "registeredContainer": "Communications of the ACM",
+    "similarity": 1
+  },
+  "monahan-murphy-zajonc-2000": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Subliminal Mere Exposure: Specific, General, and Diffuse Effects",
+    "registeredYear": 2000,
+    "registeredContainer": "Psychological Science",
+    "similarity": 1
+  },
+  "montoya-et-al-2017": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity, and liking.",
+    "registeredYear": 2017,
+    "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
   "moran-2016-desirability-toolkit": {
@@ -3656,6 +3696,22 @@
     "registeredTitle": "The machine inside the machine: users' models of pocket calculators",
     "registeredYear": 1981,
     "registeredContainer": "International Journal of Man-Machine Studies",
+    "similarity": 1
+  },
+  "zajonc-1968": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Attitudinal effects of mere exposure.",
+    "registeredYear": 1968,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "zajonc-2001": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Mere Exposure: A Gateway to the Subliminal",
+    "registeredYear": 2001,
+    "registeredContainer": "Current Directions in Psychological Science",
     "similarity": 1
   },
   "zeigarnik-1927": {

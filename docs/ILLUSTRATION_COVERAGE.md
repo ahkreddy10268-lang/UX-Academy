@@ -5,12 +5,12 @@
 
 | Measure | Count |
 |---|---|
-| Registered Level-1 plates | 146 |
-| Published entries with a plate | 122 / 122 |
+| Registered Level-1 plates | 147 |
+| Published entries with a plate | 123 / 123 |
 | Subject plates | 20 / 20 |
-| Plates in the current system (dark technical or instructional sheet) | 144 |
+| Plates in the current system (dark technical or instructional sheet) | 145 |
 | Plates still in the earlier pastel style | 2 |
-| Level-2 figures | 44 |
+| Level-2 figures | 45 |
 | Level-3 explorers (on plates) | 9 |
 | Labs linked from entries | 24 |
 | Animated plates | 12 |
@@ -21,7 +21,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 
 | # | Category | L1 plates | Current style | L2 figures | L3 | Retain / refine / replace | Maturity | Entries |
 |---|---|---:|---:|---:|---:|---|---|---|
-| 1 | UX Concept Illustrations | 44 | 43 | 14 | 13 | 44 / 0 / 0 | developing | `fitts-law`, `hick-hyman-law`, `cognitive-load-theory`, `millers-law`, `jakobs-law`, `mental-models`, `affordances`, `peak-end-rule`, `steering-law`, `power-law-of-practice`, `webers-law`, `teslers-law`, `postels-law`, `serial-position-effect`, `von-restorff-effect`, `zeigarnik-effect`, `cognitive-ease`, `aesthetic-usability-effect`, `choice-overload`, `working-memory-model`, `recognition-over-recall`, `user-experience`, `human-computer-interaction`, `consistency-principle`, `help-and-documentation`, `ux-writing`, `plain-language`, `default-effect`, `loss-aversion`, `framing-effect`, `anchoring-effect`, `social-proof`, `goal-gradient-effect`, `usefulness`, `desirability`, `ux-maturity`, `experience-design`, `product-design`, `history-of-interface-design`, `evolution-of-digital-experiences` |
+| 1 | UX Concept Illustrations | 45 | 44 | 15 | 13 | 45 / 0 / 0 | developing | `fitts-law`, `hick-hyman-law`, `cognitive-load-theory`, `millers-law`, `jakobs-law`, `mental-models`, `affordances`, `peak-end-rule`, `steering-law`, `power-law-of-practice`, `webers-law`, `teslers-law`, `postels-law`, `serial-position-effect`, `von-restorff-effect`, `zeigarnik-effect`, `cognitive-ease`, `mere-exposure-effect`, `aesthetic-usability-effect`, `choice-overload`, `working-memory-model`, `recognition-over-recall`, `user-experience`, `human-computer-interaction`, `consistency-principle`, `help-and-documentation`, `ux-writing`, `plain-language`, `default-effect`, `loss-aversion`, `framing-effect`, `anchoring-effect`, `social-proof`, `goal-gradient-effect`, `usefulness`, `desirability`, `ux-maturity`, `experience-design`, `product-design`, `history-of-interface-design`, `evolution-of-digital-experiences` |
 | 2 | UI Anatomy Illustrations | 3 | 3 | 1 | 0 | 3 / 0 / 0 | developing | `ui-design`, `microcopy` |
 | 3 | UX Process Illustrations | 10 | 10 | 3 | 0 | 10 / 0 / 0 | developing | `double-diamond`, `design-thinking`, `user-centred-design`, `content-design`, `design-processes`, `ux-lifecycle` |
 | 4 | User Research Illustrations | 6 | 6 | 5 | 0 | 6 / 0 / 0 | mature | `card-sorting`, `jobs-to-be-done`, `think-aloud-protocol`, `contextual-inquiry`, `in-depth-interviews` |
@@ -41,7 +41,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | Conceptual & Metaphorical | 24 | 8 |
 | Process & Sequential | 33 | 15 |
 | Relationship & Systems | 21 | 10 |
-| Comparison & Contrast | 47 | 9 |
+| Comparison & Contrast | 48 | 10 |
 | Hierarchy & Classification | 21 | 2 |
 
 ## Level 1 audit (every registered plate)
@@ -74,6 +74,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | `von-restorff-effect` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (S25): uniform list, list with an isolate, illustrative later recall, and an all-emphasised list. | 0 | — |
 | `zeigarnik-effect` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (D-133 Domain 2): four panels separating recall (original ratio 1.9 vs meta-analytic 0.99, no general advantage), resumption (interrupted → resumed later), planning (thoughts in lab studies: no plan, intrude; specific plan, settle) and a responsible saved-draft pattern with next step, Continue and Not now. | 0 | — |
 | `cognitive-ease` | entry | ux-concept | process | current · instructional sheet | retain | Sheet (D-133 Domain 2): four panels linking five sources of processing ease to the felt experience ('a feeling, not a fact'), the judgements it can influence (familiar, true, likeable, certain) and an attribution check where knowledge and source information can qualify or override the feeling. | 1 | — |
+| `mere-exposure-effect` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (D-133 Domain 2): four panels contrasting a stimulus seen once with one seen ten times and nothing else added, the later evaluation ('often rated higher, not always'), boundary conditions (stimulus type, duration and timing, prior familiarity, too many exposures) and the distinctions recognised ≠ liked, liked ≠ trusted, familiar ≠ usable. | 1 | — |
 | `aesthetic-usability-effect` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (S25): the same form plain and polished, same task outcome, illustrative perceived-ease bars. | 0 | — |
 | `choice-overload` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (S25): 6 versus 24 options, an illustrative spread of effects around zero, and the moderating conditions. | 0 | — |
 | `working-memory-model` | entry | ux-concept | relationship | current · instructional sheet | retain | Sheet (S25): central executive, phonological loop, episodic buffer (2000), sketchpad and long-term memory. | 1 | serial-position-lab |
@@ -197,7 +198,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 
 ## Level 2 figures
 
-44 of 44 Level-2 figures are drawn in a current language (sheet or viz).
+45 of 45 Level-2 figures are drawn in a current language (sheet or viz).
 
 | Figure | Type | Method | Language | Verification |
 |---|---|---|---|---|
@@ -212,6 +213,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | `power-law-of-practice.models` | comparison | comparison | sheet | illustrative |
 | `webers-law.measurement` | formula | process | sheet | illustrative |
 | `cognitive-ease.judgement` | process | process | sheet | content-checked |
+| `mere-exposure-effect.curves` | comparison | comparison | sheet | illustrative |
 | `double-diamond.process` | process | process | viz | content-checked |
 | `cognitive-load-theory.architecture` | conceptual | conceptual | viz | content-checked |
 | `cognitive-load-theory.split-attention` | comparison | comparison | sheet | illustrative |
@@ -276,6 +278,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | `von-restorff-effect` | Two lists of seven words studied for later recall. In the left list every word looks the same. In the right list one word, Tea, is set apart in a filled box. Beneath each list, an illustrative later recall: from the uniform list a few scattered words come back; from the second list Tea comes back reliably along with a few others. The isolation effect is about memory for the distinct item. A third small panel shows a list where every word is emphasised, so none is distinct: distinctiveness is relative to its context. |
 | `zeigarnik-effect` | Four panels separate ideas that are often merged. Top left, 'Recall': the ratio of interrupted to completed tasks recalled, 1.9 in Zeigarnik's original report and 0.99 in a 2025 meta-analysis, with the conclusion 'No general advantage'. Top right, 'Resumption': a chip 'Interrupted' leads by an arrow to a chip 'Resumed later', captioned 'A common tendency'. Bottom left, 'Planning': a chip 'Goal unfinished', then 'Thoughts (lab studies)' with two rows: 'No plan', intrude; 'Specific plan', settle. Bottom right, 'Responsible UX': a saved draft card reading 'Draft saved · 3 of 5' and 'Next: add photos', with a 'Continue' button and a 'Not now' button, captioned 'Status in text, easy exit'. |
 | `cognitive-ease` | A conceptual sheet in four panels, not data. Top left, 'Sources of ease': perceptual (clear type), conceptual (primed meaning), linguistic (simple words), repetition (seen before) and retrieval (comes to mind). An arrow leads to the top right panel, 'Felt ease', showing a chip 'Feels smooth' and the line 'a feeling, not a fact'. An arrow leads down to the bottom right panel, 'Can influence': familiar, true, liked, confident, each a possible judgement. Bottom left, 'Attribution check': the question 'Why does it feel easy?', then 'Knowledge and source' and 'can qualify or override it', linked by a dashed line to the judgements. |
+| `mere-exposure-effect` | A conceptual sheet in four panels, not data. Top left, 'Repeated exposure': shape A is seen once (one tick) and shape B ten times (ten ticks), with nothing else added. An arrow leads to the top right panel, 'Later evaluation': the question 'Which do you like?' with shape B selected and the note 'often rated higher, not always'. Bottom left, 'Boundary conditions': stimulus type, duration and timing, already very familiar, too many exposures. Bottom right, 'Not the same as': recognised is not liked, liked is not trusted, familiar is not usable. |
 | `aesthetic-usability-effect` | The same sign-up form in two visual treatments with identical fields, steps and behaviour. On the left, a plain version with uneven spacing and mismatched alignment; on the right, a polished version with even spacing and a clear primary button. Beneath both, the task outcome is the same: three of three steps completed. Beside each, a rating of perceived ease drawn as an illustrative bar, higher for the polished version. People tend to rate attractive interfaces as easier to use; the correlation is well replicated, but it is a judgement, not evidence that the interface is easier, and it can hide problems during testing. |
 | `choice-overload` | Above, the same product shelf with 6 options and with 24. Below, an illustrative spread of study results drawn as points around a vertical line at zero effect: some studies find fewer choices made with more options, some find more, and on average the effect is close to zero, as meta-analyses report. On the right, the conditions under which overload does appear reliably: a complex choice set, a difficult decision, uncertain preferences and a goal of choosing rather than browsing. The points are illustrative, not data from a particular meta-analysis. |
 | `working-memory-model` | The multicomponent working memory model as a structure of boxes. At the top, the central executive, which directs attention, with a focus ring as its symbol. Beneath it, three components joined to it: the phonological loop on the left, holding the digits 7 3 9 in a rehearsal loop; the episodic buffer in the middle, binding a number and a place into one episode; and the visuospatial sketchpad on the right, holding a small map with a route. Along the bottom, long-term memory, linked to all three. The episodic buffer was added by Baddeley in 2000. The model describes functional components, not places in the brain. |

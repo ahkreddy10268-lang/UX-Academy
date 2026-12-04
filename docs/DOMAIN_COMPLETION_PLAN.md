@@ -44,23 +44,23 @@ Latest generated coverage (2026-11-20): 21/21 topics accounted for — 16 publis
 
 ## Domain 2 — UX Laws & Cognitive Effects
 
-Latest generated coverage (2026-12-04, after Cognitive Ease, regenerated with `npm run docs:generate`): 46 topics — **21 published, 3 drafted, 10 addressed within another entry, 12 planned**. Earlier figures in the batch sections below are the expectations recorded at the time and are kept as history. (`docs/CONTENT_COVERAGE.md`). The 2026-11-20 baseline was 14 published, 0 drafted, 10 addressed within, 22 planned; the drafted entries are `loss-aversion`, `framing-effect` and `anchoring-effect` (see Batch 1 and 2 below).
+Latest generated coverage (2026-12-04, after Mere Exposure Effect, regenerated with `npm run docs:generate`): 46 topics — **22 published, 3 drafted, 10 addressed within another entry, 11 planned**. Earlier figures in the batch sections below are the expectations recorded at the time and are kept as history. (`docs/CONTENT_COVERAGE.md`). The 2026-11-20 baseline was 14 published, 0 drafted, 10 addressed within, 22 planned; the drafted entries are `loss-aversion`, `framing-effect` and `anchoring-effect` (see Batch 1 and 2 below).
 
-### Already published (21; `social-proof`, `goal-gradient-effect`, `zeigarnik-effect` added 2026-11-23; `postels-law`, `power-law-of-practice`, `webers-law` 2026-11-24; `cognitive-ease` 2026-12-04)
+### Already published (22; `social-proof`, `goal-gradient-effect`, `zeigarnik-effect` added 2026-11-23; `postels-law`, `power-law-of-practice`, `webers-law` 2026-11-24; `cognitive-ease`, `mere-exposure-effect` 2026-12-04)
 
-`aesthetic-usability-effect`, `choice-overload`, `cognitive-ease`, `default-effect`, `doherty-threshold`, `fitts-law`, `gestalt-principles`, `hick-hyman-law`, `jakobs-law`, `millers-law`, `peak-end-rule`, `postels-law`, `power-law-of-practice`, `serial-position-effect`, `goal-gradient-effect`, `social-proof`, `steering-law`, `teslers-law`, `von-restorff-effect`, `webers-law`, `zeigarnik-effect`.
+`aesthetic-usability-effect`, `choice-overload`, `cognitive-ease`, `default-effect`, `doherty-threshold`, `fitts-law`, `gestalt-principles`, `hick-hyman-law`, `jakobs-law`, `mere-exposure-effect`, `millers-law`, `peak-end-rule`, `postels-law`, `power-law-of-practice`, `serial-position-effect`, `goal-gradient-effect`, `social-proof`, `steering-law`, `teslers-law`, `von-restorff-effect`, `webers-law`, `zeigarnik-effect`.
 
 ### Addressed within another entry (10)
 
 - `primacy-effect`, `recency-effect` → `serial-position-effect`.
 - Gestalt grouping principles `law-of-pragnanz`, `law-of-proximity`, `law-of-similarity`, `law-of-closure`, `law-of-continuity`, `law-of-common-region`, `common-fate`, `uniform-connectedness` → `gestalt-principles`.
 
-### Planned at the 2026-11-20 baseline: 22 topics (now 12 planned, 3 drafted, 7 published from this list)
+### Planned at the 2026-11-20 baseline: 22 topics (now 11 planned, 3 drafted, 8 published from this list)
 
 | Priority | Topics |
 |---|---|
 | Foundational (2 remaining) | `loss-aversion`, `framing-effect` |
-| Core professional (12; `social-proof`, `goal-gradient-effect`, `zeigarnik-effect` published 2026-11-23; `postels-law`, `power-law-of-practice`, `webers-law` 2026-11-24; `cognitive-ease` 2026-12-04) | ~~`social-proof`~~, ~~`goal-gradient-effect`~~, ~~`zeigarnik-effect`~~, ~~`postels-law`~~, ~~`power-law-of-practice`~~, ~~`webers-law`~~, ~~`cognitive-ease`~~, `mere-exposure-effect`, `decision-fatigue`, `status-quo-bias`, `confirmation-bias`, `availability-heuristic` |
+| Core professional (12; `social-proof`, `goal-gradient-effect`, `zeigarnik-effect` published 2026-11-23; `postels-law`, `power-law-of-practice`, `webers-law` 2026-11-24; `cognitive-ease`, `mere-exposure-effect` 2026-12-04) | ~~`social-proof`~~, ~~`goal-gradient-effect`~~, ~~`zeigarnik-effect`~~, ~~`postels-law`~~, ~~`power-law-of-practice`~~, ~~`webers-law`~~, ~~`cognitive-ease`~~, ~~`mere-exposure-effect`~~, `decision-fatigue`, `status-quo-bias`, `confirmation-bias`, `availability-heuristic` |
 | Specialist (7) | `fechners-law`, `ikea-effect`, `endowment-effect`, `sunk-cost-effect`, `parkinsons-law`, `occams-razor`, `pareto-principle` |
 
 The priority split follows the current D-129 backlog, adjusted for `default-effect` already being published. Candidate hosts from D-129 (`endowment-effect` → `loss-aversion`; `status-quo-bias` → `default-effect`) must still be checked against the actual explanations before any taxonomy status changes.
@@ -184,5 +184,14 @@ Research synthesis is recorded in `docs/DOMAIN_2_BATCH_1_RESEARCH.md`. Key corre
 - Sources: 9 records in `content/sources/cognition-hci.ts` — Kahneman 2011 (bibliographic only), Alter & Oppenheimer 2009, Oppenheimer 2008, Dechêne et al. 2010, Brashier & Marsh 2020, Reber et al. 2004, Muhmenthaler & Meier 2026 (abstracts), Yagi et al. 2023 (English abstract), Taylor et al. 2020 (full text). 8 `doi-verified`; Kahneman has no DOI or URL.
 - Visuals: Level-1 plate `cognitiveEasePlate`; Level-2 figure `cognitive-ease.judgement`. No formula.
 - Relations to published entries only; back-links from `aesthetic-usability-effect`, `cognitive-load-theory`, `recognition-over-recall`.
-- **Next authorised Domain 2 topic:** `mere-exposure-effect` (rebuild). Taxonomy: `concept` in `laws-effects/memory-attention-effects`.
+- Next topic after this batch: `mere-exposure-effect` (done in Batch 10 below).
 
+## Batch 10 — Mere Exposure Effect (2026-12-04) — published and pushed
+
+**`mere-exposure-effect` published**: `concept` in `laws-effects/memory-attention-effects` (taxonomy unchanged). Evidence `peer-reviewed`: repeated exposure can raise liking for simple stimuli in controlled experiments; the curve can rise then fall with stimulus-type and procedural moderators; the mechanism is unsettled; no effect on usability, trust or quality, and no universal number of exposures, is established.
+
+- **Rebuild note.** First completed 2026-11-24 as local commit `6350cd2`, lost with the session container (see Batch 9). Rebuilt on 2026-12-04 from the reviewed text, with the review corrections (contributors as initials) included.
+- Sources: 7 new records in `content/sources/cognition-hci.ts` — Zajonc 1968 (read in full), Bornstein 1989 (not read; database summary and secondary report only), Bornstein & D'Agostino 1992, Monahan, Murphy & Zajonc 2000, Montoya et al. 2017, Hekkert, Thurgood & Whitfield 2013, Zajonc 2001 (abstracts); plus the existing Reber et al. 2004. All 8 `doi-verified`.
+- Visuals: Level-1 plate `mereExposurePlate`; Level-2 figure `mere-exposure-effect.curves` (illustrative shapes, no scale). No formula.
+- Relations to published entries only; back-links from `cognitive-ease` and `aesthetic-usability-effect`.
+- **Next authorised Domain 2 topic:** `decision-fatigue` (rebuild). Taxonomy: `cognitive-bias` in `laws-effects/decision-biases`.

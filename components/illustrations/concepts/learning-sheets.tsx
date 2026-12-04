@@ -2612,6 +2612,67 @@ export const cognitiveEasePlate: IllustrationEntry = {
 };
 
 /* ------------------------------------------------------------------ */
+/* Mere exposure: repeated exposure, later evaluation, boundaries       */
+/* ------------------------------------------------------------------ */
+const MEE_TICKS = Array.from({ length: 10 }, (_, i) => i);
+
+export const mereExposurePlate: IllustrationEntry = {
+  slug: "mere-exposure-effect",
+  title: "Mere exposure effect plate",
+  canvas: "sheet",
+  description:
+    "A conceptual sheet in four panels, not data. Top left, 'Repeated exposure': shape A is seen once (one tick) and shape B ten times (ten ticks), with nothing else added. An arrow leads to the top right panel, 'Later evaluation': the question 'Which do you like?' with shape B selected and the note 'often rated higher, not always'. Bottom left, 'Boundary conditions': stimulus type, duration and timing, already very familiar, too many exposures. Bottom right, 'Not the same as': recognised is not liked, liked is not trusted, familiar is not usable.",
+  key: [
+    { n: "1", label: "Mere exposure", detail: "the stimulus is only made perceivable, repeatedly, with no reward or new information (Zajonc, 1968)" },
+    { n: "2", label: "A change in liking", detail: "more often seen stimuli tend to be rated more favourably; the effect is a tendency, not a guarantee" },
+    { n: "3", label: "Boundary conditions", detail: "stimulus type, exposure duration, sequence and rating timing change the curve, which can rise then fall; effects may be absent for very familiar stimuli (Montoya et al., 2017; Zajonc, 1968)" },
+    { n: "4", label: "Separate judgements", detail: "liking is not recognition, trust or usability; each needs its own evidence" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={188} h={146} title="Repeated exposure">
+        <rect x={20} y={42} width={22} height={22} rx={3} fill="none" stroke={S.ink} strokeWidth="1.4" {...hair} />
+        <UiText x={52} y={57}>A · seen once</UiText>
+        <line x1={52} y1={66} x2={52} y2={76} stroke={S.ink} strokeWidth="2" />
+        <circle cx={31} cy={100} r={11} fill="none" stroke={S.ink} strokeWidth="1.4" {...hair} />
+        <UiText x={52} y={104}>B · seen 10 times</UiText>
+        {MEE_TICKS.map((i) => (
+          <line key={i} x1={52 + i * 8} y1={113} x2={52 + i * 8} y2={123} stroke={S.ink} strokeWidth="2" />
+        ))}
+        <UiText x={20} y={145} tone="ink2">nothing else added</UiText>
+      </Card>
+      <Link from={[196, 81]} to={[210, 81]} />
+      <Card x={212} y={8} w={180} h={146} title="Later evaluation">
+        <UiText x={224} y={56}>Which do you like?</UiText>
+        <UiChip x={224} y={66} w={60} label="A" />
+        <UiChip x={292} y={66} w={60} label="B" selected />
+        <UiText x={224} y={122} tone="ink2">often rated higher,</UiText>
+        <UiText x={224} y={142} tone="ink2">not always</UiText>
+      </Card>
+      <Card x={8} y={170} w={188} h={122} title="Boundary conditions">
+        <UiText x={20} y={214}>stimulus type</UiText>
+        <UiText x={20} y={234}>duration and timing</UiText>
+        <UiText x={20} y={254}>already very familiar</UiText>
+        <UiText x={20} y={274}>too many exposures</UiText>
+      </Card>
+      <Card x={212} y={170} w={180} h={122} title="Not the same as">
+        <UiText x={224} y={214}>recognised ≠ liked</UiText>
+        <UiText x={224} y={234}>liked ≠ trusted</UiText>
+        <UiText x={224} y={254}>familiar ≠ usable</UiText>
+      </Card>
+      {detail && (
+        <>
+          <Marker x={184} y={20} n={1} />
+          <Marker x={380} y={20} n={2} />
+          <Marker x={184} y={182} n={3} />
+          <Marker x={380} y={182} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+/* ------------------------------------------------------------------ */
 /* Postel's Law: tolerant input, strict checks, consistent output       */
 /* ------------------------------------------------------------------ */
 export const postelsLawPlate: IllustrationEntry = {
