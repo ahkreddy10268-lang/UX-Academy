@@ -61,7 +61,7 @@ Latest generated coverage (2026-12-04, after Status Quo Bias, regenerated with `
 |---|---|
 | Foundational (2 remaining) | `loss-aversion`, `framing-effect` |
 | Core professional (12; `social-proof`, `goal-gradient-effect`, `zeigarnik-effect` published 2026-11-23; `postels-law`, `power-law-of-practice`, `webers-law` 2026-11-24; `cognitive-ease`, `mere-exposure-effect`, `decision-fatigue`, `status-quo-bias` 2026-12-04) | ~~`social-proof`~~, ~~`goal-gradient-effect`~~, ~~`zeigarnik-effect`~~, ~~`postels-law`~~, ~~`power-law-of-practice`~~, ~~`webers-law`~~, ~~`cognitive-ease`~~, ~~`mere-exposure-effect`~~, ~~`decision-fatigue`~~, ~~`status-quo-bias`~~, `confirmation-bias`, `availability-heuristic` |
-| Specialist (7) | `fechners-law`, `ikea-effect`, `endowment-effect`, `sunk-cost-effect`, `parkinsons-law`, `occams-razor`, `pareto-principle` |
+| Specialist (7; `fechners-law` addressed within `webers-law`, 2026-12-14, D-138) | ~~`fechners-law`~~, `ikea-effect`, `endowment-effect`, `sunk-cost-effect`, `parkinsons-law`, `occams-razor`, `pareto-principle` |
 
 The priority split follows the current D-129 backlog, adjusted for `default-effect` already being published. Candidate hosts from D-129 (`endowment-effect` → `loss-aversion`; `status-quo-bias` → `default-effect`) must still be checked against the actual explanations before any taxonomy status changes.
 
@@ -83,7 +83,11 @@ Source candidates to verify before drafting:
 
 Implemented on `claude/domain-completion-20261123`: 11 records were added to `content/sources/cognitive-effects.ts`, both entry drafts were added and indexed, and both plates were registered. Only `kahneman-tversky-1979` currently has a recorded Crossref match; the other ten records remain `bibliographic` until `npm run sources:verify` checks them. Both entries remain `drafted` pending the repository's complete verification and QA sequence. Differences between meta-analyses are explained by scope, operationalisation and methods rather than averaged away.
 
-## Later domains
+## After Domain 2 — v1.0 blocks (D-135, D-138)
+
+Once Domain 2 is complete, work follows `docs/V1_CONTENT_SCOPE.md` (Blocks B → C → D → E → F), not the canonical domain order. The working method above is unchanged.
+
+## Later domains (after v1.0)
 
 Proceed through the remaining domains in the exact order in `content/taxonomy.ts`. At each domain start, regenerate coverage and derive that domain's published / addressed-within / planned inventory from the repository. Do not copy stale counts from this plan.
 

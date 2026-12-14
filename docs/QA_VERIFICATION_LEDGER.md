@@ -1048,3 +1048,16 @@ Change impact: shared CSS (new button, tab, option and chip variants) and about 
 | Browser suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46 | PASS |
 | a11y / crawl | 10 + 8 routes, light and dark | 0 violations / 0 problems | PASS |
 | Screenshots | library 390/1440, view switch, entry tabs, quiz answered, Colour Studio tabs, SUS | One control style throughout | PASS |
+
+## 2026-12-14 — v1.0 scope approved; Fechner and POUR addressed within (D-138), on `ff27d57`
+
+Change impact: two `coveredBy` values in `content/taxonomy.ts` and docs. Content, docs:generate, build and the affected pages were checked.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Check | `npm run check` | 649/649 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | All taxonomy, link and depth checks pass; 125 published, 25 addressed within | PASS |
+| Generated docs | `npm run docs:generate` | Coverage 125 / +25 within / 408 planned | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Pages | crawl of 7 affected routes; a11y on 3 | 200s, 0 problems / 0 violations; `/library/pour` and `/library/fechners-law` read "Explained within" with a link to the host; Accessibility path step unchanged and resolves to WCAG | PASS |
+| Suites | e2e, atlas | 44/44, 36/36 | PASS |

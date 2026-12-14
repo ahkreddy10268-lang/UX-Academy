@@ -1,6 +1,6 @@
 # v1.0 content scope — draft shortlist for owner editing
 
-_Drafted 2026-12-14. Status: **proposal, awaiting the owner's edits.** Nothing here changes the frozen taxonomy, D-129 or the learning paths. Recorded as D-135 in `docs/DECISION_LOG.md`._
+_Drafted 2026-12-14. Status: **approved by the owner 2026-12-14, with four trims** (below). Nothing here changes the frozen taxonomy structure, D-129 or the learning paths. Recorded as D-135 and D-138 in `docs/DECISION_LOG.md`._
 
 ## Why a v1.0 scope
 
@@ -16,13 +16,19 @@ The taxonomy (561 topics) is a map of the whole discipline. It is not a backlog.
 ## Relation to D-133 (sequential domain completion)
 
 - **Domain 2 continues first, as D-133 already says.** This needs no change.
-- **After Domain 2, v1.0 replaces strict domain-by-domain order with the blocks below.** This is the change the owner needs to confirm. Within a block, D-133's working method (batches of up to four, review pass, push) stays as it is.
+- **After Domain 2, v1.0 replaces strict domain-by-domain order with the blocks below** (owner-confirmed 2026-12-14). Order: A → B → C → D → E → F. Within a block, D-133's working method (batches of up to four, review pass, push) stays as it is.
 
-## The shortlist (62 entries)
+## The shortlist (55 entries, after the owner's trims)
 
-How to edit: strike a row to drop it, or add a slug from `docs/KNOWLEDGE_TAXONOMY.md`. A topic may still end up "addressed within" another entry if the host really teaches it; that counts as done.
+**Owner trims (2026-12-14).** These topics are taught inside a stronger host entry and count as "addressed within":
+- `fechners-law` → `webers-law`. Applied.
+- `pour` → `wcag`. Applied.
+- `informed-consent` → `research-ethics`. Applied when the host is published.
+- `alignment`, `repetition` and `scale` → `visual-design-principles`. Applied when the host is published.
 
-### Block A — finish Domain 2, UX Laws & Cognitive Effects (12)
+The reasons are in `docs/CONTENT_AUDIT.md` (session 2026-12-14). A further topic may still end up addressed within another entry if the host really teaches it; that counts as done.
+
+### Block A — finish Domain 2, UX Laws & Cognitive Effects (11)
 
 | # | Topic | State |
 |---|---|---|
@@ -34,10 +40,10 @@ How to edit: strike a row to drop it, or add a slug from `docs/KNOWLEDGE_TAXONOM
 | 6 | `endowment-effect` | planned; may be addressed within `loss-aversion` |
 | 7 | `sunk-cost-effect` | planned |
 | 8 | `ikea-effect` | planned |
-| 9 | `fechners-law` | planned; may be addressed within `webers-law` |
-| 10 | `pareto-principle` | planned |
-| 11 | `parkinsons-law` | planned |
-| 12 | `occams-razor` | planned |
+| — | ~~`fechners-law`~~ | addressed within `webers-law` (applied) |
+| 9 | `pareto-principle` | planned |
+| 10 | `parkinsons-law` | planned |
+| 11 | `occams-razor` | planned |
 
 ### Block B — a core for the five empty subjects (10, two each)
 
@@ -51,17 +57,19 @@ The first entry in each pair is that subject's foundation; the second is its mos
 | Emerging & Specialised Disciplines | `human-ai-interaction` | `conversational-ux` |
 | Design Practice & Technical Literacy | `design-critique` | `prototyping` |
 
-### Block C — Accessibility & Inclusive Design core (10) → 12 published
+### Block C — Accessibility & Inclusive Design core (9) → 11 published
 
-`pour` · `inclusive-design` · `semantic-html` · `keyboard-accessibility` · `focus-management` · `aria` · `screen-readers` · `accessible-forms` · `non-colour-indicators` · `cognitive-accessibility`
+~~`pour`~~ (addressed within `wcag`) · `inclusive-design` · `semantic-html` · `keyboard-accessibility` · `focus-management` · `aria` · `screen-readers` · `accessible-forms` · `non-colour-indicators` · `cognitive-accessibility`
 
-### Block D — UI & Visual Design core (10) → 11 published
+### Block D — UI & Visual Design core (6) → 7 published
 
-`visual-design-principles` · `alignment` · `visual-contrast` · `white-space` · `scale` · `repetition` · `grid-systems` · `information-density` · `iconography` · `graphic-design`
+`visual-design-principles` (host for alignment, repetition and scale) · `visual-contrast` · `white-space` · `grid-systems` · `information-density` · `iconography`
 
-### Block E — UX Research core (10) → 19 published
+`graphic-design` moves out of v1.0 (a discipline overview; it is better written after the principles it summarises).
 
-`research-questions` · `participant-recruitment` · `research-ethics` · `informed-consent` · `surveys` · `diary-studies` · `moderated-testing` · `affinity-mapping` · `thematic-analysis` · `personas`
+### Block E — UX Research core (9) → 18 published
+
+`research-questions` · `participant-recruitment` · `research-ethics` (host for informed consent) · `surveys` · `diary-studies` · `moderated-testing` · `affinity-mapping` · `thematic-analysis` · `personas`
 
 ### Block F — Typography & Colour and Product Strategy (10, five each)
 
@@ -72,10 +80,10 @@ The first entry in each pair is that subject's foundation; the second is its mos
 
 | Measure | Now | v1.0 |
 |---|---|---|
-| Published entries | 125 | about 187 |
+| Published entries | 125 | about 180 |
 | Subjects with no published entry | 5 | 0 |
 | Domains complete | 2 (Fundamentals, Design Systems) | 3 (+ UX Laws) |
-| Share of the 561-topic map | 22 % | about 33 % (37 % with topics addressed within) |
+| Share of the 561-topic map | 22 % | about 32 % (37 % with topics addressed within) |
 
 The last row is deliberately not the headline. v1.0 is defined by the three promises above, not by a percentage.
 
@@ -85,8 +93,8 @@ The last row is deliberately not the headline. v1.0 is defined by the three prom
 2. **After Block B:** no empty subject pages.
 3. **After Blocks C–F:** v1.0.
 
-## Open questions for the owner
+## Owner answers (2026-12-14)
 
-1. Is the order of blocks right? An alternative is to do Block C (Accessibility) before Block B: it has the larger everyday value, but it leaves empty subject pages for longer.
-2. Is the block size right? Ten entries is a usable core for C, D and E; for F, five each is a starting point only.
-3. Should v1.0 go live after Block A, or only once all blocks are done?
+1. **Order:** empty subjects (Block B) before Accessibility (Block C).
+2. **Trims:** all four proposed trims accepted (above).
+3. **Release:** go live after Block A (Domain 2 complete), then after each block. Each merge to `main` still needs the owner's explicit go-ahead at that time.
