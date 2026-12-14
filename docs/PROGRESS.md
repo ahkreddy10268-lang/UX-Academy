@@ -607,3 +607,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - The loss-aversion plate did not show a steeper loss side. It is now computed from a new, tested `lib/formulas/decision.ts` (prospect-theory value function, T&K 1992 medians) with a dotted mirror of the gain side. Markers moved off text on all three plates.
 - All gates and site-wide suites PASS (QA ledger). Domain 2: 27 published, 11 within, 8 planned.
 - **Next:** `confirmation-bias`, then `availability-heuristic`, then the specialist topics; then ask the owner about the merge to `main`.
+
+## Session 78 (cont.) — Confirmation Bias published (2026-12-14)
+
+- New `cognitive-bias` entry in `decision-biases`: three stages (search, evaluation, testing), the positive-test-strategy qualification (Klayman & Ha), motivated and argumentative accounts, UX practice (interview questions, blind coding, pre-registered analysis, consider-the-opposite). 12 sources, all DOI-verified and read at abstract level; no figure cited beyond what the abstracts report.
+- Plate: Wason's rule-discovery task as nested sets — tests inside a too-narrow guess always pass; only a test outside it reveals the error.
+- All gates and suites PASS. Domain 2: 28 published, 11 within, 7 planned.
+- **Next:** `availability-heuristic`.

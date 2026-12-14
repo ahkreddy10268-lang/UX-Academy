@@ -1078,3 +1078,19 @@ Change impact: three entries (content and status), one new formula module with t
 | Build | `npm run build` | 1000/1000 | PASS |
 | Entry review | `entry-review.cjs` ×3 | 24/24 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: confirmation-bias published, on `9e91a0f` + tree
+
+Change impact: one new entry, 12 new source records (and one corrected source note for `walasek-mullett-stewart-2024`), one plate, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <12 ids>` | 12/12 doi-verified; abstracts read via OpenAlex for all 12 (Lord et al. 1979 record truncated near its end, so its polarization result is not cited) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts confirmation-bias` | no integrity problems | PASS |
+| Check | `npm run check` | 655/655 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 28 published, 11 within, 7 planned | PASS |
+| Plate | `render-plates.tsx confirmation-bias`, light + dark | nested sets read correctly; no marker on text | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs confirmation-bias` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

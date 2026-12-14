@@ -795,6 +795,14 @@
     "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
+  "ditto-et-al-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "At Least Bias Is Bipartisan: A Meta-Analytic Comparison of Partisan Bias in Liberals and Conservatives",
+    "registeredYear": 2018,
+    "registeredContainer": "Perspectives on Psychological Science",
+    "similarity": 1
+  },
   "dixon-et-al-2024": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -1418,6 +1426,14 @@
     "registeredContainer": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
     "similarity": 1
   },
+  "hart-et-al-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Feeling validated versus being correct: A meta-analysis of selective exposure to information.",
+    "registeredYear": 2009,
+    "registeredContainer": "Psychological Bulletin",
+    "similarity": 1
+  },
   "hart-staveland-1988": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -1849,6 +1865,14 @@
     "registeredContainer": "Journal of Marketing Research",
     "similarity": 1
   },
+  "klayman-ha-1987": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Confirmation, disconfirmation, and information in hypothesis testing.",
+    "registeredYear": 1987,
+    "registeredContainer": "Psychological Review",
+    "similarity": 1
+  },
   "kohavi-et-al-2009": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -1894,6 +1918,14 @@
     "registeredTitle": "A systematic review of risky-choice framing effects",
     "registeredYear": 2023,
     "registeredContainer": "EXCLI Journal",
+    "similarity": 1
+  },
+  "kunda-1990": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The case for motivated reasoning.",
+    "registeredYear": 1990,
+    "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
   "kurosu-kashimura-1995": {
@@ -2029,6 +2061,14 @@
     "registeredContainer": "Journal of Product Innovation Management",
     "similarity": 1
   },
+  "lilienfeld-ammirati-landfield-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Giving Debiasing Away: Can Psychological Research on Correcting Cognitive Errors Promote Human Welfare?",
+    "registeredYear": 2009,
+    "registeredContainer": "Perspectives on Psychological Science",
+    "similarity": 1
+  },
   "loewenstein-prelec-1993": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -2043,6 +2083,22 @@
     "registeredTitle": "Toward an instance theory of automatization.",
     "registeredYear": 1988,
     "registeredContainer": "Psychological Review",
+    "similarity": 1
+  },
+  "lord-lepper-preston-1984": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Considering the opposite: A corrective strategy for social judgment.",
+    "registeredYear": 1984,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "lord-ross-lepper-1979": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Biased assimilation and attitude polarization: The effects of prior theories on subsequently considered evidence.",
+    "registeredYear": 1979,
+    "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
   "lovinger-2012-content-modelling": {
@@ -2246,6 +2302,14 @@
     "checkedAt": "2026-11-24",
     "httpStatus": 200
   },
+  "mercier-sperber-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Why do humans reason? Arguments for an argumentative theory",
+    "registeredYear": 2011,
+    "registeredContainer": "Behavioral and Brain Sciences",
+    "similarity": 1
+  },
   "microsoft-style-top-10": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -2281,6 +2345,14 @@
     "registeredTitle": "Evaluating multiepisode events: Boundary conditions for the peak-end rule.",
     "registeredYear": 2009,
     "registeredContainer": "Emotion",
+    "similarity": 1
+  },
+  "mohanani-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Cognitive Biases in Software Engineering: A Systematic Mapping Study",
+    "registeredYear": 2020,
+    "registeredContainer": "IEEE Transactions on Software Engineering",
     "similarity": 1
   },
   "molich-et-al-2004": {
@@ -2415,6 +2487,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-24",
     "httpStatus": 200
+  },
+  "nickerson-1998": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
+    "registeredYear": 1998,
+    "registeredContainer": "Review of General Psychology",
+    "similarity": 1
   },
   "nielsen-1992-heuristic": {
     "status": "doi-verified",
@@ -3317,6 +3397,14 @@
     "checkedAt": "2026-11-04",
     "httpStatus": 200
   },
+  "snyder-swann-1978": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Hypothesis-testing processes in social interaction.",
+    "registeredYear": 1978,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
   "sonderegger-sauer-2010": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -3791,6 +3879,14 @@
     "registeredTitle": "A meta-analysis of loss aversion in risky contexts",
     "registeredYear": 2024,
     "registeredContainer": "Journal of Economic Psychology",
+    "similarity": 1
+  },
+  "wason-1960": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "On the Failure to Eliminate Hypotheses in a Conceptual Task",
+    "registeredYear": 1960,
+    "registeredContainer": "Quarterly Journal of Experimental Psychology",
     "similarity": 1
   },
   "wdo-industrial-design-definition": {

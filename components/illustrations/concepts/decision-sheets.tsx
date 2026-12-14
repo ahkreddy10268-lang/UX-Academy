@@ -5,7 +5,7 @@
  * here are illustrative.
  */
 import type { IllustrationEntry } from "../illustration-types";
-import { Marker, S, UiChip, UiText } from "../system/sheet";
+import { Marker, S, UiChip, UiText, Verdict } from "../system/sheet";
 import { Card } from "./learning-sheets";
 import { prospectCurve, prospectValue } from "@/lib/formulas/decision";
 
@@ -441,5 +441,54 @@ export const statusQuoBiasPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate];
+export const confirmationBiasPlate: IllustrationEntry = {
+  slug: "confirmation-bias",
+  title: "Confirmation bias plate",
+  canvas: "sheet",
+  description:
+    "Wason's rule-discovery task drawn as nested sets. An outer region is labelled 'Hidden rule: any ascending triple'; inside it, a smaller shaded region is labelled 'Your guess: rises by 2'. Inside the guess, the triples 8 10 12 and 20 22 24 each get a tick: tests that fit the guess always pass. Outside the guess but inside the rule, 1 2 3 also gets a tick, with the note 'fits the rule, breaks the guess'. Outside both, 6 4 2 gets a cross. A lower band, 'Where it shows up', has three chips: Search, Evaluate and Test.",
+  key: [
+    { n: "1", label: "Your guess", detail: "a hypothesis narrower than the truth; in Wason's task most people's first guess was narrower than the real rule (any ascending triple)" },
+    { n: "2", label: "Tests that fit the guess", detail: "every triple chosen to fit the guess also fits the real rule, so the answer is always yes and the error never shows; this is the positive test strategy (Klayman and Ha 1987)" },
+    { n: "3", label: "A test outside the guess", detail: "1 2 3 breaks the guess but still gets a yes, which proves the guess too narrow; only tests your hypothesis says should fail can reveal this" },
+    { n: "4", label: "Three stages", detail: "the same tilt appears when choosing what to read (search), judging how convincing evidence is (evaluate) and choosing cases or questions (test)" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={384} h={204} title="Testing a guess about a hidden rule">
+        <rect x={20} y={40} width={360} height={132} rx={8} fill="none" stroke={S.ruleStrong} strokeWidth="1.1" strokeDasharray="5 4" {...hair} />
+        <UiText x={232} y={60} tone="ink2">Hidden rule:</UiText>
+        <UiText x={232} y={78} tone="ink2">any ascending triple</UiText>
+        <rect x={30} y={50} width={190} height={114} rx={6} fill={S.soft} stroke={S.ink2} strokeWidth="1.1" {...hair} />
+        <UiText x={42} y={72} weight={600}>Your guess: rises by 2</UiText>
+        <UiChip x={42} y={88} w={86} label="8 10 12" />
+        <Verdict x={146} y={100} ok />
+        <UiChip x={42} y={126} w={86} label="20 22 24" />
+        <Verdict x={146} y={138} ok />
+        <UiChip x={232} y={96} w={66} label="1 2 3" selected />
+        <Verdict x={316} y={108} ok />
+        <UiText x={232} y={142} tone="ink2">fits the rule,</UiText>
+        <UiText x={232} y={160} tone="ink2">breaks the guess</UiText>
+        <UiChip x={30} y={180} w={66} label="6 4 2" />
+        <Verdict x={114} y={192} ok={false} />
+        <UiText x={132} y={197} tone="ink2">outside both</UiText>
+      </Card>
+      <Card x={8} y={220} w={384} h={72} title="Where it shows up">
+        <UiChip x={18} y={252} w={112} label="Search" />
+        <UiChip x={142} y={252} w={112} label="Evaluate" />
+        <UiChip x={266} y={252} w={112} label="Test" />
+      </Card>
+      {detail && (
+        <>
+          <Marker x={30} y={160} n={1} />
+          <Marker x={186} y={120} n={2} />
+          <Marker x={356} y={108} n={3} />
+          <Marker x={372} y={232} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate];
 export default plates;

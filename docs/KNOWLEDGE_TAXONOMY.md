@@ -101,7 +101,7 @@ Empirical laws of human performance and the cognitive effects popularised as 'la
 - ◻️ Sunk Cost Effect — *Cognitive bias* · `sunk-cost-effect`
 - ✅ Status Quo Bias — *Cognitive bias* · `status-quo-bias`
 - ◻️ Availability Heuristic — *Cognitive bias* · `availability-heuristic`
-- ◻️ Confirmation Bias — *Cognitive bias* · `confirmation-bias`
+- ✅ Confirmation Bias — *Cognitive bias* · `confirmation-bias`
 - ✅ Decision Fatigue — *Cognitive bias* · `decision-fatigue`
 
 ## 3. Cognition, Behaviour & Human Factors (`psychology`)
