@@ -27,8 +27,8 @@ function Checkout() {
           <span aria-hidden className="absolute left-3 right-3 top-1/2 h-0.5 -translate-y-1/2 bg-rule-strong" />
           {["Basket", "Delivery", "Pay"].map((s, i) => (
             <span key={s} className="relative flex flex-col items-center gap-1 bg-surface px-1">
-              <span className={`grid h-5 w-5 place-items-center rounded-full text-[11px] font-semibold ${i < 2 ? "bg-accent text-surface" : "border border-rule-strong bg-surface text-ink-3"}`}>{i + 1}</span>
-              <span className="text-[11px] text-ink-2">{s}</span>
+              <span className={`grid h-5 w-5 place-items-center rounded-full text-2xs font-semibold ${i < 2 ? "bg-accent text-surface" : "border border-rule-strong bg-surface text-ink-3"}`}>{i + 1}</span>
+              <span className="text-2xs text-ink-2">{s}</span>
             </span>
           ))}
         </div>
@@ -40,20 +40,20 @@ function Checkout() {
         <Field label="Postcode" />
       </div>
       {/* common region + similarity: delivery options */}
-      <p className="mt-5 text-[11px] font-semibold text-ink">Delivery</p>
+      <p className="mt-5 text-2xs font-semibold text-ink">Delivery</p>
       <div className="relative mt-1.5 grid grid-cols-2 gap-2">
         <Pin n={3} className="-left-[2.6rem] top-2" />
         <Pin n={2} className="-right-2 -top-2.5" />
         {["Standard · free", "Next day · £4"].map((o, i) => (
-          <div key={o} className={`rounded-md border p-2 text-[11px] ${i === 0 ? "border-accent bg-accent-wash text-accent-ink" : "border-rule bg-soft text-ink-2"}`}>
+          <div key={o} className={`rounded-md border p-2 text-2xs ${i === 0 ? "border-accent bg-accent-wash text-accent-ink" : "border-rule bg-soft text-ink-2"}`}>
             <span className={`mb-1 block h-3 w-3 rounded-full border ${i === 0 ? "border-accent bg-accent" : "border-line-control bg-surface"}`} />
             {o}
           </div>
         ))}
       </div>
       <div className="mt-5 flex items-center justify-between">
-        <span className="text-[11px] text-ink-2 underline">Back to basket</span>
-        <span className="rounded-sm bg-accent px-3 py-1.5 text-[11px] font-semibold text-surface">Continue to payment</span>
+        <span className="text-2xs text-ink-2 underline">Back to basket</span>
+        <span className="rounded-sm bg-accent px-3 py-1.5 text-2xs font-semibold text-surface">Continue to payment</span>
       </div>
     </div>
     </div>

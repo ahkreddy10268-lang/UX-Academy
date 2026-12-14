@@ -47,3 +47,7 @@ Owner request (2026-12-04): after the known issues, audit the whole site for UI 
 1. **Small, no-decision fixes:** UI-A2, UI-A5, UI-A6.
 2. **Decide the 11 px question (UI-A3).** Then do UI-A3 and UI-A4.
 3. **UI-A1 as a planned migration:** add the shared variants first, then one component per commit, with the keyboard and devices suites after each.
+
+## Status (2026-12-14)
+
+UI-A2, A3, A4, A5 and A6 are fixed (D-136 for A3 and A4; the owner chose 12 px). UI-A1 is still open.

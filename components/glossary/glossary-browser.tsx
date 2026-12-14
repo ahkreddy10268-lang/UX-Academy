@@ -55,7 +55,7 @@ export function GlossaryBrowser({ items }: { items: GlossaryItem[] }) {
                 <div key={g.slug} id={g.slug} className="grid scroll-mt-36 gap-1 py-4 sm:grid-cols-[14rem_1fr] sm:gap-6">
                   <dt className="t-sub text-ink">
                     {g.term}
-                    {g.hasEntry && <span className="ml-2 align-middle text-[11px] font-medium uppercase tracking-[0.08em] text-accent-ink">entry</span>}
+                    {g.hasEntry && <span className="ml-2 align-middle text-2xs font-medium uppercase tracking-[0.08em] text-accent-ink">entry</span>}
                   </dt>
                   <dd>
                     <p className="text-ink-2">{g.definition}</p>

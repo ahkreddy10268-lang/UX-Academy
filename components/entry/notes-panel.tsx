@@ -31,7 +31,7 @@ export function NotesPanel({ slug, title }: { slug: string; title: string }) {
         onChange={(e) => setDraft(e.target.value)}
         rows={6}
         placeholder="Write in your own words — what it means, where you would use it, questions to follow up."
-        className="mt-2 w-full resize-y rounded-sm border border-line-control bg-surface px-3 py-2 font-serif text-base leading-relaxed text-ink placeholder:text-ink-3"
+        className="field mt-2 resize-y font-serif !text-base leading-relaxed placeholder:text-ink-3"
       />
       <p className="mt-1 text-xs text-ink-3" aria-live="polite">
         {draft !== null ? "Saving…" : saved ? `Saved ${new Date(saved.updatedAt).toLocaleString()} · stored only in this browser` : "Notes are stored only in this browser. Export them from My learning."}

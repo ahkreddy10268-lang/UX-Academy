@@ -98,7 +98,7 @@ const EXAMPLES: Record<string, () => ReactNode> = {
     <Panel label="Icon family · 20 px grid · 1.5 stroke">
       <ul className="grid grid-cols-3 gap-3 sm:grid-cols-6">
         {(["home", "learn", "library", "ai", "practice", "labs", "formula", "layers", "sources", "glossary", "compare", "grid", "graph", "me", "search", "bookmark", "check", "clock"] as IconName[]).map((n) => (
-          <li key={n} className="flex flex-col items-center gap-1.5 rounded-sm border border-rule p-2 text-[11px] text-ink-2">
+          <li key={n} className="flex flex-col items-center gap-1.5 rounded-sm border border-rule p-2 text-2xs text-ink-2">
             <Icon name={n} />
             {n}
           </li>

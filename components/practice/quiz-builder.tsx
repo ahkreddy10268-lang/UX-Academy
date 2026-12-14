@@ -33,7 +33,7 @@ export function QuizBuilder({ questions, links, domains }: { questions: Q[]; lin
       </div>
     );
 
-  const select = "mt-1 h-10 w-full rounded-sm border border-line-control bg-surface px-2";
+  const select = "field mt-1";
   return (
     <form
       className="space-y-5 rounded-sm border border-rule bg-surface p-6"

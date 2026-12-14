@@ -39,7 +39,7 @@ function useTimers() {
 function Frame({ children, title }: { children: React.ReactNode; title: string }) {
   return (
     <div className="overflow-hidden rounded-md border border-rule-strong bg-surface">
-      <div className="border-b border-rule bg-soft px-3 py-1.5 font-mono text-[11px] text-ink-3">{title}</div>
+      <div className="border-b border-rule bg-soft px-3 py-1.5 font-mono text-2xs text-ink-3">{title}</div>
       <div className="space-y-3 p-4">{children}</div>
     </div>
   );

@@ -27,7 +27,7 @@ function NavList({ pathname, collapsible, onNavigate }: { pathname: string; coll
     <div className="space-y-4">
       {navGroups.map((g) => (
         <div key={g.id}>
-          <p className={`label px-3 text-[0.6875rem] ${collapsible ? "collapse-hide" : ""}`} id={`nav-${g.id}-${collapsible ? "s" : "d"}`}>
+          <p className={`label px-3 ${collapsible ? "collapse-hide" : ""}`} id={`nav-${g.id}-${collapsible ? "s" : "d"}`}>
             {g.label}
           </p>
           {collapsible && <span aria-hidden className="collapse-show mx-auto my-1 block h-px w-6 bg-rule" />}

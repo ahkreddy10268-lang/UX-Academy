@@ -128,7 +128,7 @@ export function NasaTlxCalculator() {
                 <span className="formula tabular text-ink-2">{ratings[i]}</span>
               </label>
               <input id={`tlx-${i}`} type="range" min={0} max={100} step={5} value={ratings[i]} onChange={(e) => setRatings((x) => x.map((y, j) => (j === i ? Number(e.target.value) : y)))} className="mt-1 w-full" />
-              <div className="flex justify-between text-[11px] text-ink-3">
+              <div className="flex justify-between text-2xs text-ink-3">
                 <span>{name === "Performance" ? "Perfect" : "Very low"}</span>
                 <span>{name === "Performance" ? "Failure" : "Very high"}</span>
               </div>

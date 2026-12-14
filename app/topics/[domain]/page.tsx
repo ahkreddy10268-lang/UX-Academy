@@ -102,9 +102,9 @@ export default async function DomainPage({ params }: PageProps<"/topics/[domain]
                         <li key={t.slug}>
                           <Link href={parent ? `/library/${parent.slug}` : `/library/${t.slug}`} className="inline-flex flex-wrap items-center gap-1.5 rounded-xs border border-rule-strong px-2 py-1 text-sm text-ink-2 hover:border-ink-3 hover:text-ink">
                             {t.title}
-                            <span className="text-[11px] text-ink-3">{TYPE_LABEL[t.type]}</span>
+                            <span className="text-2xs text-ink-3">{TYPE_LABEL[t.type]}</span>
                             <StatusTag status="addressed" />
-                            {parent && <span className="text-[11px] text-ink-3">explained in {parent.title} →</span>}
+                            {parent && <span className="text-2xs text-ink-3">explained in {parent.title} →</span>}
                           </Link>
                         </li>
                       );
@@ -120,7 +120,7 @@ export default async function DomainPage({ params }: PageProps<"/topics/[domain]
                       <li key={t.slug}>
                         <Link href={`/library/${t.slug}`} className="inline-flex flex-wrap items-center gap-1.5 rounded-xs border border-dashed border-rule-strong px-2 py-1 text-sm text-ink-2 hover:border-ink-3 hover:text-ink">
                           {t.title}
-                          <span className="text-[11px] text-ink-3">{TYPE_LABEL[t.type]}</span>
+                          <span className="text-2xs text-ink-3">{TYPE_LABEL[t.type]}</span>
                           <StatusTag status={topicStatus(t)} />
                         </Link>
                       </li>

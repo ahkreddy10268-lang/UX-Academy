@@ -79,8 +79,11 @@ Each family has a solid `base` (plates), an `ink` (text and lines on its wash) a
 | Quotes, analogies | `.t-quote` | Newsreader italic |
 | Lede | `.t-lede` (sans) / `.t-lede-serif` (concept and lesson heroes) | |
 | Long-form reading | `.prose-read` | Newsreader 18/28, max 70ch |
-| Labels | `.label` | Plex Sans 12/600, +0.06em uppercase — the only uppercase |
+| Labels | `.label` | Plex Mono 12/500, +0.08em uppercase (`--text-2xs`). Recolour with `!text-*` (the class is unlayered). Never rebuild it from utilities |
 | Formulas, data | `.formula` `.tabular` | Plex Mono / tabular figures |
+| Fields | `.field`, `.field-lg` | `.field` 40px, text-sm; `.field-lg` 44px, text-base, for primary search and the controls in its row |
+
+**Size floor (D-136):** 12px (`--text-2xs`, the `text-2xs` utility) is the smallest UI text size. Nothing below it outside figures; the one exception is superscript citation markers, which scale with their text (D-128). Badges, tags (`.subject-tag`) and metadata use `text-2xs`.
 
 **Why:** Plex Sans headings make the workspace feel like a tool. They are compact, legible at 13–16px in navigation, and engineered in character. Newsreader is kept where the reader shifts into study mode, so the contrast between the two fonts marks "you are now reading". The risk is that two voices could look inconsistent. The mitigation is that each page family uses exactly one title voice (see PAGE_TEMPLATES.md).
 

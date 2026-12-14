@@ -17,7 +17,7 @@ const TONE_ICON: Record<string, string> = { neutral: "", ok: "✓", error: "⚠"
 
 function Mark({ n }: { n?: number }) {
   if (!n) return null;
-  return <span className="ml-1.5 inline-grid h-5 w-5 shrink-0 place-items-center rounded-full bg-ink font-mono text-[11px] font-semibold text-surface">{n}</span>;
+  return <span className="ml-1.5 inline-grid h-5 w-5 shrink-0 place-items-center rounded-full bg-ink font-mono text-2xs font-semibold text-surface">{n}</span>;
 }
 
 function Element({ el }: { el: MockElement }) {
@@ -125,7 +125,7 @@ function Element({ el }: { el: MockElement }) {
         <div className="grid grid-cols-3 gap-1.5">
           {el.items.map((m, i) => (
             <div key={i} className="rounded-xs border border-rule px-2 py-1.5">
-              <p className="truncate text-[11px] text-ink-3">{m.label}</p>
+              <p className="truncate text-2xs text-ink-3">{m.label}</p>
               <p className="text-sm font-semibold text-ink">{m.value}</p>
             </div>
           ))}
@@ -190,7 +190,7 @@ export function MockScreen({ mock, label, verdict }: { mock: Mock; label?: strin
         <div className="flex items-center gap-1.5 border-b border-rule bg-soft px-3 py-1.5">
           <span className="h-2 w-2 rounded-full bg-rule-strong" />
           <span className="h-2 w-2 rounded-full bg-rule-strong" />
-          <span className="ml-2 truncate font-mono text-[11px] text-ink-3">{mock.title}</span>
+          <span className="ml-2 truncate font-mono text-2xs text-ink-3">{mock.title}</span>
         </div>
         <div className="space-y-2.5 p-3">
           {mock.elements.map((el, i) => (
@@ -203,7 +203,7 @@ export function MockScreen({ mock, label, verdict }: { mock: Mock; label?: strin
         <ol className="mt-2 space-y-1 text-xs text-ink-2">
           {mock.notes.map((n) => (
             <li key={n.n} className="flex gap-2">
-              <span aria-hidden className="mt-px inline-grid h-5 w-5 shrink-0 place-items-center rounded-full bg-ink font-mono text-[11px] font-semibold text-surface">
+              <span aria-hidden className="mt-px inline-grid h-5 w-5 shrink-0 place-items-center rounded-full bg-ink font-mono text-2xs font-semibold text-surface">
                 {n.n}
               </span>
               <span>

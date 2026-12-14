@@ -60,7 +60,7 @@ export function SearchTrigger() {
         <span className="truncate text-ink-3">
           Search<span className="hidden sm:inline"> concepts, formulas, methods…</span>
         </span>
-        <kbd className="ml-auto hidden rounded-xs border border-rule bg-soft px-1.5 font-mono text-[11px] leading-5 text-ink-3 md:inline">⌘K</kbd>
+        <kbd className="ml-auto hidden rounded-xs border border-rule bg-soft px-1.5 font-mono text-2xs leading-5 text-ink-3 md:inline">⌘K</kbd>
       </button>
       <dialog
         ref={dialog}

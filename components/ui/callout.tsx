@@ -30,8 +30,8 @@ export function Callout({ role, label, children, className = "", landmark = true
   const Tag = landmark ? "aside" : "div";
   return (
     <Tag role={landmark ? undefined : "note"} className={`${r.cls} rounded-md border border-rule border-l-[3px] border-l-c bg-soft p-5 ${className}`} aria-label={label ?? r.label}>
-      <p className="flex items-center gap-2 font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-ink-2">
-        <span aria-hidden className="grid h-5 w-5 place-items-center rounded-xs bg-c-wash font-mono text-[11px] normal-case tracking-normal text-c-ink">
+      <p className="label flex items-center gap-2 !text-ink-2">
+        <span aria-hidden className="grid h-5 w-5 place-items-center rounded-xs bg-c-wash font-mono text-2xs normal-case tracking-normal text-c-ink">
           {r.glyph}
         </span>
         {label ?? r.label}

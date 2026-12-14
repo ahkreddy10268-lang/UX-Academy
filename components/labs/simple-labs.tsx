@@ -8,7 +8,7 @@ import { useLocalJson, writeLocal } from "@/lib/store/local";
 import { Bars } from "./charts";
 
 const box = "rounded-sm border border-rule bg-surface";
-const ctl = "mt-1 h-10 w-full rounded-sm border border-line-control bg-surface px-2 text-sm";
+const ctl = "field mt-1";
 
 function Slider({ label, value, min, max, step = 1, onChange, unit = "" }: { label: string; value: number; min: number; max: number; step?: number; onChange: (v: number) => void; unit?: string }) {
   const id = `s-${label.replace(/\W+/g, "-")}`;

@@ -1020,3 +1020,16 @@ Change impact: three UI components (entry action row, subject page eyebrow, home
 | e2e / e2e-redesign | `tests/browser/e2e.cjs`, `e2e-redesign.cjs` | 44/44, 66/66 | PASS |
 | Keyboard / devices / atlas | `keyboard.cjs`, `devices.cjs`, `atlas.cjs` | 45/45, 155/155, 36/36 | PASS |
 | a11y / crawl | `/`, `/library`, `/library/status-quo-bias`, `/topics/laws-effects` | 0 violations / 0 problems | PASS |
+
+## 2026-12-14 — UI-A3, UI-A4 (12 px floor, `.field` family; D-136), on `541edd5`
+
+Change impact: shared CSS (`.subject-tag`, new `.field-lg`) and about 30 components, so the whole browser set was run.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Check | `npm run check` | 649/649 tests, typecheck, lint | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Rendered audit | scratch Playwright script, 13 routes × 390/1440 px | No overflow. No text under 12 px outside figures, except superscript citation markers (D-128). No hand-styled inputs except the compound home search box | PASS |
+| Browser suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46 | PASS |
+| a11y / crawl | 10 routes | 0 violations / 0 problems | PASS |
+| Screenshots | `/library` 390 px, `/topics` 1440 px | Fields aligned; search row 44 px | PASS |

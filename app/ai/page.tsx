@@ -56,7 +56,7 @@ export default function AiLibraryPage() {
                   <span className="font-mono text-xs text-ink-3">0{m.n}</span>
                   <span className="t-sub mt-1 block text-lg text-ink group-hover:underline group-hover:underline-offset-4">{m.title}</span>
                   <span className="mt-0.5 block text-sm text-ink-2">{m.question}</span>
-                  <span className="mt-2 block font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">{aiPatternsFor(m.id).length} patterns</span>
+                  <span className="label mt-2 block">{aiPatternsFor(m.id).length} patterns</span>
                 </a>
               </li>
             ))}
@@ -79,7 +79,7 @@ export default function AiLibraryPage() {
                 <p className="t-sub mt-1 text-ink-2">{m.question}</p>
                 <p className="mt-3 text-sm text-ink-2">{m.summary}</p>
                 <p className="mt-3 rounded-md border border-rule bg-soft px-3 py-2 text-sm text-ink-2">
-                  <span className="font-mono text-[11px] font-medium uppercase tracking-[0.06em] text-ink">If it goes wrong · </span>
+                  <span className="label !text-ink">If it goes wrong · </span>
                   {m.risk}
                 </p>
               </div>
@@ -91,7 +91,7 @@ export default function AiLibraryPage() {
                       <span className="mt-1 line-clamp-3 text-sm text-ink-2">{p.summary}</span>
                       <span className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 pt-3 text-xs">
                         <EvidenceMark evidence={p.evidence} />
-                        {p.demo && <span className="font-mono text-[11px] uppercase tracking-[0.06em] text-ink-2">Live demo</span>}
+                        {p.demo && <span className="label !text-ink-2">Live demo</span>}
                       </span>
                     </Link>
                   </li>

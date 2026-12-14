@@ -151,7 +151,7 @@ export function LibraryExplorer({
   const domainCounts = new Map(domains.map((d) => [d.id, docs.filter((x) => x.domain === d.id && x.status !== "planned").length]));
   const noFilters = !f.q && active === 0;
 
-  const control = "mt-1 h-10 w-full rounded-sm border border-line-control bg-surface px-2.5 text-sm";
+  const control = "field mt-1";
   const selects: [keyof Filters, string, string[][], boolean?][] = [
     ["domain", "Subject", [["", "All subjects"], ...domains.map((d) => [d.id, d.title])]],
     ["sub", "Subcategory", [["", f.domain ? "All subcategories" : "Choose a subject first"], ...subOptions.map((x) => [x.id, x.title])], !f.domain],
@@ -203,7 +203,7 @@ export function LibraryExplorer({
                 value={f.q}
                 onChange={(e) => set("q", e.target.value)}
                 placeholder="Titles, definitions, full text…"
-                className="h-11 w-full rounded-sm border border-line-control bg-surface pl-10 pr-3 text-base"
+                className="field field-lg !pl-10"
               />
             </div>
           </div>
@@ -212,7 +212,7 @@ export function LibraryExplorer({
               <label htmlFor={`${ids}-sort`} className="text-xs font-medium text-ink-2">
                 Sort
               </label>
-              <select id={`${ids}-sort`} className={`${control} h-11`} value={f.sort} onChange={(e) => set("sort", e.target.value as Sort)}>
+              <select id={`${ids}-sort`} className="field field-lg mt-1" value={f.sort} onChange={(e) => set("sort", e.target.value as Sort)}>
                 <option value="">{f.q.trim() ? "Best match" : "Title A–Z"}</option>
                 {Object.entries(SORT_LABEL)
                   .filter(([k]) => f.q.trim() || k !== "title")

@@ -156,10 +156,10 @@ export function SteeringLab() {
               <line x1={left} x2={left + A} y1={cy - W / 2} y2={cy - W / 2} className="stroke-ink" strokeWidth={2} />
               <line x1={left} x2={left + A} y1={cy + W / 2} y2={cy + W / 2} className="stroke-ink" strokeWidth={2} />
               <rect x={left + A} y={cy - W / 2} width={START} height={W} rx={4} className="fill-ok-wash stroke-ok" strokeWidth={1.5} />
-              <text x={left - START / 2} y={cy + W / 2 + 18} textAnchor="middle" className="fill-ink-2 text-[11px]">
+              <text x={left - START / 2} y={cy + W / 2 + 18} textAnchor="middle" className="fill-ink-2 text-2xs">
                 start
               </text>
-              <text x={left + A + START / 2} y={cy + W / 2 + 18} textAnchor="middle" className="fill-ink-2 text-[11px]">
+              <text x={left + A + START / 2} y={cy + W / 2 + 18} textAnchor="middle" className="fill-ink-2 text-2xs">
                 finish
               </text>
             </svg>

@@ -53,7 +53,7 @@ export default async function SystemDocPage({ params }: PageProps<"/system/[sect
           <DocSection id="overview" kicker="Purpose" title="Overview">
             {d.problem && (
               <p className="max-w-read rounded-md border border-rule bg-soft px-4 py-3 text-sm text-ink-2">
-                <span className="font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-ink">Problem · </span>
+                <span className="label !text-ink">Problem · </span>
                 {d.problem}
               </p>
             )}
