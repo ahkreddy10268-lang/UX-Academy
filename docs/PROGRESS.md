@@ -630,3 +630,11 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - Plate: one mug, buyer and owner, with WTP and WTA ticks on one value scale (labelled illustrative), and what the gap depends on.
 - All gates and suites PASS. Domain 2: 30 published, 11 within, 5 planned.
 - **Next:** `sunk-cost-effect`.
+
+## Session 78 (cont.) — Sunk Cost Effect published (2026-12-14)
+
+- New `cognitive-bias` entry, evidence `peer-reviewed` with qualifications: utilization versus progress decisions; the Roth, Robbert & Straus (2015) meta-analysis (d ≈ 0.50 over 100 effect sizes, highly heterogeneous; weaker with time since payment for things already paid for, stronger after long gaps in project funding); small or null results (Friedman et al. 2007; Ashraf, Berry & Shapiro 2010) and a small field effect (Ho, Png & Reza 2018); accounts: "don't waste", self-justification, project completion, rational reasons. UX practice: kill criteria for design projects, reading post-payment usage (payment depreciation, screening), honest cancellation flows.
+- The meta-analysis was read in full from its open-access EconStor copy (the publisher page required sign-in, which was not bypassed). Staw 1976 and Arkes & Blumer 1985 had no readable abstract and are cited through it.
+- Plate: a timeline split at "Now" (spent versus still to come) and the two decision types.
+- Back-link added from `status-quo-bias`. All gates and suites PASS. Domain 2: 31 published, 11 within, 4 planned.
+- **Next:** `ikea-effect`.

@@ -150,6 +150,30 @@
     "checkedAt": "2026-11-11",
     "httpStatus": 200
   },
+  "arkes-ayton-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The sunk cost and Concorde effects: Are humans less rational than lower animals?",
+    "registeredYear": 1999,
+    "registeredContainer": "Psychological Bulletin",
+    "similarity": 1
+  },
+  "arkes-blumer-1985": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The psychology of sunk cost",
+    "registeredYear": 1985,
+    "registeredContainer": "Organizational Behavior and Human Decision Processes",
+    "similarity": 1
+  },
+  "ashraf-berry-shapiro-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Can Higher Prices Stimulate Product Use? Evidence from a Field Experiment in Zambia",
+    "registeredYear": 2010,
+    "registeredContainer": "American Economic Review",
+    "similarity": 1
+  },
   "atkinson-shiffrin-1968": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -364,6 +388,14 @@
     "registeredTitle": "Using thematic analysis in psychology",
     "registeredYear": 2006,
     "registeredContainer": "Qualitative Research in Psychology",
+    "similarity": 1
+  },
+  "brockner-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Escalation of Commitment to a Failing Course of Action: Toward Theoretical Progress",
+    "registeredYear": 1992,
+    "registeredContainer": "The Academy of Management Review",
     "similarity": 1
   },
   "brooke-1996": {
@@ -639,6 +671,14 @@
     "registeredTitle": "A meta-analysis of query theory, a psychological process account of framing effects",
     "registeredYear": 2025,
     "registeredContainer": "Journal of Risk and Uncertainty",
+    "similarity": 1
+  },
+  "conlon-garland-1993": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "THE ROLE OF PROJECT COMPLETION INFORMATION IN RESOURCE ALLOCATION DECISIONS.",
+    "registeredYear": 1993,
+    "registeredContainer": "Academy of Management Journal",
     "similarity": 1
   },
   "conrad-et-al-2010": {
@@ -1058,6 +1098,14 @@
     "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
+  "friedman-et-al-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Searching for the sunk cost fallacy",
+    "registeredYear": 2007,
+    "registeredContainer": "Experimental Economics",
+    "similarity": 1
+  },
   "frohlich-1993": {
     "status": "doi-verified",
     "checkedAt": "2026-11-13",
@@ -1187,6 +1235,14 @@
     "registeredTitle": "Designing for usability:  key principles and what designers think",
     "registeredYear": 1985,
     "registeredContainer": "Communications of the ACM",
+    "similarity": 1
+  },
+  "gourville-soman-1998": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Payment Depreciation: the Behavioral Effects of Temporally Separating Payments From Consumption",
+    "registeredYear": 1998,
+    "registeredContainer": "Journal of Consumer Research",
     "similarity": 1
   },
   "govuk-agile-phases": {
@@ -1589,6 +1645,14 @@
     "registeredContainer": "Quarterly Journal of Experimental Psychology",
     "similarity": 1
   },
+  "ho-png-reza-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Sunk Cost Fallacy in Driving the World’s Costliest Cars",
+    "registeredYear": 2018,
+    "registeredContainer": "Management Science",
+    "similarity": 1
+  },
   "hoekstra-et-al-2014": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -1854,6 +1918,14 @@
     "registeredYear": 2003,
     "registeredContainer": "Educational Psychologist",
     "similarity": 1
+  },
+  "keil-mann-rai-2000": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Why Software Projects Escalate: An Empirical Analysis and Test of Four Theoretical Models1, 2",
+    "registeredYear": 2000,
+    "registeredContainer": "MIS Quarterly",
+    "similarity": 0.91
   },
   "keiningham-et-al-2007": {
     "status": "doi-verified",
@@ -2288,6 +2360,14 @@
     "registeredTitle": "Nine Ways to Reduce Cognitive Load in Multimedia Learning",
     "registeredYear": 2003,
     "registeredContainer": "Educational Psychologist",
+    "similarity": 1
+  },
+  "mcafee-mialon-mialon-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "DO SUNK COSTS MATTER?",
+    "registeredYear": 2010,
+    "registeredContainer": "Economic Inquiry",
     "similarity": 1
   },
   "mcdonald-2012-think-aloud-survey": {
@@ -3282,6 +3362,14 @@
     "registeredContainer": "Interacting with Computers",
     "similarity": 1
   },
+  "roth-robbert-straus-2015": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "On the sunk-cost effect in economic decision-making: a meta-analytic review",
+    "registeredYear": 2014,
+    "registeredContainer": "Business Research",
+    "similarity": 1
+  },
   "rugg-mcgeorge-1997": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -3509,6 +3597,14 @@
     "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
+  "soman-2001": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The mental accounting of sunk time costs: why time is not like money",
+    "registeredYear": 2001,
+    "registeredContainer": "Journal of Behavioral Decision Making",
+    "similarity": 1
+  },
   "sonderegger-sauer-2010": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -3553,6 +3649,14 @@
     "registeredYear": 1973,
     "registeredContainer": "Quarterly Journal of Experimental Psychology",
     "similarity": 0.67
+  },
+  "staw-1976": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Knee-deep in the big muddy: a study of escalating commitment to a chosen course of action",
+    "registeredYear": 1976,
+    "registeredContainer": "Organizational Behavior and Human Performance",
+    "similarity": 1
   },
   "storybook-interaction-tests": {
     "status": "url-reachable",

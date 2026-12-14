@@ -587,5 +587,50 @@ export const endowmentEffectPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate, endowmentEffectPlate];
+export const sunkCostEffectPlate: IllustrationEntry = {
+  slug: "sunk-cost-effect",
+  title: "Sunk cost effect plate",
+  canvas: "sheet",
+  description:
+    "A timeline split by a vertical line labelled 'Now'. Left of it, a dashed block labelled 'Spent', with 'can't be recovered' beneath. Right of it, two chips, 'Future cost' and 'Future benefit', with 'still to come' beneath. A lower band, 'Same pull, two decisions', has two rows: 'Use what you paid for' with 'weaker as time passes', and 'Keep funding a project' with 'stronger after long gaps'.",
+  key: [
+    { n: "1", label: "Spent", detail: "money, time or effort already invested that cannot be recovered; the sunk cost effect is a greater tendency to continue once it has been invested (Arkes and Blumer, as reported by Roth, Robbert and Straus 2015)" },
+    { n: "2", label: "Now", detail: "the decision point; standard theory compares options only from here forward" },
+    { n: "3", label: "Still to come", detail: "future costs and benefits; reputation, new information and budget limits are future consequences too, which is why attending to past costs is sometimes reasonable (McAfee, Mialon and Mialon 2010)" },
+    { n: "4", label: "Two decisions", detail: "in a meta-analysis the effect was moderate on average and highly variable; for things already paid for it weakened as time passed, for project funding it was stronger after long gaps between decisions (Roth, Robbert and Straus 2015)" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={384} h={168} title="Decide from now on">
+        <line x1={196} y1={50} x2={196} y2={132} stroke={S.ink} strokeWidth="1.3" {...hair} />
+        <UiText x={204} y={60} weight={600}>Now</UiText>
+        <rect x={30} y={78} width={150} height={28} rx={5} fill={S.sunken} stroke={S.ruleStrong} strokeWidth="1" strokeDasharray="3 2.5" {...hair} />
+        <UiText x={105} y={97} anchor="middle" tone="ink2" weight={600}>Spent</UiText>
+        <UiChip x={206} y={80} w={80} label="Future cost" />
+        <UiChip x={292} y={80} w={96} label="Future benefit" />
+        <line x1={24} y1={120} x2={376} y2={120} stroke={S.ruleStrong} strokeWidth="1.2" {...hair} />
+        <path d="M370 115 L377 120 L370 125" fill="none" stroke={S.ruleStrong} strokeWidth="1.2" {...hair} />
+        <UiText x={105} y={148} anchor="middle" tone="ink2">can't be recovered</UiText>
+        <UiText x={297} y={148} anchor="middle">still to come</UiText>
+        <UiText x={376} y={166} anchor="end" tone="ink2">time →</UiText>
+      </Card>
+      <Card x={8} y={184} w={384} h={108} title="Same pull, two decisions">
+        <UiChip x={18} y={212} w={172} label="Use what you paid for" />
+        <UiText x={202} y={229}>weaker as time passes</UiText>
+        <UiChip x={18} y={250} w={172} label="Keep funding a project" />
+        <UiText x={202} y={267}>stronger after long gaps</UiText>
+      </Card>
+      {detail && (
+        <>
+          <Marker x={30} y={68} n={1} />
+          <Marker x={256} y={56} n={2} />
+          <Marker x={372} y={60} n={3} />
+          <Marker x={372} y={196} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate, endowmentEffectPlate, sunkCostEffectPlate];
 export default plates;

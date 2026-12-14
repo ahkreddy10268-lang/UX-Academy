@@ -1126,3 +1126,19 @@ Change impact: one new entry, 10 new source records, one plate, one register rec
 | Build | `npm run build` | 1000/1000 | PASS |
 | Entry review | `entry-review.cjs endowment-effect` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: sunk-cost-effect published, on `6bd5931` + tree
+
+Change impact: one new entry, 13 new source records, one plate, one register record, one back-link in `status-quo-bias`, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <13 ids>` | 13/13 doi-verified; Roth et al. 2015 read in full (EconStor OA copy); 10 read at abstract level; Staw 1976 and Arkes & Blumer 1985 not read, cited through Roth et al. | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts sunk-cost-effect status-quo-bias` | no integrity problems | PASS |
+| Check | `npm run check` | 661/661 tests, typecheck, lint (first run caught a stock summary opening, reworded) | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 31 published, 11 within, 4 planned | PASS |
+| Plate | `render-plates.tsx sunk-cost-effect`, light + dark | reads correctly; chip widened so 'Future benefit' fits; no marker on text | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs sunk-cost-effect` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

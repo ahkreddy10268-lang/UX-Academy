@@ -192,6 +192,7 @@ export default defineEntry({
     { target: "decision-fatigue", type: "related-to", note: "Staying with the status quo is one of the less effortful choices decision fatigue describes." },
     { target: "choice-overload", type: "related-to", note: "Difficult choices can lead people to avoid deciding, which often means keeping the status quo." },
     { target: "jakobs-law", type: "related-to", note: "Users' preference for familiar conventions partly reflects real switching costs of learning new patterns." },
+    { target: "sunk-cost-effect", type: "related-to", note: "Both favour continuing the current course; the sunk cost effect ties persistence specifically to past, unrecoverable investment." },
     { target: "user-control-and-freedom", type: "applied-in", note: "Undo, previews and easy rollback lower the risk of change, so staying is a choice rather than a trap (design interpretation)." },
   ],
 

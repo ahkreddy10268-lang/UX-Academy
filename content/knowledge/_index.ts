@@ -102,35 +102,36 @@ import m98 from "./laws-effects/serial-position-effect";
 import m99 from "./laws-effects/social-proof";
 import m100 from "./laws-effects/status-quo-bias";
 import m101 from "./laws-effects/steering-law";
-import m102 from "./laws-effects/teslers-law";
-import m103 from "./laws-effects/von-restorff-effect";
-import m104 from "./laws-effects/webers-law";
-import m105 from "./laws-effects/zeigarnik-effect";
-import m106 from "./metrics/confidence-intervals";
-import m107 from "./metrics/nasa-tlx";
-import m108 from "./metrics/net-promoter-score";
-import m109 from "./metrics/sample-size-estimation";
-import m110 from "./metrics/system-usability-scale";
-import m111 from "./metrics/task-success-rate";
-import m112 from "./psychology/affordances";
-import m113 from "./psychology/cognitive-load-theory";
-import m114 from "./psychology/gulfs-of-execution-and-evaluation";
-import m115 from "./psychology/mental-models";
-import m116 from "./psychology/recognition-over-recall";
-import m117 from "./psychology/signifiers";
-import m118 from "./psychology/working-memory-model";
-import m119 from "./research/ab-testing";
-import m120 from "./research/card-sorting";
-import m121 from "./research/cognitive-walkthrough";
-import m122 from "./research/contextual-inquiry";
-import m123 from "./research/heuristic-evaluation";
-import m124 from "./research/in-depth-interviews";
-import m125 from "./research/think-aloud-protocol";
-import m126 from "./research/tree-testing";
-import m127 from "./research/usability-testing";
-import m128 from "./type-colour/colour-contrast-ratio";
-import m129 from "./type-colour/modular-type-scale";
-import m130 from "./visual/visual-hierarchy";
+import m102 from "./laws-effects/sunk-cost-effect";
+import m103 from "./laws-effects/teslers-law";
+import m104 from "./laws-effects/von-restorff-effect";
+import m105 from "./laws-effects/webers-law";
+import m106 from "./laws-effects/zeigarnik-effect";
+import m107 from "./metrics/confidence-intervals";
+import m108 from "./metrics/nasa-tlx";
+import m109 from "./metrics/net-promoter-score";
+import m110 from "./metrics/sample-size-estimation";
+import m111 from "./metrics/system-usability-scale";
+import m112 from "./metrics/task-success-rate";
+import m113 from "./psychology/affordances";
+import m114 from "./psychology/cognitive-load-theory";
+import m115 from "./psychology/gulfs-of-execution-and-evaluation";
+import m116 from "./psychology/mental-models";
+import m117 from "./psychology/recognition-over-recall";
+import m118 from "./psychology/signifiers";
+import m119 from "./psychology/working-memory-model";
+import m120 from "./research/ab-testing";
+import m121 from "./research/card-sorting";
+import m122 from "./research/cognitive-walkthrough";
+import m123 from "./research/contextual-inquiry";
+import m124 from "./research/heuristic-evaluation";
+import m125 from "./research/in-depth-interviews";
+import m126 from "./research/think-aloud-protocol";
+import m127 from "./research/tree-testing";
+import m128 from "./research/usability-testing";
+import m129 from "./type-colour/colour-contrast-ratio";
+import m130 from "./type-colour/modular-type-scale";
+import m131 from "./visual/visual-hierarchy";
 
 export const rawEntries: KnowledgeEntryInput[] = [
   m0,
@@ -263,5 +264,6 @@ export const rawEntries: KnowledgeEntryInput[] = [
   m127,
   m128,
   m129,
-  m130
+  m130,
+  m131
 ];
