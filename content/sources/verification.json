@@ -1010,6 +1010,14 @@
     "checkedAt": "2026-11-24",
     "httpStatus": 200
   },
+  "folkes-1988": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Availability Heuristic and Perceived Risk",
+    "registeredYear": 1988,
+    "registeredContainer": "Journal of Consumer Research",
+    "similarity": 1
+  },
   "forlizzi-battarbee-2004": {
     "status": "doi-verified",
     "checkedAt": "2026-11-19",
@@ -1534,6 +1542,14 @@
     "registeredContainer": "Social Science &amp; Medicine",
     "similarity": 1
   },
+  "hertwig-pachur-kurzenhauser-2005": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Judgments of Risk Frequencies: Tests of Possible Cognitive Mechanisms.",
+    "registeredYear": 2005,
+    "registeredContainer": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+    "similarity": 1
+  },
   "hertzum-2009-thinking-aloud": {
     "status": "doi-verified",
     "checkedAt": "2026-11-16",
@@ -2037,6 +2053,14 @@
     "registeredContainer": "Journal of Behavioral and Experimental Economics",
     "similarity": 1
   },
+  "lichtenstein-et-al-1978": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Judged frequency of lethal events.",
+    "registeredYear": 1978,
+    "registeredContainer": "Journal of Experimental Psychology: Human Learning and Memory",
+    "similarity": 1
+  },
   "licklider-1960": {
     "status": "doi-verified",
     "checkedAt": "2026-11-04",
@@ -2161,6 +2185,14 @@
     "registeredTitle": "Zeigarnik and von Restorff: The memory effects and the stories behind them",
     "registeredYear": 2020,
     "registeredContainer": "Memory &amp; Cognition",
+    "similarity": 1
+  },
+  "macleod-campbell-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Memory accessibility and probability judgments: An experimental evaluation of the availability heuristic.",
+    "registeredYear": 1992,
+    "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
   "madrian-shea-2001": {
@@ -3274,6 +3306,14 @@
     "registeredContainer": "Management Science",
     "similarity": 1
   },
+  "schwarz-et-al-1991": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Ease of retrieval as information: Another look at the availability heuristic.",
+    "registeredYear": 1991,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
   "seckler-2014-web-forms": {
     "status": "doi-verified",
     "checkedAt": "2026-11-16",
@@ -3566,6 +3606,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "tversky-kahneman-1973": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Availability: A heuristic for judging frequency and probability",
+    "registeredYear": 1973,
+    "registeredContainer": "Cognitive Psychology",
+    "similarity": 1
   },
   "tversky-kahneman-1974": {
     "status": "doi-verified",
@@ -3930,6 +3978,14 @@
     "registeredTitle": "Post-power law of practice: Comparing static and dynamical models of skill acquisition.",
     "registeredYear": 2026,
     "registeredContainer": "Journal of Experimental Psychology: Human Perception and Performance",
+    "similarity": 1
+  },
+  "weingarten-hutchinson-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Does ease mediate the ease-of-retrieval effect? A meta-analysis.",
+    "registeredYear": 2018,
+    "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
   "weiser-1991": {

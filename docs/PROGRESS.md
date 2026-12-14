@@ -614,3 +614,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - Plate: Wason's rule-discovery task as nested sets — tests inside a too-narrow guess always pass; only a test outside it reveals the error.
 - All gates and suites PASS. Domain 2: 28 published, 11 within, 7 planned.
 - **Next:** `availability-heuristic`.
+
+## Session 78 (cont.) — Availability Heuristic published (2026-12-14)
+
+- New `cognitive-bias` entry: content versus experience of recall (Schwarz et al. 1991, 6 vs 12 examples), the 2018 ease-of-retrieval meta-analysis (medium effect, ease mediates a third to half, publication bias), risk and product-failure evidence, and the regressed-frequency alternative (Hertwig et al. 2005). UX practice: count before concluding in synthesis, base rates in risk content, survey questions that ask for many examples.
+- Plate: the 6-versus-12 task as two cards, with exposure, memorability and imaginability as sources of availability.
+- All gates and suites PASS. Domain 2: 29 published, 11 within, 6 planned.
+- **Next:** Block A specialist topics, starting with `endowment-effect` (decide first whether it is addressed within `loss-aversion`).

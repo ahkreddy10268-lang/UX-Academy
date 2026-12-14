@@ -490,5 +490,54 @@ export const confirmationBiasPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate];
+/** A short list line standing in for one recalled example; dashed when retrieval is struggling. */
+function RecallLine({ x, y, w, struggling = false }: { x: number; y: number; w: number; struggling?: boolean }) {
+  return struggling ? (
+    <rect x={x} y={y} width={w} height={8} rx={3} fill="none" stroke={S.ink3} strokeWidth="0.9" strokeDasharray="3 3" {...hair} />
+  ) : (
+    <rect x={x} y={y} width={w} height={8} rx={3} fill={S.ink2} />
+  );
+}
+
+export const availabilityHeuristicPlate: IllustrationEntry = {
+  slug: "availability-heuristic",
+  title: "Availability heuristic plate",
+  canvas: "sheet",
+  description:
+    "Two cards compare the classic ease-of-retrieval task. Left, 'Recall 6 examples': six solid list lines, then 'Retrieval felt easy' and '→ “this must be common”'. Right, 'Recall 12 examples': twelve list lines in two columns, the last five dashed to show struggling recall, then 'Retrieval felt hard' and '→ “this must be rare”'. A lower band, 'What makes examples easy to recall', has three chips: Exposure, Memorability and Imaginability.",
+  key: [
+    { n: "1", label: "Few examples, easy recall", detail: "recalling 6 examples of one kind of behaviour felt easy and shifted people's self-ratings toward that behaviour (Schwarz et al. 1991)" },
+    { n: "2", label: "Many examples, hard recall", detail: "recalling 12 felt difficult and reversed the effect, although more examples were retrieved: the feeling of difficulty was read as 'rare'. When the difficulty could be blamed on something else, the effect disappeared" },
+    { n: "3", label: "What makes recall easy", detail: "in judgements of causes of death, biases were traced to exposure, memorability and imaginability, none of which is the same as frequency (Lichtenstein et al. 1978)" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={186} h={196} title="Recall 6 examples">
+        {[0, 1, 2, 3, 4, 5].map((i) => <RecallLine key={i} x={22} y={44 + i * 16} w={118 - (i % 3) * 18} />)}
+        <UiText x={22} y={160} weight={600}>Retrieval felt easy</UiText>
+        <UiText x={22} y={182} tone="ink2">→ “this must be common”</UiText>
+      </Card>
+      <Card x={206} y={8} w={186} h={196} title="Recall 12 examples">
+        {[0, 1, 2, 3, 4, 5].map((i) => <RecallLine key={`a${i}`} x={220} y={44 + i * 16} w={70 - (i % 3) * 10} />)}
+        {[0, 1, 2, 3, 4, 5].map((i) => <RecallLine key={`b${i}`} x={302} y={44 + i * 16} w={70 - (i % 3) * 10} struggling={i > 0} />)}
+        <UiText x={220} y={160} weight={600}>Retrieval felt hard</UiText>
+        <UiText x={220} y={182} tone="ink2">→ “this must be rare”</UiText>
+      </Card>
+      <Card x={8} y={212} w={384} h={80} title="What makes examples easy to recall">
+        <UiChip x={18} y={248} w={112} label="Exposure" />
+        <UiChip x={142} y={248} w={112} label="Memorability" />
+        <UiChip x={266} y={248} w={112} label="Imaginability" />
+      </Card>
+      {detail && (
+        <>
+          <Marker x={170} y={60} n={1} />
+          <Marker x={372} y={155} n={2} />
+          <Marker x={372} y={224} n={3} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate];
 export default plates;

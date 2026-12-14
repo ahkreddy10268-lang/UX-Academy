@@ -36,7 +36,7 @@ The reasons are in `docs/CONTENT_AUDIT.md` (session 2026-12-14). A further topic
 | 2 | `framing-effect` | published 2026-12-14 |
 | 3 | `anchoring-effect` | published 2026-12-14 |
 | 4 | `confirmation-bias` | published 2026-12-14 |
-| 5 | `availability-heuristic` | planned |
+| 5 | `availability-heuristic` | published 2026-12-14 |
 | 6 | `endowment-effect` | planned; may be addressed within `loss-aversion` |
 | 7 | `sunk-cost-effect` | planned |
 | 8 | `ikea-effect` | planned |

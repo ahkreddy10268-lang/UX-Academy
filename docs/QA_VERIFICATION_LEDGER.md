@@ -1094,3 +1094,19 @@ Change impact: one new entry, 12 new source records (and one corrected source no
 | Build | `npm run build` | 1000/1000 | PASS |
 | Entry review | `entry-review.cjs confirmation-bias` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: availability-heuristic published, on `6d8fba1` + tree
+
+Change impact: one new entry, 7 new source records, one plate, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <7 ids>` | 7/7 doi-verified; abstracts read for 6 (Schwarz et al. 1991 via a German-language PsycINFO abstract); T&K 1973 has no abstract in Crossref/OpenAlex and is cited only for origin | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts availability-heuristic` | no integrity problems | PASS |
+| Check | `npm run check` | 657/657 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 29 published, 11 within, 6 planned | PASS |
+| Plate | `render-plates.tsx availability-heuristic`, light + dark | reads correctly; no marker on text | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs availability-heuristic` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
