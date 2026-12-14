@@ -42,7 +42,7 @@ The reasons are in `docs/CONTENT_AUDIT.md` (session 2026-12-14). A further topic
 | 8 | `ikea-effect` | published 2026-12-14 |
 | — | ~~`fechners-law`~~ | addressed within `webers-law` (applied) |
 | 9 | `pareto-principle` | published 2026-12-14 |
-| 10 | `parkinsons-law` | planned |
+| 10 | `parkinsons-law` | published 2026-12-14 |
 | 11 | `occams-razor` | planned |
 
 ### Block B — a core for the five empty subjects (10, two each)

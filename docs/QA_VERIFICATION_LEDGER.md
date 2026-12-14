@@ -1177,3 +1177,19 @@ Change impact: one new entry, 6 new source records, a new formula module with 4 
 | Build | `npm run build` | 1000/1000 | PASS |
 | Entry review | `entry-review.cjs pareto-principle` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: parkinsons-law published, on `ed18ad6` + tree
+
+Change impact: one new entry, 7 new source records, one plate, one register record, one back-link (`doherty-threshold`), generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <7 ids>` | 7/7 doi-verified; five read at abstract level; Aronson & Landy 1967 and Bryan & Locke 1967 have no available abstract and are cited for title-level claims only | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts parkinsons-law` | no integrity problems | PASS |
+| Check | `npm run check` | exit 0; 671/671 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 34 published, 11 within, 1 planned | PASS |
+| Plate | `render-plates.tsx parkinsons-law`, light + dark | reads correctly; marker 2 moved off the column label | PASS |
+| Build | `npm run build` | exit 0; 1000/1000 | PASS |
+| Entry review | `entry-review.cjs parkinsons-law` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

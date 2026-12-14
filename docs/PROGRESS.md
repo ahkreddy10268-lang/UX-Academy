@@ -655,3 +655,11 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - Found and fixed a lint error (unescaped apostrophe) in the sunk-cost plate committed in `a1e198a`; earlier QA greps had shown only the test summary. `npm run check` exit code is now checked explicitly.
 - All gates and suites PASS. Domain 2: 33 published, 11 within, 2 planned.
 - **Next:** `parkinsons-law`.
+
+## Session 78 (cont.) — Parkinson's Law published (2026-12-14)
+
+- New `rule-of-thumb` entry in `popular-ux-laws`, evidence `practitioner-recommendation`: the satirical 1955 maxim (origin as reported by Laws of UX; essay not read), the excess-time effect carrying over to later tasks (Aronson & Gerard 1966; replication by Aronson & Landy 1967, title-level), the goal-setting reading (Bryan & Locke 1967, title-level), workload changing speed and quality within limits (KC & Terwiesch 2009; Tan & Netessine 2014), the planning fallacy as the opposing bias (Buehler, Griffin & Ross 1994) and project-scheduling models (Gutierrez & Kouvelis 1991). UX practice: keep task time within what users expect by removing work (prefill, autofill); no countdown pressure; realistic timeboxes from past durations.
+- Excluded: Ariely & Wertenbroch 2002 (retracted).
+- Plate: excess time carried over to a self-paced next task (lengths labelled illustrative) and a strip on the limits of pressure.
+- Back-link from `doherty-threshold`. All gates and suites PASS. Domain 2: 34 published, 11 within, 1 planned.
+- **Next:** `occams-razor` (last Block A topic); then ask the owner to approve the merge to `main`.

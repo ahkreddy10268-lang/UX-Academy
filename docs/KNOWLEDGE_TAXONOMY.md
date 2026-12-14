@@ -58,7 +58,7 @@ Empirical laws of human performance and the cognitive effects popularised as 'la
 - ✅ Tesler's Law — *Principle* · `teslers-law`
 - ✅ Postel's Law — *Principle* · `postels-law`
 - ✅ Doherty Threshold — *Rule of thumb* · `doherty-threshold`
-- ◻️ Parkinson's Law — *Rule of thumb* · `parkinsons-law`
+- ✅ Parkinson's Law — *Rule of thumb* · `parkinsons-law`
 - ◻️ Occam's Razor — *Rule of thumb* · `occams-razor`
 - ✅ Pareto Principle — *Rule of thumb* · `pareto-principle`
 

@@ -166,6 +166,22 @@
     "registeredContainer": "Organizational Behavior and Human Decision Processes",
     "similarity": 1
   },
+  "aronson-gerard-1966": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Beyond Parkinson's law: The effect of excess time on subsequent performance.",
+    "registeredYear": 1966,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "aronson-landy-1967": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Further steps beyond Parkinson's Law: A replication and extension of the excess time effect",
+    "registeredYear": 1967,
+    "registeredContainer": "Journal of Experimental Social Psychology",
+    "similarity": 1
+  },
   "ashraf-berry-shapiro-2010": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
@@ -437,6 +453,14 @@
     "registeredContainer": "Journal of Economic Literature",
     "similarity": 1
   },
+  "bryan-locke-1967": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Parkinson's Law as a goal-setting phenomenon",
+    "registeredYear": 1967,
+    "registeredContainer": "Organizational Behavior and Human Performance",
+    "similarity": 1
+  },
   "brynjolfsson-hu-simester-2011": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
@@ -454,6 +478,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "buehler-griffin-ross-1994": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Exploring the \"planning fallacy\": Why people underestimate their task completion times.",
+    "registeredYear": 1994,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
   },
   "burmistrov-et-al-2015": {
     "status": "doi-verified",
@@ -1474,6 +1506,14 @@
     "registeredContainer": "Field Methods",
     "similarity": 1
   },
+  "gutierrez-kouvelis-1991": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Parkinson's Law and Its Implications for Project Management",
+    "registeredYear": 1991,
+    "registeredContainer": "Management Science",
+    "similarity": 1
+  },
   "hagger-et-al-2016": {
     "status": "doi-verified",
     "checkedAt": "2026-12-04",
@@ -1965,6 +2005,14 @@
     "registeredTitle": "The Expertise Reversal Effect",
     "registeredYear": 2003,
     "registeredContainer": "Educational Psychologist",
+    "similarity": 1
+  },
+  "kc-terwiesch-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Impact of Workload on Service Time and Patient Safety: An Econometric Analysis of Hospital Operations",
+    "registeredYear": 2009,
+    "registeredContainer": "Management Science",
     "similarity": 1
   },
   "keil-mann-rai-2000": {
@@ -3834,6 +3882,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "tan-netessine-2014": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "When Does the Devil Make Work? An Empirical Study of the Impact of Workload on Worker Productivity",
+    "registeredYear": 2014,
+    "registeredContainer": "Management Science",
+    "similarity": 1
   },
   "tanstack-virtual": {
     "status": "url-reachable",

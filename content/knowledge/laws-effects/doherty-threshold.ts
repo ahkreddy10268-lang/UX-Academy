@@ -172,6 +172,7 @@ export default defineEntry({
     { target: "skeleton-screens", type: "applied-in", note: "Skeleton screens manage perceived latency for content that takes around a second or more to load." },
     { target: "keystroke-level-model", type: "related-to", note: "The KLM's R(t) operator accounts for system response time only when users must wait for it." },
     { target: "feedback-principle", type: "related-to", note: "Response-time targets decide how quickly feedback must arrive for it to read as part of the action." },
+    { target: "parkinsons-law", type: "contrasts-with", note: "The Doherty threshold concerns how fast the system responds; Parkinson's law concerns how long people take on a task given the time allowed." },
   ],
 
   lab: "feedback-lab",

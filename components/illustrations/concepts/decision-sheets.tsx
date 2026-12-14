@@ -739,5 +739,54 @@ export const paretoPrinciplePlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate, endowmentEffectPlate, sunkCostEffectPlate, ikeaEffectPlate, paretoPrinciplePlate];
+export const parkinsonsLawPlate: IllustrationEntry = {
+  slug: "parkinsons-law",
+  title: "Parkinson's law plate",
+  canvas: "sheet",
+  description:
+    "Two bands. Top, 'Excess time carries over': two rows, 'Ample' and 'Minimum'. Under the heading 'Time allowed', each row has a bar filling its allotted window, long for Ample and short for Minimum; an arrow leads to 'Next task, self-paced', where the Ample row's bar is longer than the Minimum row's. A note reads 'Lengths illustrative, not measured'. Bottom, 'Pressure has limits': 'More load' leads to 'Faster'; 'Sustained overload' leads to 'Slower, quality falls'.",
+  key: [
+    { n: "1", label: "Time allowed", detail: "in a laboratory experiment some participants were allowed too much time for a task and others the minimum; the time allowed can act as a goal that sets the pace (Bryan and Locke 1967)" },
+    { n: "2", label: "Next task, self-paced", detail: "those who had had excess time took longer on a later, similar task: once work has expanded it continues to require more time (Aronson and Gerard 1966)" },
+    { n: "3", label: "More load, faster", detail: "in hospital data, workers sped up as load increased (KC and Terwiesch 2009)" },
+    { n: "4", label: "Sustained overload", detail: "long periods of overwork slowed service and were associated with lower quality of care, so tighter deadlines are not a cure (KC and Terwiesch 2009)" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={384} h={160} title="Excess time carries over">
+        <UiText x={104} y={58} tone="ink2">Time allowed</UiText>
+        <UiText x={252} y={58} tone="ink2">Next task, self-paced</UiText>
+        <UiText x={18} y={86} weight={600}>Ample</UiText>
+        <rect x={104} y={72} width={112} height={20} rx={4} fill="none" stroke={S.ruleStrong} strokeWidth="1" strokeDasharray="3 2.5" {...hair} />
+        <rect x={106} y={74} width={108} height={16} rx={3} fill={S.ink2} />
+        <Arrow x1={222} x2={244} y={82} />
+        <rect x={252} y={74} width={124} height={16} rx={3} fill={S.ink2} />
+        <UiText x={18} y={126} weight={600}>Minimum</UiText>
+        <rect x={104} y={112} width={56} height={20} rx={4} fill="none" stroke={S.ruleStrong} strokeWidth="1" strokeDasharray="3 2.5" {...hair} />
+        <rect x={106} y={114} width={52} height={16} rx={3} fill={S.ink2} />
+        <Arrow x1={222} x2={244} y={122} />
+        <rect x={252} y={114} width={62} height={16} rx={3} fill={S.ink2} />
+        <UiText x={18} y={156} tone="ink3">Lengths illustrative, not measured</UiText>
+      </Card>
+      <Card x={8} y={176} w={384} h={116} title="Pressure has limits">
+        <UiChip x={18} y={206} w={150} label="More load" />
+        <Arrow x1={174} x2={204} y={218} />
+        <UiChip x={210} y={206} w={166} label="Faster" />
+        <UiChip x={18} y={248} w={150} label="Sustained overload" />
+        <Arrow x1={174} x2={204} y={260} />
+        <UiChip x={210} y={248} w={166} label="Slower, quality falls" selected />
+      </Card>
+      {detail && (
+        <>
+          <Marker x={204} y={44} n={1} />
+          <Marker x={372} y={102} n={2} />
+          <Marker x={372} y={190} n={3} />
+          <Marker x={190} y={238} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate, endowmentEffectPlate, sunkCostEffectPlate, ikeaEffectPlate, paretoPrinciplePlate, parkinsonsLawPlate];
 export default plates;
