@@ -8,6 +8,7 @@ import type { IllustrationEntry } from "../illustration-types";
 import { Marker, S, UiChip, UiText, Verdict } from "../system/sheet";
 import { Card } from "./learning-sheets";
 import { prospectCurve, prospectValue } from "@/lib/formulas/decision";
+import { paretoShareCurve, paretoTopShare } from "@/lib/formulas/distribution";
 
 const hair = { vectorEffect: "non-scaling-stroke" as const, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
 
@@ -610,7 +611,7 @@ export const sunkCostEffectPlate: IllustrationEntry = {
         <UiChip x={292} y={80} w={96} label="Future benefit" />
         <line x1={24} y1={120} x2={376} y2={120} stroke={S.ruleStrong} strokeWidth="1.2" {...hair} />
         <path d="M370 115 L377 120 L370 125" fill="none" stroke={S.ruleStrong} strokeWidth="1.2" {...hair} />
-        <UiText x={105} y={148} anchor="middle" tone="ink2">can't be recovered</UiText>
+        <UiText x={105} y={148} anchor="middle" tone="ink2">{"can't be recovered"}</UiText>
         <UiText x={297} y={148} anchor="middle">still to come</UiText>
         <UiText x={376} y={166} anchor="end" tone="ink2">time →</UiText>
       </Card>
@@ -676,5 +677,67 @@ export const ikeaEffectPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate, endowmentEffectPlate, sunkCostEffectPlate, ikeaEffectPlate];
+/* Pareto plate: concentration curves computed from Newman (2005), Eq. 28. */
+const PX = (p: number) => 72 + 150 * p;
+const PY = (w: number) => 172 - 120 * w;
+const paretoPath = (alpha: number) =>
+  paretoShareCurve(alpha, 80).map(([p, w], i) => `${i ? "L" : "M"}${PX(p).toFixed(1)} ${PY(w).toFixed(1)}`).join(" ");
+const TOP_21 = paretoTopShare(0.2, 2.1);
+const TOP_3 = paretoTopShare(0.2, 3);
+const pct = (v: number) => `${Math.round(v * 100)}%`;
+
+export const paretoPrinciplePlate: IllustrationEntry = {
+  slug: "pareto-principle",
+  title: "Pareto principle plate",
+  canvas: "sheet",
+  description: `A chart of share of effects against share of causes, ranked from largest. Three lines: a solid curve for a power law with exponent 2.1, a dashed curve for exponent 3 and a dotted diagonal for an even spread. A vertical guide at 20% of causes meets them at ${pct(TOP_21)}, ${pct(TOP_3)} and 20%, as the legend states: 'α 2.1 · ${pct(TOP_21)}', 'α 3 · ${pct(TOP_3)}', 'even · 20%', under the heading 'top 20% of causes'. A lower band, 'Use it to rank, then check', has three chips: Sort and chart, Weight severity, Check the tail.`,
+  key: [
+    { n: "1", label: "Top 20% of causes", detail: "the vertical guide; the share of effects it meets depends on how skewed the distribution is" },
+    { n: "2", label: "Computed shares", detail: `under a power law with exponent α > 2, the top fraction P holds P^((α−2)/(α−1)) of the total (Newman 2005): ${pct(TOP_21)} for α = 2.1, ${pct(TOP_3)} for α = 3; an exact 80/20 needs α ≈ 2.16` },
+    { n: "3", label: "Even spread", detail: "the diagonal, where 20% of causes give 20% of effects; real charts can be close to it, and then the Pareto chart gives little guidance" },
+    { n: "4", label: "How to use it", detail: "sort causes and chart the cumulative share, weight by severity, and check the tail before cutting it: rare items can be critical, and low use can reflect poor findability" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={384} h={204} title="How much do the top 20% hold?">
+        <line x1={72} y1={52} x2={72} y2={172} stroke={S.ruleStrong} strokeWidth="1.1" {...hair} />
+        <line x1={72} y1={172} x2={222} y2={172} stroke={S.ruleStrong} strokeWidth="1.1" {...hair} />
+        <line x1={PX(0.2)} y1={52} x2={PX(0.2)} y2={172} stroke={S.ink3} strokeWidth="1" strokeDasharray="2 3" {...hair} />
+        <line x1={PX(0)} y1={PY(0)} x2={PX(1)} y2={PY(1)} stroke={S.ink2} strokeWidth="1.1" strokeDasharray="1.5 3" {...hair} />
+        <path d={paretoPath(3)} fill="none" stroke={S.ink2} strokeWidth="1.4" strokeDasharray="5 3" {...hair} />
+        <path d={paretoPath(2.1)} fill="none" stroke={S.ink} strokeWidth="1.8" {...hair} />
+        <circle cx={PX(0.2)} cy={PY(TOP_21)} r={3.5} fill={S.ink} />
+        <circle cx={PX(0.2)} cy={PY(TOP_3)} r={3.5} fill={S.ink2} />
+        <circle cx={PX(0.2)} cy={PY(0.2)} r={3.5} fill={S.surface} stroke={S.ink2} strokeWidth="1" {...hair} />
+        <UiText x={64} y={57} anchor="end" tone="ink2">100%</UiText>
+        <UiText x={64} y={73} anchor="end" tone="ink2">effects</UiText>
+        <UiText x={PX(0.2)} y={188} anchor="middle" tone="ink2">20%</UiText>
+        <UiText x={222} y={188} anchor="middle" tone="ink2">100%</UiText>
+        <UiText x={222} y={204} anchor="end" tone="ink2">causes →</UiText>
+        <UiText x={236} y={62} tone="ink2">top 20% of causes</UiText>
+        <line x1={236} y1={86} x2={258} y2={86} stroke={S.ink} strokeWidth="1.8" {...hair} />
+        <UiText x={266} y={91} weight={600}>{`α 2.1 · ${pct(TOP_21)}`}</UiText>
+        <line x1={236} y1={116} x2={258} y2={116} stroke={S.ink2} strokeWidth="1.4" strokeDasharray="5 3" {...hair} />
+        <UiText x={266} y={121} weight={600}>{`α 3 · ${pct(TOP_3)}`}</UiText>
+        <line x1={236} y1={146} x2={258} y2={146} stroke={S.ink2} strokeWidth="1.1" strokeDasharray="1.5 3" {...hair} />
+        <UiText x={266} y={151}>even · 20%</UiText>
+      </Card>
+      <Card x={8} y={220} w={384} h={72} title="Use it to rank, then check">
+        <UiChip x={18} y={250} w={112} label="Sort and chart" />
+        <UiChip x={140} y={250} w={120} label="Weight severity" />
+        <UiChip x={270} y={250} w={112} label="Check the tail" />
+      </Card>
+      {detail && (
+        <>
+          <Marker x={PX(0.2) + 14} y={160} n={1} />
+          <Marker x={372} y={76} n={2} />
+          <Marker x={200} y={104} n={3} />
+          <Marker x={372} y={234} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate, endowmentEffectPlate, sunkCostEffectPlate, ikeaEffectPlate, paretoPrinciplePlate];
 export default plates;

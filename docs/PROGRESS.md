@@ -646,3 +646,12 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - Plate: build → finished → valued more, with a branch to failed or undone → effect fades; strip of proposed reasons.
 - Back-link from `endowment-effect`. All gates and suites PASS. Domain 2: 32 published, 11 within, 3 planned.
 - **Next:** `pareto-principle`.
+
+## Session 78 (cont.) — Pareto Principle published (2026-12-14)
+
+- New `rule-of-thumb` entry in `popular-ux-laws`, evidence `practitioner-recommendation`: 80/20 as a label, not a constant; the power-law share W = P^((α−2)/(α−1)) (Newman 2005, read in full); Pareto's income-distribution law (Persky 1992); testing claimed power laws (Clauset et al. 2009); fault concentration that shifts between releases (Fenton & Ohlsson 2000); search tools flattening sales concentration (Brynjolfsson et al. 2011). UX practice: Pareto charts of findings weighted by severity, re-measuring, not cutting the tail by default.
+- New formula module `lib/formulas/distribution.ts` with unit tests; the plate draws its curves and the top-20% shares from it.
+- The popular "80% of Italy's land" origin story (Laws of UX) is flagged as unconfirmed in the sources read.
+- Found and fixed a lint error (unescaped apostrophe) in the sunk-cost plate committed in `a1e198a`; earlier QA greps had shown only the test summary. `npm run check` exit code is now checked explicitly.
+- All gates and suites PASS. Domain 2: 33 published, 11 within, 2 planned.
+- **Next:** `parkinsons-law`.

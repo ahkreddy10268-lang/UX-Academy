@@ -1158,3 +1158,22 @@ Change impact: one new entry, 9 new source records, one plate, one register reco
 | Build | `npm run build` | 1000/1000 | PASS |
 | Entry review | `entry-review.cjs ikea-effect` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: pareto-principle published, on `9860997` + tree
+
+Change impact: one new entry, 6 new source records, a new formula module with 4 unit tests, one plate drawn from it, one register record, a lint fix in the sunk-cost plate, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+**Correction to the two previous rows.** `npm run check` for `a1e198a` (sunk-cost-effect) and `9860997` (ikea-effect) was recorded as PASS, but the QA command grepped only the test summary; lint was failing on an unescaped apostrophe in the sunk-cost plate (`react/no-unescaped-entities`). Tests, typecheck, build and browser suites did pass. Fixed in this change; `npm run check` now exits 0 and the exit code is checked.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <6 ids>` | 6/6 doi-verified; Newman 2005 read in full (arXiv); others at abstract level; Persky PDF 403, abstract only | PASS |
+| Formula | `vitest lib/formulas/formulas.test.ts -t power-law` | 4/4 (Newman's 86% example, 80/20 ⇒ α ≈ 2.161, curve shape, input validation) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts pareto-principle` | no integrity problems | PASS |
+| Check | `npm run check` | exit 0; 669/669 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 33 published, 11 within, 2 planned | PASS |
+| Plate | `render-plates.tsx pareto-principle`, light + dark | curves and shares computed from the formula; axis labels moved clear of marker 1 | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs pareto-principle` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

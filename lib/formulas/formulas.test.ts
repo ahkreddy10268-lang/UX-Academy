@@ -483,3 +483,28 @@ describe("prospect-theory value function (Tversky & Kahneman 1992)", () => {
     expect(() => prospectCurve(100, 1)).toThrow();
   });
 });
+
+import { paretoAlphaFor, paretoShareCurve, paretoTopShare } from "./distribution";
+
+describe("power-law concentration (Newman 2005, Eq. 28)", () => {
+  it("reproduces Newman's example: α = 2.1 puts about 86% with the top 20%", () => {
+    expect(paretoTopShare(0.2, 2.1)).toBeCloseTo(0.864, 3);
+  });
+  it("finds the exponent behind an 80/20 split and inverts exactly", () => {
+    const a = paretoAlphaFor(0.2, 0.8);
+    expect(a).toBeCloseTo(2.161, 3);
+    expect(paretoTopShare(0.2, a)).toBeCloseTo(0.8, 10);
+  });
+  it("gives a concave curve from (0,0) to (1,1) that is more top-heavy as α falls toward 2", () => {
+    const pts = paretoShareCurve(2.5, 10);
+    expect(pts[0]).toEqual([0, 0]);
+    expect(pts[10][1]).toBeCloseTo(1, 10);
+    for (let i = 1; i < pts.length; i++) expect(pts[i][1]).toBeGreaterThanOrEqual(pts[i][0]);
+    expect(paretoTopShare(0.2, 2.1)).toBeGreaterThan(paretoTopShare(0.2, 3));
+  });
+  it("rejects exponents at or below 2 and impossible splits", () => {
+    expect(() => paretoTopShare(0.2, 2)).toThrow();
+    expect(() => paretoTopShare(0, 2.5)).toThrow();
+    expect(() => paretoAlphaFor(0.5, 0.4)).toThrow();
+  });
+});

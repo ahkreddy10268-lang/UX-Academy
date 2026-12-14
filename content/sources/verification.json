@@ -437,6 +437,14 @@
     "registeredContainer": "Journal of Economic Literature",
     "similarity": 1
   },
+  "brynjolfsson-hu-simester-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Goodbye Pareto Principle, Hello Long Tail: The Effect of Search Costs on the Concentration of Product Sales",
+    "registeredYear": 2011,
+    "registeredContainer": "Management Science",
+    "similarity": 1
+  },
   "budiu-2020-information-scent": {
     "status": "url-reachable",
     "checkedAt": "2026-11-20",
@@ -632,6 +640,14 @@
     "registeredTitle": "A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places.",
     "registeredYear": 1990,
     "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "clauset-shalizi-newman-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Power-Law Distributions in Empirical Data",
+    "registeredYear": 2009,
+    "registeredContainer": "SIAM Review",
     "similarity": 1
   },
   "cloudscape-genai-follow-up": {
@@ -984,6 +1000,14 @@
     "registeredTitle": "Beyond the five-user assumption: Benefits of increased sample sizes in usability testing",
     "registeredYear": 2003,
     "registeredContainer": "Behavior Research Methods, Instruments, &amp; Computers",
+    "similarity": 1
+  },
+  "fenton-ohlsson-2000": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Quantitative analysis of faults and failures in a complex software system",
+    "registeredYear": 2000,
+    "registeredContainer": "IEEE Transactions on Software Engineering",
     "similarity": 1
   },
   "figma-component-properties": {
@@ -1400,6 +1424,14 @@
     "registeredTitle": "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",
     "registeredYear": 2016,
     "registeredContainer": "European Journal of Epidemiology",
+    "similarity": 1
+  },
+  "grosfeld-nir-ronen-kozlovsky-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Pareto managerial principle: when does it apply?",
+    "registeredYear": 2007,
+    "registeredContainer": "International Journal of Production Research",
     "similarity": 1
   },
   "grossman-2009-learnability": {
@@ -2664,6 +2696,14 @@
     "checkedAt": "2026-11-24",
     "httpStatus": 200
   },
+  "newman-2005": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Power laws, Pareto distributions and Zipf's law",
+    "registeredYear": 2005,
+    "registeredContainer": "Contemporary Physics",
+    "similarity": 1
+  },
   "nickerson-1998": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
@@ -3121,6 +3161,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
     "httpStatus": 200
+  },
+  "persky-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Retrospectives: Pareto's Law",
+    "registeredYear": 1992,
+    "registeredContainer": "Journal of Economic Perspectives",
+    "similarity": 1
   },
   "pierce-kostova-dirks-2003": {
     "status": "doi-verified",

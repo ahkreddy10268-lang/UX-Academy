@@ -5,10 +5,10 @@
 
 | Measure | Count |
 |---|---|
-| Registered Level-1 plates | 154 |
-| Published entries with a plate | 133 / 133 |
+| Registered Level-1 plates | 155 |
+| Published entries with a plate | 134 / 134 |
 | Subject plates | 20 / 20 |
-| Plates in the current system (dark technical or instructional sheet) | 152 |
+| Plates in the current system (dark technical or instructional sheet) | 153 |
 | Plates still in the earlier pastel style | 2 |
 | Level-2 figures | 47 |
 | Level-3 explorers (on plates) | 9 |
@@ -21,7 +21,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 
 | # | Category | L1 plates | Current style | L2 figures | L3 | Retain / refine / replace | Maturity | Entries |
 |---|---|---:|---:|---:|---:|---|---|---|
-| 1 | UX Concept Illustrations | 52 | 51 | 17 | 13 | 52 / 0 / 0 | developing | `fitts-law`, `hick-hyman-law`, `cognitive-load-theory`, `millers-law`, `jakobs-law`, `mental-models`, `affordances`, `peak-end-rule`, `steering-law`, `power-law-of-practice`, `webers-law`, `teslers-law`, `postels-law`, `serial-position-effect`, `von-restorff-effect`, `zeigarnik-effect`, `cognitive-ease`, `mere-exposure-effect`, `aesthetic-usability-effect`, `choice-overload`, `working-memory-model`, `recognition-over-recall`, `user-experience`, `human-computer-interaction`, `consistency-principle`, `help-and-documentation`, `ux-writing`, `plain-language`, `default-effect`, `loss-aversion`, `framing-effect`, `anchoring-effect`, `social-proof`, `goal-gradient-effect`, `decision-fatigue`, `status-quo-bias`, `confirmation-bias`, `availability-heuristic`, `endowment-effect`, `sunk-cost-effect`, `ikea-effect`, `usefulness`, `desirability`, `ux-maturity`, `experience-design`, `product-design`, `history-of-interface-design`, `evolution-of-digital-experiences` |
+| 1 | UX Concept Illustrations | 53 | 52 | 17 | 13 | 53 / 0 / 0 | developing | `fitts-law`, `hick-hyman-law`, `cognitive-load-theory`, `millers-law`, `jakobs-law`, `mental-models`, `affordances`, `peak-end-rule`, `steering-law`, `power-law-of-practice`, `webers-law`, `teslers-law`, `postels-law`, `serial-position-effect`, `von-restorff-effect`, `zeigarnik-effect`, `cognitive-ease`, `mere-exposure-effect`, `aesthetic-usability-effect`, `choice-overload`, `working-memory-model`, `recognition-over-recall`, `user-experience`, `human-computer-interaction`, `consistency-principle`, `help-and-documentation`, `ux-writing`, `plain-language`, `default-effect`, `loss-aversion`, `framing-effect`, `anchoring-effect`, `social-proof`, `goal-gradient-effect`, `decision-fatigue`, `status-quo-bias`, `confirmation-bias`, `availability-heuristic`, `endowment-effect`, `sunk-cost-effect`, `ikea-effect`, `pareto-principle`, `usefulness`, `desirability`, `ux-maturity`, `experience-design`, `product-design`, `history-of-interface-design`, `evolution-of-digital-experiences` |
 | 2 | UI Anatomy Illustrations | 3 | 3 | 1 | 0 | 3 / 0 / 0 | developing | `ui-design`, `microcopy` |
 | 3 | UX Process Illustrations | 10 | 10 | 3 | 0 | 10 / 0 / 0 | developing | `double-diamond`, `design-thinking`, `user-centred-design`, `content-design`, `design-processes`, `ux-lifecycle` |
 | 4 | User Research Illustrations | 6 | 6 | 5 | 0 | 6 / 0 / 0 | mature | `card-sorting`, `jobs-to-be-done`, `think-aloud-protocol`, `contextual-inquiry`, `in-depth-interviews` |
@@ -41,7 +41,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | Conceptual & Metaphorical | 24 | 8 |
 | Process & Sequential | 34 | 15 |
 | Relationship & Systems | 22 | 12 |
-| Comparison & Contrast | 53 | 10 |
+| Comparison & Contrast | 54 | 10 |
 | Hierarchy & Classification | 21 | 2 |
 
 ## Level 1 audit (every registered plate)
@@ -174,6 +174,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | `endowment-effect` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (D-133 Domain 2, Block A): one value scale with the buyer's WTP below the owner's WTA and the gap between them, marked illustrative; a strip names what the gap depends on (felt ownership, procedure, type of good) and states that it is disputed. | 0 | — |
 | `sunk-cost-effect` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (D-133 Domain 2, Block A): a timeline split at 'Now' separates the unrecoverable spent block from future costs and benefits; a strip contrasts utilization decisions (weaker as time passes) with project funding (stronger after long gaps). | 0 | — |
 | `ikea-effect` | entry | ux-concept | process | current · instructional sheet | retain | Sheet (D-133 Domain 2, Block A): a two-row flow, build to finished to valued more, with a branch from build to failed or undone to effect fades; a strip names the debated reasons (competence, ownership, self-concept) and that builders expect others to agree. | 0 | — |
+| `pareto-principle` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (D-133 Domain 2, Block A): concentration curves computed from lib/formulas/distribution (Newman 2005, Eq. 28) for α = 2.1 and α = 3 against an even diagonal, with the share held by the top 20% read off a guide line and stated in the legend; a strip gives the use: sort and chart, weight severity, check the tail. | 0 | — |
 | `usefulness` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (D-132): a utility-by-usability grid — right or wrong functions against hard or easy to use — with only the right-and-easy cell ticked as useful. | 0 | — |
 | `desirability` | entry | ux-concept | process | current · instructional sheet | retain | Sheet (D-132): an illustrative product-reaction-word study — a balanced word list with one participant's five picks, and the share of 20 people choosing each top word, including an unwanted one. | 0 | — |
 | `design-processes` | entry | ux-process | comparison | current · instructional sheet | retain | Sheet (D-132): three process models — Double Diamond, design thinking, ISO human-centred design — aligned row by row on the shared activities understand, frame, create and test, with an iterate arrow back up. | 0 | — |
@@ -387,6 +388,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | `endowment-effect` | One value scale for the same mug seen from two roles. A buyer chip points to a lower tick labelled 'WTP, most a buyer would pay'; an owner chip points to a higher tick labelled 'WTA, least an owner would accept'. A bracket between them is labelled 'gap'; the positions are marked 'illustrative'. A lower band, 'What the gap depends on', has three chips: Felt ownership, Procedure and Type of good, and the line 'Disputed: careful procedures removed it for mugs'. |
 | `sunk-cost-effect` | A timeline split by a vertical line labelled 'Now'. Left of it, a dashed block labelled 'Spent', with 'can't be recovered' beneath. Right of it, two chips, 'Future cost' and 'Future benefit', with 'still to come' beneath. A lower band, 'Same pull, two decisions', has two rows: 'Use what you paid for' with 'weaker as time passes', and 'Keep funding a project' with 'stronger after long gaps'. |
 | `ikea-effect` | A flow in two rows. Top row: 'Build it' leads by an arrow to 'Finished', which leads to a highlighted 'Valued more'. A branch from 'Build it' leads down to 'Failed or undone', which leads to 'Effect fades'. A lower band, 'Proposed reasons (debated)', has three chips: Competence, Ownership and Self-concept, and the line 'Builders expect others to share their view'. |
+| `pareto-principle` | A chart of share of effects against share of causes, ranked from largest. Three lines: a solid curve for a power law with exponent 2.1, a dashed curve for exponent 3 and a dotted diagonal for an even spread. A vertical guide at 20% of causes meets them at 86%, 45% and 20%, as the legend states: 'α 2.1 · 86%', 'α 3 · 45%', 'even · 20%', under the heading 'top 20% of causes'. A lower band, 'Use it to rank, then check', has three chips: Sort and chart, Weight severity, Check the tail. |
 | `usefulness` | A two-by-two grid. Rows are utility: 'Right functions' on top, 'Wrong functions' below. Columns are usability: 'Hard to use' on the left, 'Easy to use' on the right. Top right, the only cell with a tick: 'Useful' — does the job, easily. Top left, with a cross: 'Buried' — everything needed is there, but people cannot reach it. Bottom right, with a cross: 'Easy, wrong job' — smooth to use, but not what people need. Bottom left, with a cross: 'Neither'. |
 | `desirability` | An illustrative product-reaction-word study. Left, 'Pick five words': ten word cards in two columns — Calm, Busy, Clean, Cheap, Fresh, Dated, Clear, Boring, Friendly, Confusing — of which one participant's five choices (Calm, Clean, Fresh, Clear, Friendly) are bold and ticked. Right, 'Chosen by (of 20)': bars for the most-chosen words — Calm 70 %, Clear 55 %, Fresh 40 %, Friendly 35 %, Cheap 30 % — with Cheap, a word the team had listed as a risk, among them. |
 | `design-processes` | A table comparing three process models row by row. Columns: Double Diamond, Design thinking (IDEO's phases) and ISO human-centred design. Rows are the shared activities. Understand: Discover / Gather / Context of use. Frame: Define / Frame, synthesise / Requirements. Create: Develop / Generate, make / Design solutions. Test: Deliver / Test / Evaluate. On the left, a dashed arrow runs from the Test row back up to the Understand row, labelled iterate. |

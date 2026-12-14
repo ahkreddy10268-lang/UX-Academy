@@ -60,7 +60,7 @@ Empirical laws of human performance and the cognitive effects popularised as 'la
 - ✅ Doherty Threshold — *Rule of thumb* · `doherty-threshold`
 - ◻️ Parkinson's Law — *Rule of thumb* · `parkinsons-law`
 - ◻️ Occam's Razor — *Rule of thumb* · `occams-razor`
-- ◻️ Pareto Principle — *Rule of thumb* · `pareto-principle`
+- ✅ Pareto Principle — *Rule of thumb* · `pareto-principle`
 
 ### Memory & attention effects (`memory-attention-effects`)
 

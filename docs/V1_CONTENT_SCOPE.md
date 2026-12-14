@@ -41,7 +41,7 @@ The reasons are in `docs/CONTENT_AUDIT.md` (session 2026-12-14). A further topic
 | 7 | `sunk-cost-effect` | published 2026-12-14 |
 | 8 | `ikea-effect` | published 2026-12-14 |
 | — | ~~`fechners-law`~~ | addressed within `webers-law` (applied) |
-| 9 | `pareto-principle` | planned |
+| 9 | `pareto-principle` | published 2026-12-14 |
 | 10 | `parkinsons-law` | planned |
 | 11 | `occams-razor` | planned |
 
