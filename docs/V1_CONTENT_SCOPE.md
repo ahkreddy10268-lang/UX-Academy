@@ -32,9 +32,9 @@ The reasons are in `docs/CONTENT_AUDIT.md` (session 2026-12-14). A further topic
 
 | # | Topic | State |
 |---|---|---|
-| 1 | `loss-aversion` | drafted, sources to verify |
-| 2 | `framing-effect` | drafted, sources to verify |
-| 3 | `anchoring-effect` | drafted, sources to verify |
+| 1 | `loss-aversion` | published 2026-12-14 |
+| 2 | `framing-effect` | published 2026-12-14 |
+| 3 | `anchoring-effect` | published 2026-12-14 |
 | 4 | `confirmation-bias` | published 2026-12-14 |
 | 5 | `availability-heuristic` | planned |
 | 6 | `endowment-effect` | planned; may be addressed within `loss-aversion` |
