@@ -885,6 +885,14 @@
     "registeredContainer": "Psychological Science",
     "similarity": 1
   },
+  "ericson-fuster-2014": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Endowment Effect",
+    "registeredYear": 2014,
+    "registeredContainer": "Annual Review of Economics",
+    "similarity": 1
+  },
   "ericsson-simon-1980": {
     "status": "doi-verified",
     "checkedAt": "2026-11-17",
@@ -1720,6 +1728,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 403
   },
+  "isoni-loomes-sugden-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Willingness to Pay—Willingness to Accept Gap, the “Endowment Effect,” Subject Misconceptions, and Experimental Procedures for Eliciting Valuations: Comment",
+    "registeredYear": 2011,
+    "registeredContainer": "American Economic Review",
+    "similarity": 1
+  },
   "itti-koch-2001": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -1789,6 +1805,14 @@
     "registeredTitle": "When More Pain Is Preferred to Less: Adding a Better End",
     "registeredYear": 1993,
     "registeredContainer": "Psychological Science",
+    "similarity": 1
+  },
+  "kahneman-knetsch-thaler-1990": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Experimental Tests of the Endowment Effect and the Coase Theorem",
+    "registeredYear": 1990,
+    "registeredContainer": "Journal of Political Economy",
     "similarity": 1
   },
   "kahneman-knetsch-thaler-1991": {
@@ -2949,6 +2973,14 @@
     "registeredContainer": "Proceedings of the Royal Society of London",
     "similarity": 1
   },
+  "peck-shu-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Effect of Mere Touch on Perceived Ownership",
+    "registeredYear": 2009,
+    "registeredContainer": "Journal of Consumer Research",
+    "similarity": 1
+  },
   "penconek-2025": {
     "status": "doi-verified",
     "checkedAt": "2026-11-24",
@@ -2999,6 +3031,30 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-12",
     "httpStatus": 200
+  },
+  "plott-zeiler-2005": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Willingness to Pay–Willingness to Accept Gap, the “Endowment Effect,” Subject Misconceptions, and Experimental Procedures for Eliciting Valuations",
+    "registeredYear": 2005,
+    "registeredContainer": "American Economic Review",
+    "similarity": 1
+  },
+  "plott-zeiler-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Exchange Asymmetries Incorrectly Interpreted as Evidence of Endowment Effect Theory and Prospect Theory?",
+    "registeredYear": 2007,
+    "registeredContainer": "American Economic Review",
+    "similarity": 1
+  },
+  "plott-zeiler-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Willingness to Pay—Willingness to Accept Gap, the “Endowment Effect,” Subject Misconceptions, and Experimental Procedures for Eliciting Valuations: Reply",
+    "registeredYear": 2011,
+    "registeredContainer": "American Economic Review",
+    "similarity": 1
   },
   "polson-et-al-1992": {
     "status": "doi-verified",
@@ -3091,6 +3147,14 @@
     "checkedAt": "2026-11-11",
     "registeredTitle": "Human Error",
     "registeredYear": 1990,
+    "similarity": 1
+  },
+  "reb-connolly-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Possession, feelings of ownership and the endowment effect",
+    "registeredYear": 2007,
+    "registeredContainer": "Judgment and Decision Making",
     "similarity": 1
   },
   "reber-schwarz-winkielman-2004": {
@@ -3573,6 +3637,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "thaler-1980": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Toward a positive theory of consumer choice",
+    "registeredYear": 1980,
+    "registeredContainer": "Journal of Economic Behavior &amp; Organization",
+    "similarity": 1
+  },
   "tokens-studio-docs": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
@@ -3606,6 +3678,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "tuncel-hammitt-2014": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A new meta-analysis on the WTP/WTA disparity",
+    "registeredYear": 2014,
+    "registeredContainer": "Journal of Environmental Economics and Management",
+    "similarity": 1
   },
   "tversky-kahneman-1973": {
     "status": "doi-verified",

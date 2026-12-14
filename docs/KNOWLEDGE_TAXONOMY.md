@@ -97,7 +97,7 @@ Empirical laws of human performance and the cognitive effects popularised as 'la
 - ✅ Framing Effect — *Cognitive bias* · `framing-effect`
 - ✅ Goal-Gradient Effect — *Cognitive bias* · `goal-gradient-effect`
 - ◻️ IKEA Effect — *Cognitive bias* · `ikea-effect`
-- ◻️ Endowment Effect — *Cognitive bias* · `endowment-effect`
+- ✅ Endowment Effect — *Cognitive bias* · `endowment-effect`
 - ◻️ Sunk Cost Effect — *Cognitive bias* · `sunk-cost-effect`
 - ✅ Status Quo Bias — *Cognitive bias* · `status-quo-bias`
 - ✅ Availability Heuristic — *Cognitive bias* · `availability-heuristic`

@@ -539,5 +539,53 @@ export const availabilityHeuristicPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate];
+export const endowmentEffectPlate: IllustrationEntry = {
+  slug: "endowment-effect",
+  title: "Endowment effect plate",
+  canvas: "sheet",
+  description:
+    "One value scale for the same mug seen from two roles. A buyer chip points to a lower tick labelled 'WTP, most a buyer would pay'; an owner chip points to a higher tick labelled 'WTA, least an owner would accept'. A bracket between them is labelled 'gap'; the positions are marked 'illustrative'. A lower band, 'What the gap depends on', has three chips: Felt ownership, Procedure and Type of good, and the line 'Disputed: careful procedures removed it for mugs'.",
+  key: [
+    { n: "1", label: "Buyer's price (WTP)", detail: "the most a non-owner would pay to acquire the good" },
+    { n: "2", label: "Owner's price (WTA)", detail: "the least an owner would accept to give it up; in the classic mug markets WTA greatly exceeded WTP and fewer mugs traded than predicted (Kahneman, Knetsch and Thaler 1990)" },
+    { n: "3", label: "The gap", detail: "loss aversion is the leading explanation: giving the good up is coded as a loss. The positions are illustrative; there is no fixed ratio" },
+    { n: "4", label: "What it depends on", detail: "feelings of ownership from possession or touch raise it; incentive-compatible procedures and ordinary private goods shrink it; under careful procedures it vanished for mugs but not for lotteries" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={384} h={176} title="Same mug, two roles">
+        <UiChip x={60} y={44} w={80} label="Buyer" />
+        <UiChip x={240} y={44} w={80} label="Owner" selected />
+        <line x1={100} y1={70} x2={100} y2={110} stroke={S.ink2} strokeWidth="1.1" {...hair} />
+        <line x1={280} y1={70} x2={280} y2={110} stroke={S.ink2} strokeWidth="1.1" {...hair} />
+        <line x1={30} y1={116} x2={370} y2={116} stroke={S.ruleStrong} strokeWidth="1.2" {...hair} />
+        <path d="M364 111 L371 116 L364 121" fill="none" stroke={S.ruleStrong} strokeWidth="1.2" {...hair} />
+        <circle cx={100} cy={116} r={5} fill={S.ink2} />
+        <circle cx={280} cy={116} r={5} fill={S.ink} />
+        <UiText x={30} y={102} weight={600}>WTP</UiText>
+        <UiText x={292} y={102} weight={600}>WTA</UiText>
+        <path d="M100 130 L100 138 L280 138 L280 130" fill="none" stroke={S.ink} strokeWidth="1.1" {...hair} />
+        <UiText x={190} y={156} anchor="middle" weight={600}>gap</UiText>
+        <UiText x={30} y={174} tone="ink2">value →</UiText>
+        <UiText x={380} y={174} anchor="end" tone="ink2">illustrative</UiText>
+      </Card>
+      <Card x={8} y={192} w={384} h={100} title="What the gap depends on">
+        <UiChip x={18} y={222} w={112} label="Felt ownership" />
+        <UiChip x={142} y={222} w={112} label="Procedure" />
+        <UiChip x={266} y={222} w={112} label="Type of good" />
+        <UiText x={18} y={272} tone="ink2">Disputed: careful procedures removed it for mugs</UiText>
+      </Card>
+      {detail && (
+        <>
+          <Marker x={150} y={84} n={1} />
+          <Marker x={326} y={142} n={2} />
+          <Marker x={228} y={156} n={3} />
+          <Marker x={372} y={204} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate, endowmentEffectPlate];
 export default plates;

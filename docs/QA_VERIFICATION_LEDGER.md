@@ -1110,3 +1110,19 @@ Change impact: one new entry, 7 new source records, one plate, one register reco
 | Build | `npm run build` | 1000/1000 | PASS |
 | Entry review | `entry-review.cjs availability-heuristic` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: endowment-effect published, on `003dd49` + tree
+
+Change impact: one new entry, 10 new source records, one plate, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <10 ids>` | 10/10 doi-verified; abstracts read for 9; Thaler 1980 not read and cited only for origin; Tunçel & Hammitt 2014 read via its RePEc abstract (two statements cited) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts endowment-effect` | no integrity problems | PASS |
+| Check | `npm run check` | 659/659 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 30 published, 11 within, 5 planned | PASS |
+| Plate | `render-plates.tsx endowment-effect`, light + dark | reads correctly; marker 2 moved off the WTA label | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs endowment-effect` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

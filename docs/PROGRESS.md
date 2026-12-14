@@ -621,3 +621,12 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - Plate: the 6-versus-12 task as two cards, with exposure, memorability and imaginability as sources of availability.
 - All gates and suites PASS. Domain 2: 29 published, 11 within, 6 planned.
 - **Next:** Block A specialist topics, starting with `endowment-effect` (decide first whether it is addressed within `loss-aversion`).
+
+## Session 78 (cont.) — Endowment Effect published (2026-12-14)
+
+- Owner decision: own entry rather than coverage within `loss-aversion` (D-140).
+- New `cognitive-bias` entry, evidence `contested`: the WTP–WTA gap (Kahneman, Knetsch & Thaler 1990), the loss-aversion account, the procedural challenge (Plott & Zeiler 2005, 2007) and the replies (Isoni, Loomes & Sugden 2011; Plott & Zeiler 2011), expectation-based reference points (Ericson & Fuster 2014), felt ownership (Peck & Shu 2009; Reb & Connolly 2007), and the meta-analytic moderators (Tunçel & Hammitt 2014). UX practice: trials and customisation create felt ownership; WTP and WTA questions in research measure different things; cancellation flows must not exploit it.
+- Three candidate sources (Morewedge & Giblin 2015; Morewedge et al. 2009; Horowitz & McConnell 2002) could not be read and were left out.
+- Plate: one mug, buyer and owner, with WTP and WTA ticks on one value scale (labelled illustrative), and what the gap depends on.
+- All gates and suites PASS. Domain 2: 30 published, 11 within, 5 planned.
+- **Next:** `sunk-cost-effect`.
