@@ -397,6 +397,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "brown-et-al-2024": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Meta-analysis of Empirical Estimates of Loss Aversion",
+    "registeredYear": 2024,
+    "registeredContainer": "Journal of Economic Literature",
+    "similarity": 1
+  },
   "budiu-2020-information-scent": {
     "status": "url-reachable",
     "checkedAt": "2026-11-20",
@@ -623,6 +631,14 @@
     "registeredTitle": "A power primer.",
     "registeredYear": 1992,
     "registeredContainer": "Psychological Bulletin",
+    "similarity": 1
+  },
+  "composito-et-al-2025": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A meta-analysis of query theory, a psychological process account of framing effects",
+    "registeredYear": 2025,
+    "registeredContainer": "Journal of Risk and Uncertainty",
     "similarity": 1
   },
   "conrad-et-al-2010": {
@@ -853,6 +869,14 @@
     "registeredContainer": "Proceedings of the December 9-11, 1968, fall joint computer conference, part I on - AFIPS '68 (Fall, part I)",
     "similarity": 1
   },
+  "epley-gilovich-2006": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Anchoring-and-Adjustment Heuristic: Why the Adjustments Are Insufficient",
+    "registeredYear": 2006,
+    "registeredContainer": "Psychological Science",
+    "similarity": 1
+  },
   "ericsson-simon-1980": {
     "status": "doi-verified",
     "checkedAt": "2026-11-17",
@@ -994,6 +1018,14 @@
     "registeredContainer": "Journal of Marketing",
     "similarity": 1
   },
+  "frederick-mochon-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A scale distortion theory of anchoring.",
+    "registeredYear": 2012,
+    "registeredContainer": "Journal of Experimental Psychology: General",
+    "similarity": 1
+  },
   "fredrickson-kahneman-1993": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -1039,6 +1071,22 @@
     "registeredTitle": "The vocabulary problem in human-system communication",
     "registeredYear": 1987,
     "registeredContainer": "Communications of the ACM",
+    "similarity": 1
+  },
+  "furnham-boo-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A literature review of the anchoring effect",
+    "registeredYear": 2011,
+    "registeredContainer": "The Journal of Socio-Economics",
+    "similarity": 1
+  },
+  "gal-rucker-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Loss of Loss Aversion: Will It Loom Larger Than Its Gain?",
+    "registeredYear": 2018,
+    "registeredContainer": "Journal of Consumer Psychology",
     "similarity": 1
   },
   "galitz-2007": {
@@ -1721,7 +1769,7 @@
   },
   "kahneman-tversky-1979": {
     "status": "doi-verified",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-14",
     "registeredTitle": "Prospect Theory: An Analysis of Decision under Risk",
     "registeredYear": 1979,
     "registeredContainer": "Econometrica",
@@ -1832,6 +1880,22 @@
     "registeredContainer": "Public Opinion Quarterly",
     "similarity": 1
   },
+  "kuhberger-1998-framing": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Influence of Framing on Risky Decisions: A Meta-analysis",
+    "registeredYear": 1998,
+    "registeredContainer": "Organizational Behavior and Human Decision Processes",
+    "similarity": 1
+  },
+  "kuhberger-2023-framing-review": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A systematic review of risky-choice framing effects",
+    "registeredYear": 2023,
+    "registeredContainer": "EXCLI Journal",
+    "similarity": 1
+  },
   "kurosu-kashimura-1995": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -1867,6 +1931,14 @@
     "registeredTitle": "Development of an instrument for measuring different types of cognitive load",
     "registeredYear": 2013,
     "registeredContainer": "Behavior Research Methods",
+    "similarity": 1
+  },
+  "levin-schneider-gaeth-1998": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "All Frames Are Not Created Equal: A Typology and Critical Analysis of Framing Effects",
+    "registeredYear": 1998,
+    "registeredContainer": "Organizational Behavior and Human Decision Processes",
     "similarity": 1
   },
   "lewis-1994": {
@@ -1925,12 +1997,28 @@
     "registeredContainer": "International Journal of Human-Computer Interaction",
     "similarity": 1
   },
+  "li-maniadis-sedikides-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Anchoring in Economics: A Meta-Analysis of Studies on Willingness-To-Pay and Willingness-To-Accept",
+    "registeredYear": 2021,
+    "registeredContainer": "Journal of Behavioral and Experimental Economics",
+    "similarity": 1
+  },
   "licklider-1960": {
     "status": "doi-verified",
     "checkedAt": "2026-11-04",
     "registeredTitle": "Man-Computer Symbiosis",
     "registeredYear": 1960,
     "registeredContainer": "IRE Transactions on Human Factors in Electronics",
+    "similarity": 1
+  },
+  "lieder-et-al-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The anchoring bias reflects rational use of cognitive resources",
+    "registeredYear": 2017,
+    "registeredContainer": "Psychonomic Bulletin &amp; Review",
     "similarity": 1
   },
   "liedtka-2015": {
@@ -2287,6 +2375,14 @@
     "registeredTitle": "The serial position effect of free recall.",
     "registeredYear": 1962,
     "registeredContainer": "Journal of Experimental Psychology",
+    "similarity": 1
+  },
+  "mussweiler-strack-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Hypothesis-Consistent Testing and Semantic Priming in the Anchoring Paradigm: A Selective Accessibility Model",
+    "registeredYear": 1999,
+    "registeredContainer": "Journal of Experimental Social Psychology",
     "similarity": 1
   },
   "myers-1985": {
@@ -3090,6 +3186,14 @@
     "registeredContainer": "Journal of Consumer Research",
     "similarity": 1
   },
+  "schley-weingarten-2026": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Fifty Years of Anchoring Effects: A Theoretical Reintegration and Meta-Analysis",
+    "registeredYear": 2026,
+    "registeredContainer": "Management Science",
+    "similarity": 1
+  },
   "seckler-2014-web-forms": {
     "status": "doi-verified",
     "checkedAt": "2026-11-16",
@@ -3375,6 +3479,38 @@
     "checkedAt": "2026-11-11",
     "httpStatus": 200
   },
+  "tversky-kahneman-1974": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Judgment under Uncertainty: Heuristics and Biases: Biases in judgments reveal some heuristics of thinking under uncertainty.",
+    "registeredYear": 1974,
+    "registeredContainer": "Science",
+    "similarity": 1
+  },
+  "tversky-kahneman-1981": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Framing of Decisions and the Psychology of Choice",
+    "registeredYear": 1981,
+    "registeredContainer": "Science",
+    "similarity": 1
+  },
+  "tversky-kahneman-1991": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Loss Aversion in Riskless Choice: A Reference-Dependent Model",
+    "registeredYear": 1991,
+    "registeredContainer": "The Quarterly Journal of Economics",
+    "similarity": 1
+  },
+  "tversky-kahneman-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Advances in prospect theory: Cumulative representation of uncertainty",
+    "registeredYear": 1992,
+    "registeredContainer": "Journal of Risk and Uncertainty",
+    "similarity": 1
+  },
   "typescript-narrowing": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
@@ -3649,6 +3785,14 @@
     "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
+  "walasek-mullett-stewart-2024": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A meta-analysis of loss aversion in risky contexts",
+    "registeredYear": 2024,
+    "registeredContainer": "Journal of Economic Psychology",
+    "similarity": 1
+  },
   "wdo-industrial-design-definition": {
     "status": "url-reachable",
     "checkedAt": "2026-11-19",
@@ -3792,6 +3936,14 @@
     "registeredTitle": "The Nature of Recollection and Familiarity: A Review of 30 Years of Research",
     "registeredYear": 2002,
     "registeredContainer": "Journal of Memory and Language",
+    "similarity": 1
+  },
+  "yoon-fong-dimoka-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The robustness of anchoring effects on preferential judgments",
+    "registeredYear": 2019,
+    "registeredContainer": "Judgment and Decision Making",
     "similarity": 1
   },
   "young-1981": {

@@ -92,9 +92,9 @@ Empirical laws of human performance and the cognitive effects popularised as 'la
 - ✅ Choice Overload — *Concept* · `choice-overload`
 - ✅ Default Effect — *Cognitive bias* · `default-effect`
 - ✅ Social Proof — *Cognitive bias* · `social-proof`
-- ✏️ Loss Aversion — *Cognitive bias* · `loss-aversion`
-- ✏️ Anchoring Effect — *Cognitive bias* · `anchoring-effect`
-- ✏️ Framing Effect — *Cognitive bias* · `framing-effect`
+- ✅ Loss Aversion — *Cognitive bias* · `loss-aversion`
+- ✅ Anchoring Effect — *Cognitive bias* · `anchoring-effect`
+- ✅ Framing Effect — *Cognitive bias* · `framing-effect`
 - ✅ Goal-Gradient Effect — *Cognitive bias* · `goal-gradient-effect`
 - ◻️ IKEA Effect — *Cognitive bias* · `ikea-effect`
 - ◻️ Endowment Effect — *Cognitive bias* · `endowment-effect`

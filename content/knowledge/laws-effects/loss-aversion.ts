@@ -50,13 +50,13 @@ export default defineEntry({
         "Kahneman and Tversky's 1979 prospect theory replaced an absolute-wealth description with a value function defined over gains and losses relative to a reference point. In the commonly illustrated value function, the gain side is concave, the loss side is convex, and the loss side is steeper near the reference point {{src:kahneman-tversky-1979}}.",
         "Tversky and Kahneman's 1991 reference-dependent model makes three properties explicit: **reference dependence**, **loss aversion** and **diminishing sensitivity**. They are related, but not synonyms. Reference dependence defines the baseline; loss aversion is the asymmetry across that baseline; diminishing sensitivity is curvature within the gain or loss side {{src:tversky-kahneman-1991}}.",
         "Cumulative prospect theory later formalised the model for uncertain as well as risky prospects and separated the value function from probability weighting. Its loss-aversion parameter is a property of that model and its elicitation task, not a direct universal multiplier for all everyday decisions {{src:tversky-kahneman-1992}}.",
-        "The popular phrase 'losses hurt twice as much as gains feel good' is therefore a poor definition. Estimates vary. Brown and colleagues' broad meta-analysis of 607 estimates from 150 articles reports a mean coefficient of 1.955, while a narrower meta-analysis of individual risky-choice estimates reports 1.31 across 19 datasets and very high heterogeneity. Those estimates have different scopes and should not be averaged or treated as a fixed personal ratio {{src:brown-et-al-2024}} {{src:walasek-mullett-stewart-2024}}."
+        "The popular phrase 'losses hurt twice as much as gains feel good' is therefore a poor definition. Estimates vary. Brown and colleagues' broad meta-analysis of 607 estimates from 150 articles reports a mean coefficient of 1.955, while a narrower meta-analysis of λ estimated from individual risky choices reports 1.31 and finds that few suitable datasets exist. Those estimates have different scopes and should not be averaged or treated as a fixed personal ratio {{src:brown-et-al-2024}} {{src:walasek-mullett-stewart-2024}}."
       ],
       howItWorks: [
         "A decision is encoded relative to a reference point, such as the current state, an expectation, an endowment or a status quo. The same objective outcome can therefore be represented as a gain or a loss.",
         "The value function weights the loss side more steeply than the gain side near the reference point in the classic prospect-theory account {{src:kahneman-tversky-1979}}.",
         "A person then evaluates the options using both the subjective value of outcomes and, in prospect theory, decision weights applied to probabilities. Risk preference is not determined by loss aversion alone.",
-        "Observed resistance to change can also result from effort, switching costs, habit, uncertainty or commitment. Those mechanisms must be investigated rather than labelled loss aversion automatically {{src:tversky-kahneman-1991}}."
+        "Observed resistance to change can also result from effort, switching costs, habit, uncertainty or commitment. Those mechanisms must be investigated rather than labelled loss aversion automatically {{src:godefroid-plattfaut-niehaves-2022}}."
       ],
       implementation: [
         "Identify the user's plausible reference point before interpreting a behaviour. Ask what they believe they currently have, what they expect to keep and what they think will change.",
@@ -76,23 +76,23 @@ export default defineEntry({
       explanation: [
         "A loss-aversion coefficient usually appears as lambda (λ) in a specified reference-dependent value function. It compares the marginal weight of losses with gains under that model. It cannot be interpreted independently of the model's reference point, outcome scale, probability treatment, elicitation method and incentive structure {{src:tversky-kahneman-1992}}.",
         "Brown, Imai, Vieider and Camerer (2024) synthesised 607 empirical estimates from 150 articles across several disciplines. Their abstract reports a mean coefficient of 1.955 with a 95% interval [1.820, 2.102]. This broad synthesis describes reported estimates across many study designs; it is not a universal parameter for every individual or interface decision {{src:brown-et-al-2024}}.",
-        "Walasek, Mullett and Stewart (2024) focused more narrowly on estimates of λ from risky-choice data. Their random-effects synthesis of 19 datasets from 17 published studies estimated 1.31 (95% CI [1.10, 1.53]) with very high heterogeneity (I² = 91.60%). In 12 of 19 datasets the interval included loss neutrality; in six it included the original λ = 2.25 estimate. Variation in incentive structures, elicitation and model specification limits a precise population estimate {{src:walasek-mullett-stewart-2024}}.",
-        "The interpretation is actively debated. Gal and Rucker (2018) challenge the broad claim that losses are generally more impactful than gains, arguing that apparent loss aversion can depend on context, comparison and measurement. This critique does not erase the prospect-theory evidence; it warns against treating a model property as a universal psychological law {{src:gal-rucker-2018}}."
+        "Walasek, Mullett and Stewart (2024) focused more narrowly on λ estimated by fitting cumulative prospect theory to individual choices between risky prospects. They report three conclusions. Surprisingly few studies have fitted λ to individual choices between mixed gambles, and few datasets are suitable. Much of the data is of poor quality, so precise parameter estimates are not possible. A random-effects meta-analysis of the available data gives a small λ of 1.31 (95% CI [1.10, 1.53]), well below Tversky and Kahneman's 1992 estimate of 2.25 {{src:walasek-mullett-stewart-2024}}.",
+        "The interpretation is actively debated. Gal and Rucker (2018) review the evidence and conclude that it does not support the claim that losses, on balance, are more impactful than gains. They call for a more contextual view of when losses and gains differ in impact. The critique does not erase the prospect-theory evidence, but it is a direct challenge to treating loss aversion as a general psychological principle {{src:gal-rucker-2018}}."
       ],
       evidence: [
         "Original prospect theory introduced a reference-dependent value function with a steeper loss side; the paper's model and experiments establish the foundational account {{src:kahneman-tversky-1979}}.",
-        "The 1991 reference-dependent model separates reference dependence, loss aversion and diminishing sensitivity, and discusses how status-quo patterns can arise from other costs too {{src:tversky-kahneman-1991}}.",
+        "The 1991 reference-dependent model explains preference reversals after a change of reference point. Its central assumption is that losses and disadvantages have greater impact on preferences than gains and advantages {{src:tversky-kahneman-1991}}.",
         "The broad 2024 meta-analysis reports a mean coefficient of 1.955 from 607 estimates, but its broad inclusion scope spans disciplines and tasks {{src:brown-et-al-2024}}.",
-        "The narrower risky-context meta-analysis reports a pooled λ of 1.31 with high heterogeneity and wide variation across available datasets {{src:walasek-mullett-stewart-2024}}."
+        "The narrower risky-context meta-analysis reports a pooled λ of 1.31 and warns that few suitable datasets exist and much of the data is too poor for precise estimates {{src:walasek-mullett-stewart-2024}}."
       ],
       debates: [
-        "**Generality and measurement.** Gal and Rucker (2018) question whether loss aversion is as general as often claimed. Different tasks may measure different combinations of reference dependence, status-quo preference, transaction costs and loss weighting {{src:gal-rucker-2018}}.",
+        "**Generality.** Gal and Rucker (2018) conclude that current evidence does not show losses to be, on balance, more impactful than gains, and argue for asking when and why losses loom larger instead {{src:gal-rucker-2018}}.",
         "**Coefficient is not a universal constant.** Broad cross-disciplinary estimates and narrowly defined risky-choice estimates answer different questions. A single pooled λ should not be used as a design constant or a personality score {{src:brown-et-al-2024}} {{src:walasek-mullett-stewart-2024}}.",
-        "**Status quo has multiple causes.** Tversky and Kahneman note that thinking costs, transaction costs and psychological commitment can create resistance to change even without loss aversion. Product teams should diagnose these mechanisms separately {{src:tversky-kahneman-1991}}."
+        "**Status quo has multiple causes.** A review of status quo bias research groups its explanations into rational decision making (real costs and risks of changing), cognitive misperception (which includes loss aversion) and psychological commitment. Product teams should diagnose these mechanisms separately {{src:godefroid-plattfaut-niehaves-2022}}."
       ],
       alternativeModels: [
-        "**Diminishing sensitivity** explains the curvature within gains and within losses; it is not the same property as the difference in slope across the reference point {{src:tversky-kahneman-1991}}.",
-        "**Query theory** offers a process account in which attention and memory retrieval shape constructed preferences. It may explain some reference-dependent choice patterns without treating a single loss-weight parameter as a complete psychological mechanism {{src:composito-et-al-2025}}."
+        "**Diminishing sensitivity** explains the curvature within gains and within losses; it is not the same property as the difference in slope across the reference point {{src:tversky-kahneman-1992}}.",
+        "**Query theory** offers a process account in which the order of attention and memory retrieval shapes constructed preferences. A 2025 meta-analysis of 27 papers found that the decision frame changes query order (d = 0.34), that query order and content partly mediate the frame's effect on choice, and that manipulating query order reduced the frame's effect from d = 0.92 to d = 0.39. The authors present it as a candidate process account of the loss-aversion feature of prospect theory, not a settled replacement {{src:composito-et-al-2025}}."
       ]
     }
   },
@@ -158,7 +158,7 @@ export default defineEntry({
   misconceptions: [
     {
       myth: "Losses are always exactly twice as powerful as equivalent gains.",
-      reality: "The ratio is not a universal constant. Estimates depend on the task and model; recent meta-analyses report different pooled values and substantial heterogeneity {{src:brown-et-al-2024}} {{src:walasek-mullett-stewart-2024}}."
+      reality: "The ratio is not a universal constant. Estimates depend on the task and model; two recent meta-analyses with different scopes report about 1.96 and about 1.31 {{src:brown-et-al-2024}} {{src:walasek-mullett-stewart-2024}}."
     },
     {
       myth: "Loss aversion is the same as risk aversion.",
@@ -166,7 +166,7 @@ export default defineEntry({
     },
     {
       myth: "People who stay with a default must be loss averse.",
-      reality: "Inaction can reflect effort, transaction costs, endorsement, habit or commitment. The 1991 model explicitly notes that status-quo patterns can arise without loss aversion {{src:tversky-kahneman-1991}}."
+      reality: "Inaction can reflect effort, real switching costs, endorsement, habit or commitment. Research on status quo bias treats loss aversion as only one of several explanations {{src:godefroid-plattfaut-niehaves-2022}}."
     }
   ],
   relations: [
@@ -248,7 +248,7 @@ export default defineEntry({
       level: "advanced",
       prompt: "A report quotes a loss-aversion coefficient of 1.955 and says every user values losses at almost twice the value of gains. What is the best critique?",
       options: [
-        { text: "The estimate is a pooled result from one broad meta-analysis; it is not a universal individual-level constant and differs from narrower risky-choice estimates.", correct: true, explanation: "Different task scopes and model specifications produce different pooled values and high heterogeneity." },
+        { text: "The estimate is a pooled result from one broad meta-analysis; it is not a universal individual-level constant and differs from narrower risky-choice estimates.", correct: true, explanation: "Different task scopes and model specifications produce different pooled values, and the narrower synthesis found too little good data for a precise estimate." },
         { text: "The result means that all users have the same loss sensitivity.", correct: false, explanation: "A mean does not describe every individual and the literature reports substantial variation." },
         { text: "The result means people are always risk averse when losing money.", correct: false, explanation: "Risk attitude also depends on value curvature, probabilities and the decision context." },
         { text: "A coefficient below 2 proves that loss aversion does not exist.", correct: false, explanation: "The coefficient is not a binary test and neutrality is approximately 1 in the specified model." }
@@ -277,20 +277,21 @@ export default defineEntry({
   ],
   references: [
     { source: "kahneman-tversky-1979", role: "primary", note: "Foundational prospect-theory value function and reference-dependent gain/loss evaluation; full text reviewed; Crossref matched." },
-    { source: "tversky-kahneman-1991", role: "primary", note: "Reference-dependent model; full text reviewed, including distinction between loss aversion, reference dependence and diminishing sensitivity." },
-    { source: "tversky-kahneman-1992", role: "primary", note: "Cumulative prospect theory and formal treatment of losses, gains and probability weighting; publisher record and abstract reviewed." },
-    { source: "brown-et-al-2024", role: "primary", note: "Broad meta-analysis of 607 empirical estimates; publisher abstract reviewed; full text not read in this session." },
-    { source: "walasek-mullett-stewart-2024", role: "primary", note: "Risky-choice meta-analysis of 19 datasets; full open-access article reviewed." },
-    { source: "gal-rucker-2018", role: "primary", note: "Critical review of generality of loss aversion; abstract and bibliographic record reviewed." },
-    { source: "composito-et-al-2025", role: "explanatory", note: "Query-theory process account and meta-analysis; publisher HTML and results reviewed." }
+    { source: "tversky-kahneman-1991", role: "primary", note: "Reference-dependent model; abstract re-read 2026-12-14 (OpenAlex): reference dependence, preference reversals and the central loss-aversion assumption. The three properties (reference dependence, loss aversion, diminishing sensitivity) are the paper's stated assumptions, recorded from the 2026-11-23 full-text reading; full text not reachable in this session." },
+    { source: "tversky-kahneman-1992", role: "primary", note: "Cumulative prospect theory: value function concave for gains, convex for losses and steeper for losses (λ = 2.25), and probability weighting; publisher record and abstract reviewed." },
+    { source: "brown-et-al-2024", role: "primary", note: "Broad meta-analysis of 607 estimates from 150 articles (1992–2017); mean 1.955, 95% interval [1.820, 2.102]. Abstract read 2026-12-14 (Crossref); full text not read." },
+    { source: "walasek-mullett-stewart-2024", role: "primary", note: "Risky-choice meta-analysis; λ = 1.31, 95% CI [1.10, 1.53]; few suitable datasets, much poor-quality data. Abstract read 2026-12-14 (OpenAlex); full text not reachable here (publisher 403, SSRN bot check), so dataset counts and heterogeneity statistics are not cited." },
+    { source: "gal-rucker-2018", role: "primary", note: "Critical review; abstract read 2026-12-14 (Crossref): current evidence does not support that losses, on balance, are more impactful than gains." },
+    { source: "composito-et-al-2025", role: "explanatory", note: "Query-theory meta-analysis of 27 papers; effect sizes from the abstract, read 2026-12-14 (OpenAlex)." },
+    { source: "godefroid-plattfaut-niehaves-2022", role: "explanatory", note: "Review grouping status quo bias explanations into rational decision making, cognitive misperception and psychological commitment; abstract only (as in status-quo-bias)." }
   ],
   evidence: "contested",
   evidenceNote:
-    "Reference-dependent loss weighting is a foundational prospect-theory claim, but generality and magnitude are contested. A broad cross-disciplinary meta-analysis reports a mean coefficient near 1.96, while a narrower risky-choice synthesis reports about 1.31 with very high heterogeneity; neither should be presented as a universal human constant. The 1991 model also notes that status-quo preference can arise from thinking costs, transaction costs and commitment without loss aversion.",
-  status: "drafted",
+    "Reference-dependent loss weighting is a foundational prospect-theory claim, but generality and magnitude are contested. A broad cross-disciplinary meta-analysis reports a mean coefficient near 1.96; a narrower risky-choice synthesis reports about 1.31 and finds the available data too poor for a precise estimate; and a critical review concludes that losses are not, on balance, shown to be more impactful than gains. No figure should be presented as a universal human constant, and status-quo preference has explanations besides loss aversion.",
+  status: "published",
   quality: {
     classification: true, explanation: true, research: true, beginner: true, professional: true,
     examples: true, limitations: true, relationships: true, sources: true, activities: true
   },
-  lastVerifiedAt: "2026-11-23"
+  lastVerifiedAt: "2026-12-14"
 });

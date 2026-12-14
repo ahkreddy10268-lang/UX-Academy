@@ -1061,3 +1061,20 @@ Change impact: two `coveredBy` values in `content/taxonomy.ts` and docs. Content
 | Build | `npm run build` | 1000/1000 | PASS |
 | Pages | crawl of 7 affected routes; a11y on 3 | 200s, 0 problems / 0 violations; `/library/pour` and `/library/fechners-law` read "Explained within" with a link to the host; Accessibility path step unchanged and resolves to WCAG | PASS |
 | Suites | e2e, atlas | 44/44, 36/36 | PASS |
+
+## 2026-12-14 — Block A: loss-aversion, framing-effect, anchoring-effect published (D-139), on `916bffc` + tree
+
+Change impact: three entries (content and status), one new formula module with tests, three plates, one register record, generated docs. Full gate sequence and all site-wide browser suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <24 ids>` | 24/24 doi-verified (8 loss-aversion, 7 framing, 9 anchoring; overlaps counted once per entry) | PASS |
+| Abstracts | OpenAlex / Crossref / publisher | Read: Brown 2024, Walasek 2024, Gal & Rucker 2018, Composto 2025, Kühberger 2023 (full text), Yoon 2019, Epley & Gilovich 2006, Frederick & Mochon 2012, Schley & Weingarten 2026. Not reachable: Kühberger 1998, Li 2021, Mussweiler & Strack 1999, Lieder 2018 (SRC-2). Unverifiable figures removed. | PASS with SRC-2 |
+| Integrity | `npx tsx scripts/entry-integrity.ts` ×3 | no integrity problems in 3 entries | PASS |
+| Check | `npm run check` | 653/653 tests (4 new prospect-value tests), typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass; 128 published, 25 within | PASS |
+| Generated docs | `npm run docs:generate` | 128 / +25 within / 408 planned; Domain 2: 27 published, 11 within, 8 planned | PASS |
+| Plates | `render-plates.tsx` ×3, light + dark | loss side steeper than gain side, both sides curved; no marker on text | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs` ×3 | 24/24 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

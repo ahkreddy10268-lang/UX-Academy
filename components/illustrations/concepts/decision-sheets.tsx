@@ -7,6 +7,7 @@
 import type { IllustrationEntry } from "../illustration-types";
 import { Marker, S, UiChip, UiText } from "../system/sheet";
 import { Card } from "./learning-sheets";
+import { prospectCurve, prospectValue } from "@/lib/formulas/decision";
 
 const hair = { vectorEffect: "non-scaling-stroke" as const, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
 
@@ -104,32 +105,51 @@ export const lossAversionPlate: IllustrationEntry = {
   slug: "loss-aversion",
   title: "Loss aversion plate",
   canvas: "sheet",
-  description: "An illustrative value curve bends around a reference point. The loss side is steeper than the gain side close to that point, while a note makes clear that the drawing is conceptual and does not prescribe a universal numerical ratio.",
+  description:
+    "A value curve computed from the prospect-theory value function with Tversky and Kahneman's 1992 median parameters (λ 2.25, α = β 0.88), plotted for outcomes from −100 to +100 around a reference point. The gain side rises and flattens; the loss side falls more steeply and also flattens. A dotted line mirrors the gain side below the axis, so the gap between it and the loss curve shows loss aversion. Labels read 'GAINS', 'LOSSES', '··· gains, mirrored', 'reference point' and 'λ 2.25 · α = β 0.88 · one estimate'.",
   key: [
-    { n: "1", label: "Reference point", detail: "The baseline separates outcomes encoded as gains from outcomes encoded as losses; changing it can change how the same final outcome is evaluated." },
-    { n: "2", label: "Loss side", detail: "In the classic prospect-theory value function the loss side is steeper near the reference point than the gain side." },
-    { n: "3", label: "Gain side", detail: "The gain side is usually drawn concave; curvature within a side is diminishing sensitivity, distinct from loss aversion." },
-    { n: "4", label: "Illustrative curve", detail: "The slope is conceptual, not a universal coefficient. Empirical estimates depend on model, task, incentives and sample." }
+    { n: "1", label: "Reference point", detail: "the baseline separates outcomes encoded as gains from outcomes encoded as losses; moving it can change how the same final outcome is evaluated" },
+    { n: "2", label: "Loss side", detail: "losses are weighted λ times a gain of the same size; the gap between the loss curve and the dotted mirror of the gain side is loss aversion" },
+    { n: "3", label: "Gain side", detail: "the curve flattens as gains grow (concave); losses flatten in the same way (convex). This curvature is diminishing sensitivity, a separate property from loss aversion" },
+    { n: "4", label: "One estimate, not a constant", detail: "the curve uses Tversky and Kahneman's 1992 medians; meta-analyses report about 1.96 across many designs and about 1.31 for λ fitted to individual risky choices, and estimates depend on model, task, incentives and sample" },
   ],
-  Art: ({ detail }) => (
-    <g>
-      <Card x={8} y={8} w={384} h={284} title="Subjective value around a reference point">
-        <line x1={42} y1={244} x2={372} y2={244} stroke={S.ruleStrong} strokeWidth="1.1" {...hair} />
-        <line x1={205} y1={48} x2={205} y2={244} stroke={S.ruleStrong} strokeWidth="1.1" strokeDasharray="4 4" {...hair} />
-        <line x1={42} y1={166} x2={372} y2={166} stroke={S.rule} strokeWidth="0.9" strokeDasharray="3 4" {...hair} />
-        <path d="M205 166 C176 177 131 203 60 224" fill="none" stroke={S.ink} strokeWidth="2.3" {...hair} />
-        <path d="M205 166 C238 150 291 117 362 88" fill="none" stroke={S.ink2} strokeWidth="2.3" {...hair} />
-        <circle cx={205} cy={166} r="4.5" fill={S.ink} />
-        <UiText x={72} y={202} weight={700}>LOSS</UiText>
-        <UiText x={309} y={112} weight={700}>GAIN</UiText>
-        <UiText x={213} y={58} tone="ink2">value ↑</UiText>
-        <UiText x={205} y={264} anchor="middle" tone="ink2">reference point</UiText>
-        <UiText x={42} y={282} tone="ink2">objective outcome: loss ←  |  → gain</UiText>
-        <UiText x={372} y={282} anchor="end" tone="ink2">illustrative</UiText>
-      </Card>
-      {detail && <><Marker x={205} y={150} n={1} /><Marker x={68} y={216} n={2} /><Marker x={352} y={96} n={3} /><Marker x={380} y={20} n={4} /></>}
-    </g>
-  ),
+  Art: ({ detail }) => {
+    // outcome −100…+100 → x 57…357 (1.5 px per unit); value → y (1 px per unit), origin at y 114
+    const ox = 207, oy = 114;
+    const px = (x: number) => ox + x * 1.5;
+    const py = (v: number) => oy - v;
+    const path = (pts: [number, number][]) => pts.map(([x, v], i) => `${i ? "L" : "M"}${px(x).toFixed(1)} ${py(v).toFixed(1)}`).join(" ");
+    const curve = prospectCurve(100, 80);
+    const gains = curve.filter(([x]) => x >= 0);
+    const losses = curve.filter(([x]) => x <= 0);
+    const mirror = losses.map(([x]) => [x, -prospectValue(-x)] as [number, number]);
+    return (
+      <g>
+        <Card x={8} y={8} w={384} h={284} title="Value around a reference point">
+          <line x1={42} y1={oy} x2={372} y2={oy} stroke={S.ruleStrong} strokeWidth="1.1" {...hair} />
+          <line x1={ox} y1={48} x2={ox} y2={248} stroke={S.ruleStrong} strokeWidth="1.1" strokeDasharray="4 4" {...hair} />
+          <path d={path(mirror)} fill="none" stroke={S.ink3} strokeWidth="1.3" strokeDasharray="2 4" {...hair} />
+          <path d={path(losses)} fill="none" stroke={S.ink} strokeWidth="2.3" {...hair} />
+          <path d={path(gains)} fill="none" stroke={S.ink} strokeWidth="2.3" {...hair} />
+          <circle cx={ox} cy={oy} r="4.5" fill={S.ink} />
+          <UiText x={372} y={98} anchor="end" weight={700}>GAINS</UiText>
+          <UiText x={84} y={252} weight={700}>LOSSES</UiText>
+          <UiText x={24} y={62} tone="ink2">··· gains, mirrored</UiText>
+          <UiText x={ox + 8} y={60} tone="ink2">value</UiText>
+          <UiText x={ox} y={264} anchor="middle" tone="ink2">reference point</UiText>
+          <UiText x={20} y={284} tone="ink2">λ 2.25 · α = β 0.88 · one estimate</UiText>
+        </Card>
+        {detail && (
+          <>
+            <Marker x={250} y={150} n={1} to={[ox, oy]} />
+            <Marker x={170} y={236} n={2} to={[px(-60), py(prospectValue(-60))]} />
+            <Marker x={318} y={130} n={3} to={[px(70), py(prospectValue(70))]} />
+            <Marker x={372} y={270} n={4} />
+          </>
+        )}
+      </g>
+    );
+  },
 };
 
 export const framingEffectPlate: IllustrationEntry = {
@@ -168,7 +188,7 @@ export const framingEffectPlate: IllustrationEntry = {
         <UiText x={18} y={254} tone="ink2">Same outcomes in the top cards; different words</UiText>
         <UiText x={18} y={274} tone="ink2">Different groups saw the two original versions</UiText>
       </Card>
-      {detail && <><Marker x={20} y={20} n={1} /><Marker x={380} y={20} n={2} /><Marker x={200} y={164} n={3} /><Marker x={380} y={190} n={4} /></>}
+      {detail && <><Marker x={170} y={62} n={1} /><Marker x={368} y={62} n={2} /><Marker x={200} y={100} n={3} /><Marker x={368} y={258} n={4} /></>}
     </g>
   ),
 };
@@ -209,7 +229,7 @@ export const anchoringEffectPlate: IllustrationEntry = {
         <UiChip x={266} y={222} w={112} label="Scale" />
         <UiText x={18} y={268} tone="ink2">Different tasks may involve different processes.</UiText>
       </Card>
-      {detail && <><Marker x={24} y={20} n={1} /><Marker x={372} y={20} n={2} /><Marker x={304} y={76} n={3} /><Marker x={372} y={204} n={4} /></>}
+      {detail && <><Marker x={150} y={66} n={1} /><Marker x={150} y={135} n={2} /><Marker x={372} y={122} n={3} /><Marker x={372} y={262} n={4} /></>}
     </g>
   ),
 };

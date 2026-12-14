@@ -600,3 +600,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 
 - Rendered DOM audit of 22 routes at 390 and 1440 px plus source scans and screenshots, against the CLAUDE.md design rules. Six findings (UI-A1–A6) in `docs/UI_CONSISTENCY_AUDIT_2026-12-04.md`; none implemented, per the owner's instruction to list findings before any larger redesign. No overflow, transforms, gradients or third-party icons; axe 0 violations.
 - **Next:** owner decides which findings to fix and the 11 px question (UI-A3).
+
+## Session 78 — Block A: three drafts published (2026-12-14)
+
+- `loss-aversion`, `framing-effect`, `anchoring-effect` verified and published (D-139). Every source DOI-verified; claims re-checked against abstracts; figures that could not be traced to text actually read were removed (SRC-2 lists the four unreadable sources).
+- The loss-aversion plate did not show a steeper loss side. It is now computed from a new, tested `lib/formulas/decision.ts` (prospect-theory value function, T&K 1992 medians) with a dotted mirror of the gain side. Markers moved off text on all three plates.
+- All gates and site-wide suites PASS (QA ledger). Domain 2: 27 published, 11 within, 8 planned.
+- **Next:** `confirmation-bias`, then `availability-heuristic`, then the specialist topics; then ask the owner about the merge to `main`.
