@@ -75,7 +75,7 @@ export default function Home() {
                 manipulate, and labelled by the strength of their evidence.
               </p>
               <div className="mt-7 max-w-xl">
-                <HeroSearch placeholder="Search concepts, formulas, methods…" />
+                <HeroSearch />
               </div>
               <div className="mt-7 flex flex-wrap gap-3">
                 <Link href="/library" className="btn btn-primary btn-lg">

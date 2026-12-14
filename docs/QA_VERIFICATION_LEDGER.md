@@ -1007,3 +1007,16 @@ Source limits: SQB-1.
 | Entry review | `entry-review.cjs` on the 7 changed entries | 56/56 | PASS |
 | Crawl / a11y | the 7 changed entry pages | 0 problems / 0 violations | PASS |
 
+
+## 2026-12-14 — UI-A2, UI-A5, UI-A6 fixes; v1.0 scope draft (tree before commit, on `0f3b911`)
+
+Change impact: three UI components (entry action row, subject page eyebrow, home search) plus docs. No content change, so no docs:generate or taxonomy re-run.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Check | `npm run check` | 649/649 tests, typecheck, lint | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Rendered measurement | scratch Playwright script, 390 and 1440 px | Action row: all four buttons `btn btn-secondary btn-sm`, 32 px, weight 600; pressed = ink fill. Eyebrow 'Subject 02'. Placeholder 'Search topics' 97 px in a 139 px box at 390 px (was clipped) | PASS |
+| e2e / e2e-redesign | `tests/browser/e2e.cjs`, `e2e-redesign.cjs` | 44/44, 66/66 | PASS |
+| Keyboard / devices / atlas | `keyboard.cjs`, `devices.cjs`, `atlas.cjs` | 45/45, 155/155, 36/36 | PASS |
+| a11y / crawl | `/`, `/library`, `/library/status-quo-bias`, `/topics/laws-effects` | 0 violations / 0 problems | PASS |

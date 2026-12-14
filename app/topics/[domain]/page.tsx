@@ -9,7 +9,7 @@ import { CoverageBar } from "@/components/ui/coverage-bar";
 import { Container, PageHeader } from "@/components/ui/layout";
 import { domainById, domains, entryBySlug, itemsForSubcategory, learningPaths } from "@/lib/content";
 import { cardFor } from "@/lib/content/cards";
-import { catClass, PALETTE_LABEL, paletteFor } from "@/lib/content/categories";
+import { catClass } from "@/lib/content/categories";
 import { domainCoverage, topicStatus } from "@/lib/content/coverage";
 import { StatusTag } from "@/components/topics/status-tag";
 import { TYPE_LABEL } from "@/lib/content/labels";
@@ -39,7 +39,7 @@ export default async function DomainPage({ params }: PageProps<"/topics/[domain]
     <>
       <PageHeader
         cat={catClass(id)}
-        eyebrow={`Subject ${String(i + 1).padStart(2, "0")} · ${PALETTE_LABEL[paletteFor(id)]}`}
+        eyebrow={`Subject ${String(i + 1).padStart(2, "0")}`}
         title={d.title}
         lede={d.description}
         crumbs={[{ href: "/topics", label: "Knowledge Atlas" }, { label: d.shortTitle }]}

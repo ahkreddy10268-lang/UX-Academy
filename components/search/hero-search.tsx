@@ -9,7 +9,7 @@ import { prefetchSearch, useSearch } from "./use-search";
 const SUGGESTIONS = ["Fitts's law", "cognitive load", "SUS", "contrast ratio", "card sorting", "confidence interval"];
 
 /** Large inline search with a results listbox (combobox pattern). */
-export function HeroSearch({ placeholder = "Search 45 concepts, formulas and methods…" }: { placeholder?: string }) {
+export function HeroSearch({ placeholder = "Search topics" }: { placeholder?: string }) {
   const [q, setQ] = useState("");
   const [active, setActive] = useState(0);
   const { status, hits } = useSearch(q);
@@ -60,7 +60,7 @@ export function HeroSearch({ placeholder = "Search 45 concepts, formulas and met
             }}
             placeholder={placeholder}
             autoComplete="off"
-            className="h-14 min-w-0 flex-1 bg-transparent px-3 text-lg outline-none placeholder:text-ink-3"
+            className="h-14 min-w-0 flex-1 bg-transparent px-3 text-base sm:text-lg outline-none placeholder:text-ink-3"
           />
           <button className="btn btn-primary mr-2">Search</button>
         </div>

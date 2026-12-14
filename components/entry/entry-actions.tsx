@@ -12,19 +12,18 @@ export function EntryActions({ slug, cards }: Props) {
 
   useEffect(() => actions.visit(slug), [slug]);
 
-  const btn = "inline-flex h-9 items-center gap-2 rounded-sm border px-3 text-sm font-medium transition-colors";
-  const off = "border-rule bg-surface text-ink-2 hover:border-rule-strong hover:text-ink";
-  const on = "border-accent/50 bg-accent-wash text-accent-ink";
+  // One control group, one style: .btn-secondary, with the shared .btn[aria-pressed] state for "on".
+  const btn = "btn btn-secondary btn-sm";
 
   return (
     <div className="flex flex-wrap gap-2">
-      <button type="button" aria-pressed={bookmarked} onClick={() => actions.toggleBookmark(slug)} className={`${btn} ${bookmarked ? on : off}`}>
+      <button type="button" aria-pressed={bookmarked} onClick={() => actions.toggleBookmark(slug)} className={btn}>
         <svg width="12" height="14" viewBox="0 0 12 14" aria-hidden>
           <path d="M1 1h10v12L6 9.5 1 13z" fill={bookmarked ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" />
         </svg>
         {bookmarked ? "Saved" : "Save"}
       </button>
-      <button type="button" aria-pressed={completed} onClick={() => actions.setComplete(slug, !completed)} className={`${btn} ${completed ? on : off}`}>
+      <button type="button" aria-pressed={completed} onClick={() => actions.setComplete(slug, !completed)} className={btn}>
         <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden>
           <circle cx="7" cy="7" r="6" fill="none" stroke="currentColor" strokeWidth="1.4" />
           {completed && <path d="M4 7.2l2 2 4-4.4" fill="none" stroke="currentColor" strokeWidth="1.6" />}
@@ -36,7 +35,7 @@ export function EntryActions({ slug, cards }: Props) {
           type="button"
           aria-pressed={cardsAdded}
           onClick={() => (cardsAdded ? actions.removeCards(cards.map((c) => c.id)) : actions.addCards(cards.map((c) => ({ id: c.id, entry: slug }))))}
-          className={`${btn} ${cardsAdded ? on : off}`}
+          className={btn}
         >
           {cardsAdded ? `${cards.length} cards in review deck` : `Add ${cards.length} flashcards`}
         </button>
