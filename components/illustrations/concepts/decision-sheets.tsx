@@ -788,5 +788,52 @@ export const parkinsonsLawPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate, endowmentEffectPlate, sunkCostEffectPlate, ikeaEffectPlate, paretoPrinciplePlate, parkinsonsLawPlate];
+export const occamsRazorPlate: IllustrationEntry = {
+  slug: "occams-razor",
+  title: "Occam's razor plate",
+  canvas: "sheet",
+  description:
+    "Two bands. Top, 'Equal fit, fewer assumptions': two rows under the headings 'Assumptions' and 'Fit'. Row A has two highlighted chips, 'Cause 1' and 'Cause 2'; row B has four chips, 'Cause 1' to 'Cause 4'. Both rows have a tick for fit. A line reads 'Prefer A, unless evidence favours B'. Bottom, 'Two readings': 'Simpler is easier to understand' with a tick, and 'Simpler is always more accurate' with a cross.",
+  key: [
+    { n: "1", label: "Fewer assumptions", detail: "among explanations that predict equally well, prefer the one with fewer assumptions (Laws of UX); parsimony counts entities, elegance counts rules, and the two can conflict (Baker, Stanford Encyclopedia of Philosophy)" },
+    { n: "2", label: "Equal fit first", detail: "the razor is a tie-breaker; it applies only when options fit equally well, which is rare (Baker)" },
+    { n: "3", label: "Evidence can override", detail: "people prefer simpler explanations and judge them more probable, but clear probability information can overcome the preference (Lombrozo 2007)" },
+    { n: "4", label: "Two readings", detail: "simplicity for comprehensibility is defended; simplicity as a guarantee of accuracy is not a universal principle (Domingos 1999)" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={384} h={160} title="Equal fit, fewer assumptions">
+        <UiText x={60} y={58} tone="ink2">Assumptions</UiText>
+        <UiText x={356} y={58} anchor="middle" tone="ink2">Fit</UiText>
+        <UiText x={18} y={84} weight={600}>A</UiText>
+        <UiChip x={60} y={68} w={62} label="Cause 1" selected />
+        <UiChip x={128} y={68} w={62} label="Cause 2" selected />
+        <Verdict x={356} y={80} ok />
+        <UiText x={18} y={120} weight={600}>B</UiText>
+        <UiChip x={60} y={104} w={62} label="Cause 1" />
+        <UiChip x={128} y={104} w={62} label="Cause 2" />
+        <UiChip x={196} y={104} w={62} label="Cause 3" />
+        <UiChip x={264} y={104} w={62} label="Cause 4" />
+        <Verdict x={356} y={116} ok />
+        <UiText x={18} y={156} tone="ink2">Prefer A, unless evidence favours B</UiText>
+      </Card>
+      <Card x={8} y={176} w={384} h={116} title="Two readings">
+        <UiChip x={18} y={206} w={250} label="Simpler is easier to understand" />
+        <Verdict x={300} y={218} ok />
+        <UiChip x={18} y={248} w={250} label="Simpler is always more accurate" />
+        <Verdict x={300} y={260} ok={false} />
+      </Card>
+      {detail && (
+        <>
+          <Marker x={210} y={80} n={1} />
+          <Marker x={380} y={44} n={2} />
+          <Marker x={330} y={152} n={3} />
+          <Marker x={372} y={190} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate, endowmentEffectPlate, sunkCostEffectPlate, ikeaEffectPlate, paretoPrinciplePlate, parkinsonsLawPlate, occamsRazorPlate];
 export default plates;

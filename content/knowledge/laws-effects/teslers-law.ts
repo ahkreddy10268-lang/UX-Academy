@@ -165,6 +165,7 @@ export default defineEntry({
 
   relations: [
     { target: "progressive-disclosure", type: "applied-in", note: "Progressive disclosure stages essential complexity for users instead of removing it." },
+    { target: "occams-razor", type: "contrasts-with", note: "Occam's razor removes what does no work; Tesler's law warns that essential complexity cannot be removed, only moved." },
     { target: "cognitive-load-theory", type: "related-to", note: "Intrinsic versus extraneous cognitive load parallels essential versus accidental complexity." },
     { target: "default-effect", type: "applied-in", note: "Defaults are a primary way of moving decisions from users to the system — with ethical responsibilities." },
     { target: "user-control-and-freedom", type: "contrasts-with", note: "Absorbing complexity can reduce user control; designers must balance automation with the ability to override." },

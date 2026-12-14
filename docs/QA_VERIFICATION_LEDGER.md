@@ -1193,3 +1193,19 @@ Change impact: one new entry, 7 new source records, one plate, one register reco
 | Build | `npm run build` | exit 0; 1000/1000 | PASS |
 | Entry review | `entry-review.cjs parkinsons-law` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: occams-razor published (Block A complete), on `750c8f4` + tree
+
+Change impact: one new entry, 7 new source records, one plate, one register record, one back-link (`teslers-law`), generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <7 ids>` | 6/6 doi-verified + SEP url-reachable; SEP read (intro, §§1–2), Domingos 1999 preprint read in part, others at abstract level (OpenAlex, PubMed) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts occams-razor teslers-law` | no integrity problems | PASS |
+| Check | `npm run check` | exit 0; 673/673 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 35 published, 11 within, 0 planned | PASS |
+| Plate | `render-plates.tsx occams-razor`, light + dark | reads correctly; no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1000/1000 | PASS |
+| Entry review | `entry-review.cjs occams-razor` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

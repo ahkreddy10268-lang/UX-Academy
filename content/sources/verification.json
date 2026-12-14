@@ -33,6 +33,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "adams-et-al-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "People systematically overlook subtractive changes",
+    "registeredYear": 2021,
+    "registeredContainer": "Nature",
+    "similarity": 1
+  },
   "adobe-spectrum": {
     "status": "url-reachable",
     "checkedAt": "2026-11-06",
@@ -272,6 +280,11 @@
     "registeredYear": 1975,
     "registeredContainer": "Journal of Verbal Learning and Verbal Behavior",
     "similarity": 1
+  },
+  "baker-sep-simplicity": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-14",
+    "httpStatus": 200
   },
   "bangor-kortum-miller-2008": {
     "status": "doi-verified",
@@ -916,6 +929,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-17",
     "httpStatus": 200
+  },
+  "domingos-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Role of Occam's Razor in Knowledge Discovery",
+    "registeredYear": 1999,
+    "registeredContainer": "Data Mining and Knowledge Discovery",
+    "similarity": 1
   },
   "dschool-bootleg": {
     "status": "url-reachable",
@@ -2301,6 +2322,14 @@
     "registeredContainer": "Psychological Review",
     "similarity": 1
   },
+  "lombrozo-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Simplicity and probability in causal explanation",
+    "registeredYear": 2007,
+    "registeredContainer": "Cognitive Psychology",
+    "similarity": 1
+  },
   "lord-lepper-preston-1984": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
@@ -2353,6 +2382,14 @@
     "registeredTitle": "A Physiologically-based Model for Simulation of Color Vision Deficiency",
     "registeredYear": 2009,
     "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
+    "similarity": 1
+  },
+  "mackay-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Bayesian Interpolation",
+    "registeredYear": 1992,
+    "registeredContainer": "Neural Computation",
     "similarity": 1
   },
   "mackenzie-1992": {
@@ -3249,6 +3286,14 @@
     "registeredContainer": "Psychological Review",
     "similarity": 1
   },
+  "pitt-myung-2002": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "When a good fit can be bad",
+    "registeredYear": 2002,
+    "registeredContainer": "Trends in Cognitive Sciences",
+    "similarity": 1
+  },
   "plain-what-is-plain-language": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -3915,6 +3960,14 @@
     "registeredTitle": "Toward a positive theory of consumer choice",
     "registeredYear": 1980,
     "registeredContainer": "Journal of Economic Behavior &amp; Organization",
+    "similarity": 1
+  },
+  "thompson-hamilton-rust-2005": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Feature Fatigue: When Product Capabilities Become Too Much of a Good Thing",
+    "registeredYear": 2005,
+    "registeredContainer": "Journal of Marketing Research",
     "similarity": 1
   },
   "tokens-studio-docs": {

@@ -43,7 +43,7 @@ The reasons are in `docs/CONTENT_AUDIT.md` (session 2026-12-14). A further topic
 | — | ~~`fechners-law`~~ | addressed within `webers-law` (applied) |
 | 9 | `pareto-principle` | published 2026-12-14 |
 | 10 | `parkinsons-law` | published 2026-12-14 |
-| 11 | `occams-razor` | planned |
+| 11 | `occams-razor` | published 2026-12-14 |
 
 ### Block B — a core for the five empty subjects (10, two each)
 

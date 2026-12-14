@@ -663,3 +663,11 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - Plate: excess time carried over to a self-paced next task (lengths labelled illustrative) and a strip on the limits of pressure.
 - Back-link from `doherty-threshold`. All gates and suites PASS. Domain 2: 34 published, 11 within, 1 planned.
 - **Next:** `occams-razor` (last Block A topic); then ask the owner to approve the merge to `main`.
+
+## Session 78 (cont.) — Occam's Razor published; Block A complete (2026-12-14)
+
+- New `rule-of-thumb` entry in `popular-ux-laws`, evidence `practitioner-recommendation`: the razor as a tie-breaker among options that fit equally well; history and the loose tie to Ockham, parsimony versus elegance (Stanford Encyclopedia of Philosophy, Baker); Domingos's two razors (comprehensibility defended, accuracy not universal); overfitting and generalisability (Pitt & Myung 2002); Bayesian model comparison (MacKay 1992); preference for simple explanations (Lombrozo 2007); overlooked subtraction (Adams et al. 2021); feature fatigue (Thompson, Hamilton & Rust 2005). UX practice: subtraction audits, 'what can we remove?' in critique, staging essential complexity, testing simple explanations rather than stopping at them.
+- Plate: equal fit with two versus four causes, and the two readings.
+- Back-link from `teslers-law`. All gates and suites PASS.
+- **Block A complete:** Domain 2 has 35 published, 11 addressed within, 0 planned.
+- **Next:** ask the owner to approve the merge to `main` (go-live, D-138); then Block B.
