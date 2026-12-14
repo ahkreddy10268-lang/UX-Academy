@@ -83,6 +83,25 @@ Each family has a solid `base` (plates), an `ink` (text and lines on its wash) a
 | Formulas, data | `.formula` `.tabular` | Plex Mono / tabular figures |
 | Fields | `.field`, `.field-lg` | `.field` 40px, text-sm; `.field-lg` 44px, text-base, for primary search and the controls in its row |
 
+**Control variants (D-137).** Every button uses the `.btn` family:
+- `btn-primary`, `btn-secondary` and `btn-tertiary` are the main actions.
+- `btn-ghost` is a quiet action (shell controls, Reset, Done, segmented view switches).
+- `btn-text` is an action that reads as a link; it wraps.
+- `btn-icon` is a square icon button; with `btn-ghost` it is the card bookmark.
+- `aria-pressed="true"` gives the ink fill, which stays on hover.
+
+Three further shared classes cover controls that are not buttons in this sense:
+- `.tab` is for every `role="tablist"`, with `aria-selected`.
+- `.option` is a quiz answer row; `data-state` is idle, correct, wrong or other.
+- `.chip` is for filters and rating scales (`aria-pressed` or `aria-checked`). `.chip-count` is a count that stays readable on the ink fill.
+
+`.btn` and `.field` are unlayered, so layout utilities that change `display` or padding need the important form (`lg:!hidden`, `!px-2.5`).
+
+**Allowed exceptions:**
+- Rows that toggle or select inside a list: atlas domain and subcategory rows, the search dialog's "all results" row, graph node titles. These look like the rows they belong to.
+- The sidebar collapse control, which uses the shared `.nav-item`.
+- Controls drawn inside a simulated interface, such as a lab specimen, a mock screen or an AI demo. They must not look like the academy's own UI.
+
 **Size floor (D-136):** 12px (`--text-2xs`, the `text-2xs` utility) is the smallest UI text size. Nothing below it outside figures; the one exception is superscript citation markers, which scale with their text (D-128). Badges, tags (`.subject-tag`) and metadata use `text-2xs`.
 
 **Why:** Plex Sans headings make the workspace feel like a tool. They are compact, legible at 13–16px in navigation, and engineered in character. Newsreader is kept where the reader shifts into study mode, so the contrast between the two fonts marks "you are now reading". The risk is that two voices could look inconsistent. The mitigation is that each page family uses exactly one title voice (see PAGE_TEMPLATES.md).

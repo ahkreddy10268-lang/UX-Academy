@@ -42,7 +42,8 @@ The owner has directed completion of all 20 domains in the canonical taxonomy or
 - UI consistency audit **done** 2026-12-04: six findings (UI-A1–A6) in `docs/UI_CONSISTENCY_AUDIT_2026-12-04.md`, none implemented.
 - 2026-12-14: owner accepted the recommendations. **UI-A2, UI-A5, UI-A6 fixed.** **v1.0 content scope drafted** (`docs/V1_CONTENT_SCOPE.md`, D-135; 62 entries in six blocks, awaiting the owner's edits).
 - 2026-12-14: owner chose 12 px. **UI-A3 and UI-A4 fixed** (D-136). Of the audit, only UI-A1 (button migration, about 20 files) remains.
-- **Next authorised action (D-133):** await the owner's edits to the v1.0 shortlist (`docs/V1_CONTENT_SCOPE.md`) and a go-ahead for UI-A1. Superseded wording: await the owner's choice of audit fixes (recommended order in the audit doc). Previously: a site-wide UI consistency audit reported to the owner before any larger redesign (owner decision 2026-12-04). `confirmation-bias` is next in the D-133 plan but not authorised. Separately outstanding: the three drafts (D2-B1-1, D2-B2-1).
+- 2026-12-14: **UI-A1 fixed** (D-137). All six audit findings are closed. Also fixed FORM-1: calculator controls were covered by the results panel at 1200–1920 px.
+- **Next authorised action (D-133):** await the owner's edits to the v1.0 shortlist (`docs/V1_CONTENT_SCOPE.md`). `confirmation-bias` stays unauthorised until then. Superseded wording: await the owner's choice of audit fixes (recommended order in the audit doc). Previously: a site-wide UI consistency audit reported to the owner before any larger redesign (owner decision 2026-12-04). `confirmation-bias` is next in the D-133 plan but not authorised. Separately outstanding: the three drafts (D2-B1-1, D2-B2-1).
 - Domain inventory and priority order: `docs/DOMAIN_COMPLETION_PLAN.md`.
 | Working branch | `claude/batch1-constraints` | 2026-11-19 |
 | Local HEAD | `bdfa5ee` plus this records commit (local until approved) | 2026-11-20 |

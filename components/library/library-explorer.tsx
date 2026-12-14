@@ -223,7 +223,7 @@ export function LibraryExplorer({
                   ))}
               </select>
             </div>
-            <button type="button" onClick={() => setDrawer(true)} className="inline-flex h-11 items-center gap-2 rounded-sm border border-line-control bg-surface px-3 text-sm font-medium lg:hidden">
+            <button type="button" onClick={() => setDrawer(true)} className="btn btn-secondary !h-11 !px-3 lg:!hidden">
               <Icon name="filter" size={18} />
               Filters{active ? ` (${active})` : ""}
             </button>
@@ -243,11 +243,11 @@ export function LibraryExplorer({
                       type="button"
                       aria-pressed={on}
                       onClick={() => set("domain", on ? "" : d.id)}
-                      className={`inline-flex h-9 items-center gap-2 rounded-full border px-3 text-sm transition-colors ${on ? "border-c bg-c-wash font-semibold text-c-ink" : "border-rule bg-surface text-ink-2 hover:border-rule-strong hover:text-ink"}`}
+                      className="chip h-9 hover:border-rule-strong hover:text-ink"
                     >
                       <span aria-hidden className="h-2 w-2 rounded-full bg-c" />
                       {d.short}
-                      <span className="tabular text-xs text-ink-3">{domainCounts.get(d.id)}</span>
+                      <span className="chip-count tabular">{domainCounts.get(d.id)}</span>
                     </button>
                   </li>
                 );
@@ -264,7 +264,7 @@ export function LibraryExplorer({
                 <li key={t.type} className="shrink-0">
                   <button type="button" aria-pressed={on} title={t.description} onClick={() => set("type", on ? "" : t.type)} className="chip h-9 hover:border-rule-strong hover:text-ink">
                     {t.label}
-                    <span className="tabular text-xs text-ink-3">{t.count}</span>
+                    <span className="chip-count tabular">{t.count}</span>
                   </button>
                 </li>
               );
@@ -287,7 +287,7 @@ export function LibraryExplorer({
             </p>
             <div className="flex items-center gap-3">
               {active > 0 && (
-                <button type="button" className="text-sm font-medium text-accent-ink hover:underline" onClick={clear}>
+                <button type="button" className="btn btn-text" onClick={clear}>
                   Clear {active} {active === 1 ? "filter" : "filters"}
                 </button>
               )}
@@ -298,7 +298,7 @@ export function LibraryExplorer({
                     type="button"
                     aria-pressed={f.view === v}
                     onClick={() => set("view", v)}
-                    className={`inline-flex h-8 items-center gap-1.5 rounded-xs px-2.5 ${f.view === v ? "bg-surface font-semibold text-accent-ink shadow-card" : "text-ink-2 hover:text-ink"}`}
+                    className="btn btn-ghost btn-sm !px-2.5"
                   >
                     <Icon name={v} size={16} />
                     {v === "grid" ? "Grid" : v === "list" ? "List" : "A–Z"}
@@ -410,14 +410,14 @@ export function LibraryExplorer({
         <div className="flex h-full flex-col">
           <div className="flex items-center justify-between border-b border-rule px-5 py-4">
             <p className="t-sub">Filters</p>
-            <button type="button" onClick={() => setDrawer(false)} className="h-9 rounded-sm px-3 text-sm font-medium hover:bg-sunken">
+            <button type="button" onClick={() => setDrawer(false)} className="btn btn-ghost btn-sm">
               Done
             </button>
           </div>
           <div className="flex-1 overflow-y-auto px-5 py-5">
             {filterFields("drawer", "stack")}
             {active > 0 && (
-              <button type="button" className="mt-5 text-sm font-medium text-accent-ink underline" onClick={clear}>
+              <button type="button" className="btn btn-text mt-5" onClick={clear}>
                 Clear {active} {active === 1 ? "filter" : "filters"}
               </button>
             )}

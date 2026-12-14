@@ -50,4 +50,4 @@ Owner request (2026-12-04): after the known issues, audit the whole site for UI 
 
 ## Status (2026-12-14)
 
-UI-A2, A3, A4, A5 and A6 are fixed (D-136 for A3 and A4; the owner chose 12 px). UI-A1 is still open.
+All six findings are fixed: A2, A5 and A6 on their own; A3 and A4 under D-136 (the owner chose 12 px); A1 under D-137. Verifying A1 also found and fixed FORM-1 (calculator layout).

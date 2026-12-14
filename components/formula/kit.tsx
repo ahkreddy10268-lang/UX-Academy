@@ -148,11 +148,11 @@ export function CalculatorShell({
 }) {
   const [saved, setSaved] = useState(false);
   return (
-    <section aria-label={`${title} calculator`} className="overflow-hidden rounded-sm border border-rule bg-surface">
+    <section aria-label={`${title} calculator`} className="@container overflow-hidden rounded-sm border border-rule bg-surface">
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule px-5 py-3">
         <p className="label">Calculator</p>
         <div className="flex gap-2">
-          <button type="button" onClick={onReset} className="h-8 rounded-xs px-2.5 text-sm text-ink-2 hover:bg-sunken hover:text-ink">
+          <button type="button" onClick={onReset} className="btn btn-ghost btn-sm">
             Reset
           </button>
           {summary && (
@@ -170,9 +170,11 @@ export function CalculatorShell({
           )}
         </div>
       </div>
-      <div className="grid gap-0 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      {/* Two columns only when the calculator itself is wide enough (container, not viewport): at 1200 px the page column
+          left 198 px per side and the SUS rating buttons slid under the results panel. */}
+      <div className="grid gap-0 @2xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <div className="space-y-4 p-5">{inputs}</div>
-        <div className="border-t border-rule bg-sunken p-5 md:border-l md:border-t-0" aria-live="polite">
+        <div className="border-t border-rule bg-sunken p-5 @2xl:border-l @2xl:border-t-0" aria-live="polite">
           {error ? (
             <p role="alert" className="text-sm text-accent-ink">
               <span className="font-semibold">Check the inputs.</span> {error}

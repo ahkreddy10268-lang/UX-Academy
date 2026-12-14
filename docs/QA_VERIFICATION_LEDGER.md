@@ -1033,3 +1033,18 @@ Change impact: shared CSS (`.subject-tag`, new `.field-lg`) and about 30 compone
 | Browser suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46 | PASS |
 | a11y / crawl | 10 routes | 0 violations / 0 problems | PASS |
 | Screenshots | `/library` 390 px, `/topics` 1440 px | Fields aligned; search row 44 px | PASS |
+
+## 2026-12-14 — UI-A1 button migration and FORM-1 (D-137), on `7448e18`
+
+Change impact: shared CSS (new button, tab, option and chip variants) and about 25 components, including the shell and the calculator kit. The whole browser set was run, plus targeted measurements.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Check | `npm run check` | 649/649 tests, typecheck, lint | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| JSX inventory | TypeScript AST scan of every `<button>` | 48 → 17 without `btn`/`chip`; all 17 use `tab`/`option`/`field`/`nav-item` or are documented exceptions | PASS |
+| Rendered inventory | 20 routes × 390/1440 px | 18 → 5 style groups, all shared classes or documented exceptions | PASS |
+| Calculators | all 25 at 390/1200/1440 px | No column overflow, no covered controls (was: SUS ratings 3–5 covered at 1200+) | PASS |
+| Browser suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46 | PASS |
+| a11y / crawl | 10 + 8 routes, light and dark | 0 violations / 0 problems | PASS |
+| Screenshots | library 390/1440, view switch, entry tabs, quiz answered, Colour Studio tabs, SUS | One control style throughout | PASS |

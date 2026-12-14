@@ -54,9 +54,7 @@ export function LevelTabs({ slug, panels }: { slug: string; panels: Record<Level
               tabIndex={selected ? 0 : -1}
               onClick={() => actions.setLevel(l.id)}
               onKeyDown={(e) => onKey(e, i)}
-              className={`-mb-px border-b-2 px-3 pb-2.5 pt-1 text-left transition-colors ${
-                selected ? "border-accent text-ink" : "border-transparent text-ink-3 hover:text-ink-2"
-              }`}
+              className="tab"
             >
               <span className="block text-sm font-semibold">{l.label}</span>
               <span className="block text-xs">{l.purpose}</span>

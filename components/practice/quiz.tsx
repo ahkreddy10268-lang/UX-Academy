@@ -134,15 +134,8 @@ export function Quiz({
                   type="button"
                   onClick={() => select(i)}
                   aria-disabled={answered}
-                  className={`flex w-full items-start gap-3 rounded-sm border px-3 py-2.5 text-left text-base transition-colors ${
-                    state === "idle"
-                      ? "border-rule hover:border-ink-3 hover:bg-sunken"
-                      : state === "correct"
-                        ? "border-ok bg-ok-wash"
-                        : state === "wrong"
-                          ? "border-accent bg-accent-wash"
-                          : "border-rule opacity-80"
-                  }`}
+                  data-state={state}
+                  className="option"
                 >
                   <span className="formula mt-0.5 text-sm text-ink-3">{String.fromCharCode(65 + i)}</span>
                   <span className="flex-1">{o.text}</span>

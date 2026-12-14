@@ -26,7 +26,7 @@ export function QuizBuilder({ questions, links, domains }: { questions: Q[]; lin
   if (session)
     return (
       <div>
-        <button type="button" onClick={() => setSession(null)} className="mb-4 text-sm text-ink-2 underline">
+        <button type="button" onClick={() => setSession(null)} className="btn btn-text mb-4">
           ← Change quiz settings
         </button>
         <Quiz key={session.map((q) => q.id).join()} questions={session} links={links} showSource />

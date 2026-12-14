@@ -79,7 +79,7 @@ export function ColourStudio() {
                 tabIndex={on ? 0 : -1}
                 onClick={() => setTab(t.id)}
                 onKeyDown={(e) => onKey(e, i)}
-                className={`-mb-px min-h-11 border-b-2 px-3 pb-2 pt-1.5 text-left ${on ? "border-accent text-ink" : "border-transparent text-ink-3 hover:text-ink-2"}`}
+                className="tab"
               >
                 <span className="block text-sm font-semibold">{t.label}</span>
                 <span className="block text-xs">{t.hint}</span>
