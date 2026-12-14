@@ -632,5 +632,49 @@ export const sunkCostEffectPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate, endowmentEffectPlate, sunkCostEffectPlate];
+export const ikeaEffectPlate: IllustrationEntry = {
+  slug: "ikea-effect",
+  title: "IKEA effect plate",
+  canvas: "sheet",
+  description:
+    "A flow in two rows. Top row: 'Build it' leads by an arrow to 'Finished', which leads to a highlighted 'Valued more'. A branch from 'Build it' leads down to 'Failed or undone', which leads to 'Effect fades'. A lower band, 'Proposed reasons (debated)', has three chips: Competence, Ownership and Self-concept, and the line 'Builders expect others to share their view'.",
+  key: [
+    { n: "1", label: "Build it", detail: "assembling, folding, building or designing something oneself; people value self-made products more than identical ones made by others (Norton, Mochon and Ariely 2012)" },
+    { n: "2", label: "Finished, valued more", detail: "builders rated amateur creations close to experts' and expected others to agree; self-designed products raise willingness to pay (Franke, Schreier and Kaiser 2010)" },
+    { n: "3", label: "Failed or undone", detail: "when creations were not completed, or built and then destroyed, the extra value disappeared" },
+    { n: "4", label: "Why", detail: "feelings of competence (Mochon, Norton and Ariely 2012), psychological ownership (Sarstedt, Neubert and Barth 2017) and a link to the self-concept (Marsh, Kanngiesser and Hood 2018) are proposed; none is settled" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={384} h={142} title="Labour leads to love when it succeeds">
+        <UiChip x={18} y={50} w={96} label="Build it" />
+        <Arrow x1={118} x2={146} y={62} />
+        <UiChip x={150} y={50} w={100} label="Finished" />
+        <Arrow x1={254} x2={284} y={62} />
+        <UiChip x={290} y={50} w={96} label="Valued more" selected />
+        <line x1={66} y1={74} x2={66} y2={114} stroke={S.ink2} strokeWidth="1.1" {...hair} />
+        <Arrow x1={66} x2={146} y={114} />
+        <UiChip x={150} y={102} w={122} label="Failed or undone" />
+        <Arrow x1={276} x2={284} y={114} />
+        <UiChip x={290} y={102} w={96} label="Effect fades" />
+      </Card>
+      <Card x={8} y={158} w={384} h={98} title="Proposed reasons (debated)">
+        <UiChip x={18} y={188} w={112} label="Competence" />
+        <UiChip x={142} y={188} w={112} label="Ownership" />
+        <UiChip x={266} y={188} w={112} label="Self-concept" />
+        <UiText x={18} y={238} tone="ink2">Builders expect others to share their view</UiText>
+      </Card>
+      {detail && (
+        <>
+          <Marker x={30} y={92} n={1} />
+          <Marker x={372} y={36} n={2} />
+          <Marker x={122} y={132} n={3} />
+          <Marker x={372} y={172} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [defaultEffectPlate, lossAversionPlate, framingEffectPlate, anchoringEffectPlate, socialProofPlate, goalGradientPlate, decisionFatiguePlate, statusQuoBiasPlate, confirmationBiasPlate, availabilityHeuristicPlate, endowmentEffectPlate, sunkCostEffectPlate, ikeaEffectPlate];
 export default plates;

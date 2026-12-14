@@ -746,6 +746,14 @@
     "checkedAt": "2026-11-11",
     "httpStatus": 200
   },
+  "dahl-moreau-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Thinking inside the Box: Why Consumers Enjoy Constrained Creative Experiences",
+    "registeredYear": 2007,
+    "registeredContainer": "Journal of Marketing Research",
+    "similarity": 1
+  },
   "danziger-levav-avnaim-pesso-2011": {
     "status": "doi-verified",
     "checkedAt": "2026-12-04",
@@ -1080,6 +1088,14 @@
     "registeredTitle": "A National Customer Satisfaction Barometer: The Swedish Experience",
     "registeredYear": 1992,
     "registeredContainer": "Journal of Marketing",
+    "similarity": 1
+  },
+  "franke-schreier-kaiser-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The “I Designed It Myself” Effect in Mass Customization",
+    "registeredYear": 2010,
+    "registeredContainer": "Management Science",
     "similarity": 1
   },
   "frederick-mochon-2012": {
@@ -2333,6 +2349,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "marsh-kanngiesser-hood-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "When and how does labour lead to love? The ontogeny and mechanisms of the IKEA effect",
+    "registeredYear": 2018,
+    "registeredContainer": "Cognition",
+    "similarity": 1
+  },
   "masicampo-baumeister-2011-executive": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -2483,6 +2507,14 @@
     "registeredContainer": "Emotion",
     "similarity": 1
   },
+  "mochon-norton-ariely-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Bolstering and restoring feelings of competence via the IKEA effect",
+    "registeredYear": 2012,
+    "registeredContainer": "International Journal of Research in Marketing",
+    "similarity": 1
+  },
   "mohanani-et-al-2020": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
@@ -2537,6 +2569,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
     "httpStatus": 200
+  },
+  "moreau-bonney-herd-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "It's the thought (and the Effort) That Counts: How Customizing for others Differs from Customizing for Oneself",
+    "registeredYear": 2011,
+    "registeredContainer": "Journal of Marketing",
+    "similarity": 1
   },
   "ms-azure-monitor-heart": {
     "status": "url-reachable",
@@ -2957,6 +2997,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "norton-mochon-ariely-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The IKEA effect: When labor leads to love",
+    "registeredYear": 2011,
+    "registeredContainer": "Journal of Consumer Psychology",
+    "similarity": 1
+  },
   "nunes-dreze-2006": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -3073,6 +3121,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
     "httpStatus": 200
+  },
+  "pierce-kostova-dirks-2003": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The State of Psychological Ownership: Integrating and Extending a Century of Research",
+    "registeredYear": 2003,
+    "registeredContainer": "Review of General Psychology",
+    "similarity": 1
   },
   "pignatiello-martin-hickman-2018": {
     "status": "doi-verified",
@@ -3408,6 +3464,14 @@
     "registeredTitle": "Status quo bias in decision making",
     "registeredYear": 1988,
     "registeredContainer": "Journal of Risk and Uncertainty",
+    "similarity": 1
+  },
+  "sarstedt-neubert-barth-2017": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The IKEA Effect. A Conceptual Replication",
+    "registeredYear": 2017,
+    "registeredContainer": "Journal of Marketing Behavior",
     "similarity": 1
   },
   "sauro-lewis-2005": {
@@ -3776,6 +3840,14 @@
     "registeredTitle": "A feature-integration theory of attention",
     "registeredYear": 1980,
     "registeredContainer": "Cognitive Psychology",
+    "similarity": 1
+  },
+  "troye-supphellen-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Consumer Participation in Coproduction: “I Made it Myself” Effects on Consumers’ Sensory Perceptions and Evaluations of Outcome and Input Product",
+    "registeredYear": 2012,
+    "registeredContainer": "Journal of Marketing",
     "similarity": 1
   },
   "tufte-1983": {

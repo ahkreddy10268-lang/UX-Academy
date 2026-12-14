@@ -638,3 +638,11 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - Plate: a timeline split at "Now" (spent versus still to come) and the two decision types.
 - Back-link added from `status-quo-bias`. All gates and suites PASS. Domain 2: 31 published, 11 within, 4 planned.
 - **Next:** `ikea-effect`.
+
+## Session 78 (cont.) — IKEA Effect published (2026-12-14)
+
+- New `cognitive-bias` entry, evidence `peer-reviewed`: valuation of self-made products (Norton, Mochon & Ariely 2012), its completion boundary, the "I designed it myself" effect in mass customization (Franke, Schreier & Kaiser 2010), a conceptual replication (Sarstedt et al. 2017), and the debated mechanisms (competence, psychological ownership, self-concept). UX practice: completable setup and guided customization; discounting creators' ratings of their own designs; reading co-design ratings with care; no manufactured effort for retention.
+- The 2011 HBS working-paper version of the original article was read but its figures are not cited (they may differ from the published version).
+- Plate: build → finished → valued more, with a branch to failed or undone → effect fades; strip of proposed reasons.
+- Back-link from `endowment-effect`. All gates and suites PASS. Domain 2: 32 published, 11 within, 3 planned.
+- **Next:** `pareto-principle`.

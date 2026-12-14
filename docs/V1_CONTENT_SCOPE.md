@@ -39,7 +39,7 @@ The reasons are in `docs/CONTENT_AUDIT.md` (session 2026-12-14). A further topic
 | 5 | `availability-heuristic` | published 2026-12-14 |
 | 6 | `endowment-effect` | published 2026-12-14 (own entry, owner decision; D-140) |
 | 7 | `sunk-cost-effect` | published 2026-12-14 |
-| 8 | `ikea-effect` | planned |
+| 8 | `ikea-effect` | published 2026-12-14 |
 | — | ~~`fechners-law`~~ | addressed within `webers-law` (applied) |
 | 9 | `pareto-principle` | planned |
 | 10 | `parkinsons-law` | planned |

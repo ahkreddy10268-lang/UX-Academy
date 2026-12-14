@@ -1142,3 +1142,19 @@ Change impact: one new entry, 13 new source records, one plate, one register rec
 | Build | `npm run build` | 1000/1000 | PASS |
 | Entry review | `entry-review.cjs sunk-cost-effect` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: ikea-effect published, on `a1e198a` + tree
+
+Change impact: one new entry, 9 new source records, one plate, one register record, one back-link in `endowment-effect`, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <9 ids>` | 9/9 doi-verified; all read at abstract level (Mochon et al. 2012 via Semantic Scholar) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts ikea-effect endowment-effect` | no integrity problems | PASS |
+| Check | `npm run check` | 663/663 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 32 published, 11 within, 3 planned | PASS |
+| Plate | `render-plates.tsx ikea-effect`, light + dark | reads correctly; struck-through "disabled" chips replaced by plain chips; no marker on text | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs ikea-effect` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

@@ -183,6 +183,7 @@ export default defineEntry({
     { target: "default-effect", type: "related-to", note: "A default can come to feel owned; endowment is one proposed mechanism for why defaults stick." },
     { target: "anchoring-effect", type: "related-to", note: "Valuation questions are sensitive to procedure; anchors and the WTP/WTA frame both shape stated values." },
     { target: "framing-effect", type: "related-to", note: "Asking what someone would pay versus accept frames the same good as a gain or a loss." },
+    { target: "ikea-effect", type: "related-to", note: "Both raise the valuation of what feels like one's own; the IKEA effect adds having made it." },
   ],
 
   exercises: [
