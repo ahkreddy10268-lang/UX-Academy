@@ -133,10 +133,11 @@ import m129 from "./research/in-depth-interviews";
 import m130 from "./research/think-aloud-protocol";
 import m131 from "./research/tree-testing";
 import m132 from "./research/usability-testing";
-import m133 from "./service/service-design";
-import m134 from "./type-colour/colour-contrast-ratio";
-import m135 from "./type-colour/modular-type-scale";
-import m136 from "./visual/visual-hierarchy";
+import m133 from "./service/service-blueprints";
+import m134 from "./service/service-design";
+import m135 from "./type-colour/colour-contrast-ratio";
+import m136 from "./type-colour/modular-type-scale";
+import m137 from "./visual/visual-hierarchy";
 
 export const rawEntries: KnowledgeEntryInput[] = [
   m0,
@@ -275,5 +276,6 @@ export const rawEntries: KnowledgeEntryInput[] = [
   m133,
   m134,
   m135,
-  m136
+  m136,
+  m137
 ];

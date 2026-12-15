@@ -1237,3 +1237,19 @@ Change impact: one new entry in a previously empty subject, a new source file (9
 | Build | `npm run build` | exit 0; 1001/1001 | PASS |
 | Entry review | `entry-review.cjs service-design` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: service-blueprints published, on `9d24360` + tree
+
+Change impact: one new entry, 4 source records appended to an existing source file, one plate added to an existing plate file, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <4 ids>` | 3 doi-verified (abstract level), 1 url-reachable (Gibbons 2017, read in full) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts service-blueprints` | no integrity problems | PASS |
+| Check | `npm run check` | exit 0; 677/677 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Service Design & Systems Thinking: 2 published, 14 planned | PASS |
+| Plate | `render-plates.tsx service-blueprints`, light + dark | reads correctly; labels fit their boxes; no marker on text (after widening boxes and shortening two support-row labels) | PASS |
+| Build | `npm run build` | exit 0; 1002/1002 | PASS |
+| Entry review | `entry-review.cjs service-blueprints` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

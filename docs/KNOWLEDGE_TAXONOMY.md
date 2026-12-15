@@ -650,7 +650,7 @@ Designing across channels, organisations and time.
 
 - ◻️ Customer Journey Mapping — *Technique* · `customer-journey-mapping`
 - ◻️ Experience Mapping — *Technique* · `experience-mapping`
-- ◻️ Service Blueprints — *Technique* · `service-blueprints`
+- ✅ Service Blueprints — *Technique* · `service-blueprints`
 - ◻️ Stakeholder Maps — *Technique* · `stakeholder-maps`
 - ◻️ Ecosystem Maps — *Technique* · `ecosystem-maps`
 

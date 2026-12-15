@@ -683,3 +683,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - New source file `content/sources/service-design.ts` and plate file `components/illustrations/concepts/service-sheets.tsx`.
 - All gates and suites PASS; build 1001/1001.
 - **Next:** `service-blueprints`.
+
+## Session 78 (cont.) — Block B: Service Blueprints published (2026-12-15)
+
+- New `technique` entry `service-blueprints` (Journeys, blueprints & mapping) with a `method` block. Origin in Shostack (1982, 1987); customer-focused blueprint and its five components and three lines (Bitner, Ostrom & Morgan 2008); Service Experience Blueprinting (Patrício, Fisk & Cunha 2008); multi-actor blueprints (Milton & Johnson 2012); practitioner procedure (Gibbons 2017, Nielsen Norman Group, read). Limits stated: evidence is case-based, a blueprint is a static snapshot of one scenario, and it goes stale without an owner.
+- New plate `serviceBlueprintsPlate` in `service-sheets.tsx`; register record `ux-process` / `relationship`.
+- All gates and suites PASS; build 1002/1002. The Service Design subject pair is complete.
+- **Next:** `graphical-perception` (Data Visualisation), starting with source research.

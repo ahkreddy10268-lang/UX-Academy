@@ -2637,6 +2637,14 @@
     "registeredContainer": "Journal of Mathematical Psychology",
     "similarity": 1
   },
+  "milton-johnson-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Service blueprinting and BPMN: a comparison",
+    "registeredYear": 2012,
+    "registeredContainer": "Managing Service Quality: An International Journal",
+    "similarity": 1
+  },
   "miron-shatz-2009": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -3018,6 +3026,11 @@
     "checkedAt": "2026-11-11",
     "httpStatus": 200
   },
+  "nng-service-blueprints": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "nng-skeleton-screens": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
@@ -3252,6 +3265,14 @@
     "checkedAt": "2026-12-15",
     "registeredTitle": "Multilevel Service Design: From Customer Value Constellation to Service Experience Blueprinting",
     "registeredYear": 2011,
+    "registeredContainer": "Journal of Service Research",
+    "similarity": 1
+  },
+  "patricio-fisk-cunha-2008": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Designing Multi-Interface Service Experiences: The Service Experience Blueprint",
+    "registeredYear": 2008,
     "registeredContainer": "Journal of Service Research",
     "similarity": 1
   },
@@ -3837,6 +3858,14 @@
     "registeredTitle": "How to Design a Service",
     "registeredYear": 1982,
     "registeredContainer": "European Journal of Marketing",
+    "similarity": 1
+  },
+  "shostack-1987": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Service Positioning through Structural Change",
+    "registeredYear": 1987,
+    "registeredContainer": "Journal of Marketing",
     "similarity": 1
   },
   "sigchi-about": {
