@@ -1384,3 +1384,14 @@ Change impact: one new entry, a new source file (8 records, two existing records
 | Build | `npm run build` | exit 0; 1006/1006; `/library/prototyping` prerendered | PASS |
 | Entry review | `entry-review.cjs prototyping` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B release (D-142), `main` at `52c4fb1`
+
+Change impact: merge of already-verified commits (tree identical to `62713d8`, whose full gate run is recorded above); release checks only.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Preview deploy | Vercel status on `62713d8` (PR #13) | success | PASS |
+| Merge | `gh api -X PUT …/pulls/13/merge` (merge commit) | merged as `52c4fb1` | PASS |
+| Production deploy | Vercel status on `52c4fb1` | success | PASS |
+| Live pages | `curl` on the production site, `/library/<slug>` for the ten Block B entries | all 200; `/library/prototyping` serves the new content | PASS |

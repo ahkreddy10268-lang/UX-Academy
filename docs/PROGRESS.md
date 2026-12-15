@@ -748,3 +748,9 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - All gates and suites PASS; build 1006/1006.
 - **Block B complete:** all five previously empty subjects (Service Design, Data Visualisation, Ethical & Responsible Design, Emerging, Design Practice) have their foundation and practical entries.
 - **Next:** owner decision on a PR and merge of `claude/domain-completion-20261123` to `main`.
+
+## Session 78 (cont.) — Block B released to production (2026-12-15, D-142)
+
+- PR ahkreddy10268-lang/UX-Academy#13 (12 commits) merged into `main` as `52c4fb1` with the owner's approval, after the Vercel preview succeeded. Production deployment succeeded; all ten Block B entries return 200 on the live site.
+- Work branch `claude/domain-completion-20261123` fast-forwarded to `main`.
+- **Next:** Block C, starting with `inclusive-design`, once the owner says go.
