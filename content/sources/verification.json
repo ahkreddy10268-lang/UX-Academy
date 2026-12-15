@@ -952,6 +952,14 @@
     "registeredContainer": "Journal of Marketing Research",
     "similarity": 1
   },
+  "dannels-martin-2008": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Critiquing Critiques: A Genre Analysis of Feedback Across Novice to Expert Design Studios",
+    "registeredYear": 2008,
+    "registeredContainer": "Journal of Business and Technical Communication",
+    "similarity": 1
+  },
   "danziger-levav-avnaim-pesso-2011": {
     "status": "doi-verified",
     "checkedAt": "2026-12-04",
@@ -1091,6 +1099,14 @@
     "registeredContainer": "Data Mining and Knowledge Discovery",
     "similarity": 1
   },
+  "dow-et-al-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Parallel prototyping leads to better design results, more divergence, and increased self-efficacy",
+    "registeredYear": 2010,
+    "registeredContainer": "ACM Transactions on Computer-Human Interaction",
+    "similarity": 1
+  },
   "dschool-bootleg": {
     "status": "url-reachable",
     "checkedAt": "2026-11-19",
@@ -1125,6 +1141,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-19",
     "httpStatus": 200
+  },
+  "edmondson-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Psychological Safety and Learning Behavior in Work Teams",
+    "registeredYear": 1999,
+    "registeredContainer": "Administrative Science Quarterly",
+    "similarity": 1
   },
   "edpb-2023-deceptive-design-patterns": {
     "status": "url-reachable",
@@ -1457,6 +1481,11 @@
     "registeredYear": 2025,
     "registeredContainer": "Humanities and Social Sciences Communications",
     "similarity": 1
+  },
+  "gibbons-2016-design-critiques": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
   },
   "glanzer-cunitz-1966": {
     "status": "doi-verified",
@@ -1871,6 +1900,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-19",
     "httpStatus": 200
+  },
+  "hattie-timperley-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The Power of Feedback",
+    "registeredYear": 2007,
+    "registeredContainer": "Review of Educational Research",
+    "similarity": 1
   },
   "hax-toolkit-guidelines": {
     "status": "url-reachable",
@@ -2351,6 +2388,14 @@
     "registeredContainer": "Psychological Review",
     "similarity": 1
   },
+  "kluger-denisi-1996": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory.",
+    "registeredYear": 1996,
+    "registeredContainer": "Psychological Bulletin",
+    "similarity": 1
+  },
   "kohavi-et-al-2009": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -2372,6 +2417,14 @@
     "registeredTitle": "The Small-Area Hypothesis: Effects of Progress Monitoring on Goal Adherence",
     "registeredYear": 2012,
     "registeredContainer": "Journal of Consumer Research",
+    "similarity": 1
+  },
+  "krause-et-al-2017": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Critique Style Guide: Improving Crowdsourced Design Feedback with a Natural Language Model",
+    "registeredYear": 2017,
+    "registeredContainer": "Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "krosnick-alwin-1987": {
@@ -2396,6 +2449,14 @@
     "registeredTitle": "A systematic review of risky-choice framing effects",
     "registeredYear": 2023,
     "registeredContainer": "EXCLI Journal",
+    "similarity": 1
+  },
+  "kulkarni-et-al-2013": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Peer and self assessment in massive online classes",
+    "registeredYear": 2013,
+    "registeredContainer": "ACM Transactions on Computer-Human Interaction",
     "similarity": 1
   },
   "kunda-1990": {
@@ -2466,6 +2527,11 @@
     "registeredYear": 2013,
     "registeredContainer": "Behavior Research Methods",
     "similarity": 1
+  },
+  "levin-2019-figma-critiques": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
   },
   "levin-schneider-gaeth-1998": {
     "status": "doi-verified",
@@ -2638,6 +2704,14 @@
     "registeredTitle": "Shining a Light on Dark Patterns",
     "registeredYear": 2021,
     "registeredContainer": "Journal of Legal Analysis",
+    "similarity": 1
+  },
+  "luther-et-al-2015": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Structuring, Aggregating, and Evaluating Crowdsourced Design Critique",
+    "registeredYear": 2015,
+    "registeredContainer": "Proceedings of the 18th ACM Conference on Computer Supported Cooperative Work &amp; Social Computing",
     "similarity": 1
   },
   "m3-color-roles": {
@@ -3155,6 +3229,14 @@
     "registeredTitle": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
     "registeredYear": 1998,
     "registeredContainer": "Review of General Psychology",
+    "similarity": 1
+  },
+  "nicol-macfarlane-dick-2006": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Formative assessment and self‐regulated learning: a model and seven principles of good feedback practice",
+    "registeredYear": 2006,
+    "registeredContainer": "Studies in Higher Education",
     "similarity": 1
   },
   "nielsen-1992-heuristic": {
@@ -4497,6 +4579,14 @@
     "registeredContainer": "Journal of Marketing Research",
     "similarity": 1
   },
+  "tohidi-et-al-2006": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Getting the right design and the design right",
+    "registeredYear": 2006,
+    "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "tokens-studio-docs": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
@@ -5046,6 +5136,14 @@
     "registeredContainer": "Meta-Psychology",
     "similarity": 1
   },
+  "xu-huang-bailey-2014": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Voyant: generating structured feedback on visual designs using a crowd of non-experts",
+    "registeredYear": 2014,
+    "registeredContainer": "Proceedings of the 17th ACM conference on Computer supported cooperative work &amp; social computing",
+    "similarity": 1
+  },
   "yagi-kasagi-inoue-2023": {
     "status": "doi-verified",
     "checkedAt": "2026-12-04",
@@ -5092,6 +5190,14 @@
     "registeredTitle": "Service Design as an Approach to Implement the Value Cocreation Perspective in New Service Development",
     "registeredYear": 2017,
     "registeredContainer": "Journal of Service Research",
+    "similarity": 1
+  },
+  "yuan-et-al-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Almost an Expert: The Effects of Rubrics and Expertise on Perceived Value of Crowdsourced Design Critiques",
+    "registeredYear": 2016,
+    "registeredContainer": "Proceedings of the 19th ACM Conference on Computer-Supported Cooperative Work &amp; Social Computing",
     "similarity": 1
   },
   "zacks-tversky-1999": {

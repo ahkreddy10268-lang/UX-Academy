@@ -833,7 +833,7 @@ How design work actually gets done, documented and built.
 
 ### Professional practice & documentation (`practice-core`)
 
-- ◻️ Design Critique — *Technique* · `design-critique`
+- ✅ Design Critique — *Technique* · `design-critique`
 - ◻️ Design Documentation — *Technique* · `design-documentation`
 - ◻️ UX Portfolio — *Technique* · `ux-portfolio`
 - ◻️ Stakeholder Communication — *Technique* · `stakeholder-communication`

@@ -733,3 +733,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - New source file `content/sources/conversational.ts` (16 records); new plate in `emerging-sheets.tsx`.
 - All gates and suites PASS; build 1005/1005. The Emerging pair is complete.
 - **Next:** `design-critique` (Design Practice), starting with source research.
+
+## Session 78 (cont.) — Block B: Design Critique published (2026-12-15)
+
+- New `technique` entry `design-critique` (Design Practice › Professional practice & documentation), the first Design Practice entry. Critique versus design review and approval (Gibbons 2016; Levin 2019), why feedback can lower performance (Kluger & DeNisi 1996; Hattie & Timperley 2007), what makes a comment useful (Yuan et al. 2016; Krause et al. 2017), alternatives and parallel prototyping (Tohidi et al. 2006; Dow et al. 2010, read in full), psychological safety (Edmondson 1999), the studio genre (Dannels & Martin 2008), self-regulation (Nicol & Macfarlane-Dick 2006) and critique at scale (Xu, Huang & Bailey 2014; Luther et al. 2015; Kulkarni et al. 2013).
+- New source file `content/sources/critique.ts` (14 records); new plate file `practice-sheets.tsx`.
+- All gates and suites PASS; build 1005/1005.
+- **Next:** `prototyping` (Design Practice), starting with source research; it completes Block B.

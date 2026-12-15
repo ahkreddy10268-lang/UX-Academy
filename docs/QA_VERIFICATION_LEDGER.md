@@ -1352,3 +1352,19 @@ Change impact: one new entry, a new source file (16 records), a second plate in 
 | Build | `npm run build` | exit 0; 1005/1005; `/library/conversational-ux` prerendered | PASS |
 | Entry review | `entry-review.cjs conversational-ux` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: design-critique published, on `88b3b1a` + tree
+
+Change impact: one new entry in a new domain folder, a new source file (14 records), a new plate file registered in `_fragments.ts`, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <14 ids>` | 12 doi-verified, 2 url-reachable | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts design-critique` | no integrity problems; 14 references all verified | PASS |
+| Check | `npm run check` | exit 0; 691/691 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Design Practice & Technical Literacy: 1 published, 21 planned | PASS |
+| Plate | `render-plates.tsx design-critique`, light + dark | link labels inside their outline after one fix; markers clear of text; verdicts by tick and cross | PASS |
+| Build | `npm run build` | exit 0; 1005/1005; `/library/design-critique` prerendered | PASS |
+| Entry review | `entry-review.cjs design-critique` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
