@@ -156,5 +156,121 @@ export const graphicalPerceptionPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [graphicalPerceptionPlate];
+/* Chart selection: six reader questions, each with the form that answers it. Illustrative data. */
+const CS_W = 124;
+const CS_H = 138;
+const CS_POS = [
+  { x: 8, y: 12 }, { x: 138, y: 12 }, { x: 268, y: 12 },
+  { x: 8, y: 160 }, { x: 138, y: 160 }, { x: 268, y: 160 },
+];
+const CS_CARDS: { q: string; form: string }[] = [
+  { q: "Which is largest?", form: "Sorted bars" },
+  { q: "Trend over time?", form: "Line" },
+  { q: "Are they related?", form: "Scatterplot" },
+  { q: "How is it spread?", form: "Histogram" },
+  { q: "Above or below?", form: "Diverging bars" },
+  { q: "Exact values?", form: "Table" },
+];
+const CS_BARS = [96, 74, 52, 30];
+const CS_LINE = [22, 30, 27, 40, 47, 56];
+const CS_DOTS: [number, number][] = [[8, 12], [16, 20], [24, 16], [30, 30], [40, 28], [48, 40], [56, 36], [66, 50], [76, 48], [88, 58], [96, 64]];
+const CS_HIST = [8, 20, 34, 44, 32, 18, 6];
+const CS_DIV = [26, 14, -10, 20, -22];
+const CS_ROWS: [string, string][] = [["North", "412"], ["South", "388"], ["East", "295"]];
+
+function csChart(i: number, x: number, y: number) {
+  const top = y + 54;
+  const bottom = y + 126;
+  switch (i) {
+    case 0:
+      return (
+        <g>
+          <line x1={x + 12} y1={top} x2={x + 12} y2={bottom - 4} stroke={S.ink3} strokeWidth="0.9" {...hair} />
+          {CS_BARS.map((v, k) => <rect key={k} x={x + 12} y={top + 4 + k * 16} width={v} height={11} rx={1.5} fill={k === 0 ? S.ink : S.ink3} />)}
+        </g>
+      );
+    case 1:
+      return (
+        <g>
+          <line x1={x + 12} y1={bottom - 4} x2={x + 114} y2={bottom - 4} stroke={S.ink3} strokeWidth="0.9" {...hair} />
+          <path d={CS_LINE.map((v, k) => `${k ? "L" : "M"}${x + 16 + k * 19} ${bottom - 8 - v}`).join(" ")} fill="none" stroke={S.ink} strokeWidth="1.6" {...hair} />
+          {CS_LINE.map((v, k) => <circle key={k} cx={x + 16 + k * 19} cy={bottom - 8 - v} r={2.4} fill={S.ink} />)}
+        </g>
+      );
+    case 2:
+      return (
+        <g>
+          <path d={`M${x + 12} ${top} V${bottom - 4} H${x + 114}`} fill="none" stroke={S.ink3} strokeWidth="0.9" {...hair} />
+          {CS_DOTS.map(([dx, dy], k) => <circle key={k} cx={x + 16 + dx} cy={bottom - 10 - dy} r={2.6} fill={S.ink} />)}
+        </g>
+      );
+    case 3:
+      return (
+        <g>
+          <line x1={x + 12} y1={bottom - 4} x2={x + 114} y2={bottom - 4} stroke={S.ink3} strokeWidth="0.9" {...hair} />
+          {CS_HIST.map((v, k) => <rect key={k} x={x + 16 + k * 14} y={bottom - 4 - v * 1.3} width={13} height={v * 1.3} fill={S.ink2} />)}
+        </g>
+      );
+    case 4: {
+      const zero = x + 62;
+      return (
+        <g>
+          {CS_DIV.map((v, k) => <rect key={k} x={v >= 0 ? zero : zero + v * 1.6} y={top + 2 + k * 13} width={Math.abs(v) * 1.6} height={9} rx={1.5} fill={v >= 0 ? S.ink : S.ink3} />)}
+          <line x1={zero} y1={top - 2} x2={zero} y2={bottom - 4} stroke={S.ink} strokeWidth="1.1" {...hair} />
+        </g>
+      );
+    }
+    default:
+      return (
+        <g>
+          {CS_ROWS.map(([k, v], r) => (
+            <g key={k}>
+              <line x1={x + 10} y1={top + r * 22} x2={x + 114} y2={top + r * 22} stroke={S.rule} strokeWidth="0.8" {...hair} />
+              <UiText x={x + 12} y={top + 16 + r * 22} tone="ink2">{k}</UiText>
+              <UiText x={x + 112} y={top + 16 + r * 22} mono weight={600} anchor="end">{v}</UiText>
+            </g>
+          ))}
+        </g>
+      );
+  }
+}
+
+export const chartSelectionPlate: IllustrationEntry = {
+  slug: "chart-selection",
+  title: "Chart selection plate",
+  canvas: "sheet",
+  description:
+    "Six cards, each pairing a reader's question with a chart form that answers it, drawn with illustrative data. 'Which is largest?': sorted horizontal bars with the top bar darkest. 'Trend over time?': a line with a marker at each point. 'Are they related?': a scatterplot rising from lower left to upper right. 'How is it spread?': a histogram with a single peak. 'Above or below?': bars running left and right of a reference line. 'Exact values?': a small table of three regions with their numbers.",
+  key: [
+    { n: "1", label: "Question first", detail: "each card starts from what the reader needs to know; the form follows (Nielsen Norman Group 2022; Financial Times Visual Vocabulary)" },
+    { n: "2", label: "Lines for trends", detail: "people read lines as trends and bars as discrete comparisons (Zacks and Tversky 1999), so lines belong on ordered axes such as time" },
+    { n: "3", label: "Relationships and spread", detail: "line charts and scatterplots were more accurate for correlation and distribution tasks than tables or pies (Saket et al. 2019)" },
+    { n: "4", label: "Exact values", detail: "when the point is the numbers themselves, a table can serve better than a chart (Cleveland and McGill 1984)" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      {CS_CARDS.map((c, i) => {
+        const { x, y } = CS_POS[i];
+        return (
+          <g key={c.q}>
+            <rect x={x} y={y} width={CS_W} height={CS_H} rx={8} fill={S.surface} stroke={S.ruleStrong} strokeWidth="0.8" {...hair} />
+            <UiText x={x + 10} y={y + 22} weight={600}>{c.q}</UiText>
+            <UiText x={x + 10} y={y + 40} mono tone="ink3">{c.form}</UiText>
+            {csChart(i, x, y)}
+          </g>
+        );
+      })}
+      {detail && (
+        <>
+          <Marker x={CS_POS[0].x + CS_W - 4} y={CS_POS[0].y + 2} n={1} />
+          <Marker x={CS_POS[1].x + CS_W - 4} y={CS_POS[1].y + 2} n={2} />
+          <Marker x={CS_POS[2].x + CS_W - 4} y={CS_POS[2].y + 2} n={3} />
+          <Marker x={CS_POS[5].x + CS_W - 4} y={CS_POS[5].y + 2} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [graphicalPerceptionPlate, chartSelectionPlate];
 export default plates;

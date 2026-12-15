@@ -86,6 +86,13 @@
     "registeredContainer": "Personality and Social Psychology Review",
     "similarity": 1
   },
+  "amar-eagan-stasko-2005": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Low-level components of analytic activity in information visualization",
+    "registeredContainer": "IEEE Symposium on Information Visualization, 2005. INFOVIS 2005.",
+    "similarity": 1
+  },
   "amershi-et-al-2019": {
     "status": "doi-verified",
     "checkedAt": "2026-11-04",
@@ -433,6 +440,14 @@
     "registeredTitle": "Using thematic analysis in psychology",
     "registeredYear": 2006,
     "registeredContainer": "Qualitative Research in Psychology",
+    "similarity": 1
+  },
+  "brehmer-munzner-2013": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "A Multi-Level Typology of Abstract Visualization Tasks",
+    "registeredYear": 2013,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
     "similarity": 1
   },
   "brockner-1992": {
@@ -1252,6 +1267,11 @@
   "frost-themeable-ui-history": {
     "status": "url-reachable",
     "checkedAt": "2026-11-24",
+    "httpStatus": 200
+  },
+  "ft-visual-vocabulary": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "fu-pirolli-2007": {
@@ -2477,6 +2497,14 @@
     "registeredContainer": "ACM Transactions on Graphics",
     "similarity": 1
   },
+  "mackinlay-hanrahan-stolte-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Show Me: Automatic Presentation for Visual Analysis",
+    "registeredYear": 2007,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
+    "similarity": 1
+  },
   "macleod-2020": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -2772,6 +2800,14 @@
     "registeredContainer": "Journal of Marketing",
     "similarity": 1
   },
+  "moritz-et-al-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Formalizing Visualization Design Knowledge as Constraints: Actionable and Extensible Models in Draco",
+    "registeredYear": 2019,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
+    "similarity": 1
+  },
   "ms-azure-monitor-heart": {
     "status": "url-reachable",
     "checkedAt": "2026-11-17",
@@ -2987,6 +3023,11 @@
   "nng-aesthetic-minimalist": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
+    "httpStatus": 200
+  },
+  "nng-choosing-chart-types": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "nng-consistency-standards": {
@@ -3687,6 +3728,14 @@
     "registeredTitle": "Analysis of rehearsal processes in free recall.",
     "registeredYear": 1971,
     "registeredContainer": "Journal of Experimental Psychology",
+    "similarity": 1
+  },
+  "saket-endert-demiralp-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Task-Based Effectiveness of Basic Visualizations",
+    "registeredYear": 2019,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
     "similarity": 1
   },
   "salah-2014": {
@@ -4633,6 +4682,14 @@
     "registeredContainer": "Nature Reviews Neuroscience",
     "similarity": 1
   },
+  "wongsuphasawat-et-al-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Voyager: Exploratory Analysis via Faceted Browsing of Visualization Recommendations",
+    "registeredYear": 2016,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
+    "similarity": 1
+  },
   "wroblewski-2013-spinner": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
@@ -4692,6 +4749,14 @@
     "registeredTitle": "Service Design as an Approach to Implement the Value Cocreation Perspective in New Service Development",
     "registeredYear": 2017,
     "registeredContainer": "Journal of Service Research",
+    "similarity": 1
+  },
+  "zacks-tversky-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Bars and lines: A study of graphic communication",
+    "registeredYear": 1999,
+    "registeredContainer": "Memory &amp; Cognition",
     "similarity": 1
   },
   "zajonc-1968": {

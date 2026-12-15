@@ -1271,3 +1271,20 @@ Change impact: one new entry in a previously empty subject, a new source file (1
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
 
 Note: the doc-update script for this entry stopped after the scope and state edits, so `b2455a4` went out without the PROGRESS and ledger rows; they were added in the follow-up docs commit. Content and code were unaffected.
+
+
+## 2026-12-15 — Block B: chart-selection published, on `53dea39` + tree
+
+Change impact: one new entry, 9 source records appended to `content/sources/dataviz.ts`, one plate added to an existing plate file, one register record, a fix to `scripts/verify-sources.ts` (null year handling), generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <9 ids>` | 7 doi-verified, 2 url-reachable; Saket et al. preprint, FT Visual Vocabulary README and NN/g article read; others at abstract level | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts chart-selection` | no integrity problems (after correcting an exercise kind to `assignment`) | PASS |
+| Check | `npm run check` | first run exit 2: typecheck failed on `registeredYear: null` for `amar-eagan-stasko-2005`; fixed the verify script and re-verified; rerun exit 0, 681/681 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Data Visualisation: 2 published, 15 planned | PASS |
+| Plate | `render-plates.tsx chart-selection`, light + dark | reads correctly; question labels fit their cards (after shortening one to "Trend over time?"); no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1002/1002; `/library/chart-selection` prerendered | PASS |
+| Entry review | `entry-review.cjs chart-selection` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

@@ -60,8 +60,9 @@ async function checkDoi(doi: string, title: string, year?: number): Promise<Resu
   if (!res.ok) throw new Error(`Crossref HTTP ${res.status}`);
   const m = (await res.json()).message;
   const registeredTitle: string = [m.title?.[0], m.subtitle?.[0]].filter(Boolean).join(": ");
-  const parts = m.issued?.["date-parts"]?.[0] ?? m.published?.["date-parts"]?.[0];
-  const registeredYear: number | undefined = parts?.[0];
+  // Crossref can return [[null]] for an unknown issued date; fall back to "published", and never store null.
+  const yearOf = (d: { "date-parts"?: (number | null)[][] } | undefined) => d?.["date-parts"]?.[0]?.[0] ?? undefined;
+  const registeredYear: number | undefined = yearOf(m.issued) ?? yearOf(m.published);
   const sim = similarity(title, registeredTitle);
   const yearOk = !year || !registeredYear || Math.abs(registeredYear - year) <= 1;
   return {

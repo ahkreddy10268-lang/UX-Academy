@@ -745,7 +745,7 @@ Encoding data for perception, accuracy and decision-making.
 
 ### Chart design & practice (`dataviz-practice`)
 
-- ◻️ Chart Selection — *Technique* · `chart-selection`
+- ✅ Chart Selection — *Technique* · `chart-selection`
 - ◻️ Dashboard Design — *Technique* · `dashboard-design`
 - ◻️ Accessible Charts — *Concept* · `accessible-charts`
 - ◻️ Exploratory Visualisation — *Concept* · `exploratory-visualisation`

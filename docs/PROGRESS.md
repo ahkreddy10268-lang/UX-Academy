@@ -697,3 +697,11 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - New source file `content/sources/dataviz.ts`; new plate file `components/illustrations/concepts/dataviz-sheets.tsx`; back-link from `webers-law`.
 - All gates and suites PASS; build 1002/1002.
 - **Next:** `chart-selection`.
+
+## Session 78 (cont.) — Block B: Chart Selection published (2026-12-15)
+
+- New `technique` entry `chart-selection` (Data Visualisation › Chart design & practice). Question first (Moran 2022, NN/g, read), relationship categories (FT Visual Vocabulary, read), task-based effectiveness of five chart types across Amar et al.'s ten tasks (Saket, Endert & Demiralp 2019, preprint read), bars for discrete comparisons and lines for trends (Zacks & Tversky 1999), task typologies (Amar et al. 2005; Brehmer & Munzner 2013), data-distribution effects (Kim & Heer 2018) and recommenders (Mackinlay 1986; Show Me 2007; Voyager 2016; Draco 2019).
+- New plate `chartSelectionPlate` in `dataviz-sheets.tsx`.
+- Fixed `scripts/verify-sources.ts`: a Crossref `[[null]]` issued date was written as `registeredYear: null`, which broke the typecheck of `verification.json`.
+- All gates and suites PASS; build 1002/1002. The Data Visualisation pair is complete.
+- **Next:** `ethical-design` (Ethical & Responsible Design), starting with source research.
