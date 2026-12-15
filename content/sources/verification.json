@@ -86,6 +86,13 @@
     "registeredContainer": "Personality and Social Psychology Review",
     "similarity": 1
   },
+  "amar-eagan-stasko-2005": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Low-level components of analytic activity in information visualization",
+    "registeredContainer": "IEEE Symposium on Information Visualization, 2005. INFOVIS 2005.",
+    "similarity": 1
+  },
   "amershi-et-al-2019": {
     "status": "doi-verified",
     "checkedAt": "2026-11-04",
@@ -188,6 +195,14 @@
     "registeredTitle": "Further steps beyond Parkinson's Law: A replication and extension of the excess time effect",
     "registeredYear": 1967,
     "registeredContainer": "Journal of Experimental Social Psychology",
+    "similarity": 1
+  },
+  "ashktorab-et-al-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Resilient Chatbots: Repair Strategy Preferences for Conversational Breakdowns",
+    "registeredYear": 2019,
+    "registeredContainer": "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "ashraf-berry-shapiro-2010": {
@@ -294,6 +309,14 @@
     "registeredContainer": "International Journal of Human–Computer Interaction",
     "similarity": 1
   },
+  "bansal-et-al-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance",
+    "registeredYear": 2021,
+    "registeredContainer": "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "bargas-avila-2007": {
     "status": "doi-verified",
     "checkedAt": "2026-11-16",
@@ -314,6 +337,22 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
     "httpStatus": 200
+  },
+  "berdichevsky-neuenschwander-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Toward an ethics of persuasive technology",
+    "registeredYear": 1999,
+    "registeredContainer": "Communications of the ACM",
+    "similarity": 1
+  },
+  "bertini-correll-franconeri-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Why Shouldn’t All Charts Be Scatter Plots? Beyond Precision-Driven Visualizations",
+    "registeredYear": 2020,
+    "registeredContainer": "2020 IEEE Visualization Conference (VIS)",
+    "similarity": 1
   },
   "bevan-carter-harker-2015": {
     "status": "doi-verified",
@@ -337,6 +376,14 @@
     "registeredTitle": "FFitts law: modeling finger touch with fitts' law",
     "registeredYear": 2013,
     "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "bitner-ostrom-morgan-2008": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Service Blueprinting: A Practical Technique for Service Innovation",
+    "registeredYear": 2008,
+    "registeredContainer": "California Management Review",
     "similarity": 1
   },
   "bjork-whitten-1974": {
@@ -387,6 +434,14 @@
     "registeredContainer": "IEEE Transactions on Professional Communication",
     "similarity": 1
   },
+  "borning-muller-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Next steps for value sensitive design",
+    "registeredYear": 2012,
+    "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "bornstein-1989": {
     "status": "doi-verified",
     "checkedAt": "2026-12-04",
@@ -401,6 +456,14 @@
     "registeredTitle": "Stimulus recognition and the mere exposure effect.",
     "registeredYear": 1992,
     "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "bosch-et-al-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Tales from the Dark Side: Privacy Dark Strategies and Privacy Dark Patterns",
+    "registeredYear": 2016,
+    "registeredContainer": "Proceedings on Privacy Enhancing Technologies",
     "similarity": 1
   },
   "brashier-marsh-2020": {
@@ -418,6 +481,19 @@
     "registeredYear": 2006,
     "registeredContainer": "Qualitative Research in Psychology",
     "similarity": 1
+  },
+  "brehmer-munzner-2013": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "A Multi-Level Typology of Abstract Visualization Tasks",
+    "registeredYear": 2013,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
+    "similarity": 1
+  },
+  "brignull-deceptive-design": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
   },
   "brockner-1992": {
     "status": "doi-verified",
@@ -482,6 +558,19 @@
     "registeredContainer": "Management Science",
     "similarity": 1
   },
+  "bucinca-malaya-gajos-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+    "registeredYear": 2021,
+    "registeredContainer": "Proceedings of the ACM on Human-Computer Interaction",
+    "similarity": 1
+  },
+  "budiu-2018-chatbots": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "budiu-2020-information-scent": {
     "status": "url-reachable",
     "checkedAt": "2026-11-20",
@@ -517,6 +606,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-19",
     "httpStatus": 200
+  },
+  "camburn-et-al-2017": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Design prototyping methods: state of the art in strategies, techniques, and guidelines",
+    "registeredYear": 2017,
+    "registeredContainer": "Design Science",
+    "similarity": 1
   },
   "carbon-2x-grid": {
     "status": "url-reachable",
@@ -637,6 +734,14 @@
     "registeredContainer": "Lecture Notes in Computer Science",
     "similarity": 1
   },
+  "chaves-gerosa-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "How Should My Chatbot Interact? A Survey on Social Characteristics in Human–Chatbot Interaction Design",
+    "registeredYear": 2020,
+    "registeredContainer": "International Journal of Human–Computer Interaction",
+    "similarity": 1
+  },
   "cheema-bagchi-2011": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -659,6 +764,14 @@
     "registeredTitle": "Using information scent to model user information needs and actions and the Web",
     "registeredYear": 2001,
     "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "chivukula-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Dimensions of UX Practice that Shape Ethical Awareness",
+    "registeredYear": 2020,
+    "registeredContainer": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "christensen-et-al-2016": {
@@ -687,12 +800,36 @@
     "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
+  "clark-et-al-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "What Makes a Good Conversation?: Challenges in Designing Truly Conversational Agents",
+    "registeredYear": 2019,
+    "registeredContainer": "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "clauset-shalizi-newman-2009": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
     "registeredTitle": "Power-Law Distributions in Empirical Data",
     "registeredYear": 2009,
     "registeredContainer": "SIAM Review",
+    "similarity": 1
+  },
+  "cleveland-mcgill-1984": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods",
+    "registeredYear": 1984,
+    "registeredContainer": "Journal of the American Statistical Association",
+    "similarity": 1
+  },
+  "cleveland-mcgill-1985": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Graphical Perception and Graphical Methods for Analyzing Scientific Data",
+    "registeredYear": 1985,
+    "registeredContainer": "Science",
     "similarity": 1
   },
   "cloudscape-genai-follow-up": {
@@ -776,6 +913,14 @@
     "registeredContainer": "Behavioral and Brain Sciences",
     "similarity": 1
   },
+  "cowan-et-al-2017": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "\"What can i help you with?\": infrequent users' experiences of intelligent personal assistants",
+    "registeredYear": 2017,
+    "registeredContainer": "Proceedings of the 19th International Conference on Human-Computer Interaction with Mobile Devices and Services",
+    "similarity": 1
+  },
   "crossman-1959": {
     "status": "doi-verified",
     "checkedAt": "2026-11-24",
@@ -813,6 +958,14 @@
     "registeredTitle": "Thinking inside the Box: Why Consumers Enjoy Constrained Creative Experiences",
     "registeredYear": 2007,
     "registeredContainer": "Journal of Marketing Research",
+    "similarity": 1
+  },
+  "dannels-martin-2008": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Critiquing Critiques: A Genre Analysis of Feedback Across Novice to Expert Design Studios",
+    "registeredYear": 2008,
+    "registeredContainer": "Journal of Business and Technical Communication",
     "similarity": 1
   },
   "danziger-levav-avnaim-pesso-2011": {
@@ -883,6 +1036,22 @@
     "registeredContainer": "Psychonomic Bulletin &amp; Review",
     "similarity": 1
   },
+  "di-geronimo-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "UI Dark Patterns and Where to Find Them: A Study on Mobile Applications and User Perception",
+    "registeredYear": 2020,
+    "registeredContainer": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "dietvorst-simmons-massey-2015": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Algorithm aversion: People erroneously avoid algorithms after seeing them err.",
+    "registeredYear": 2015,
+    "registeredContainer": "Journal of Experimental Psychology: General",
+    "similarity": 1
+  },
   "digitalgov-test-for-understanding": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -938,9 +1107,22 @@
     "registeredContainer": "Data Mining and Knowledge Discovery",
     "similarity": 1
   },
+  "dow-et-al-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Parallel prototyping leads to better design results, more divergence, and increased self-efficacy",
+    "registeredYear": 2010,
+    "registeredContainer": "ACM Transactions on Computer-Human Interaction",
+    "similarity": 1
+  },
   "dschool-bootleg": {
     "status": "url-reachable",
     "checkedAt": "2026-11-19",
+    "httpStatus": 200
+  },
+  "dsit-2025-data-ai-ethics-framework": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "dtcg-2026-thank-you-jina": {
@@ -966,6 +1148,19 @@
   "dubberly-how-do-you-design": {
     "status": "url-reachable",
     "checkedAt": "2026-11-19",
+    "httpStatus": 200
+  },
+  "edmondson-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Psychological Safety and Learning Behavior in Work Teams",
+    "registeredYear": 1999,
+    "registeredContainer": "Administrative Science Quarterly",
+    "similarity": 1
+  },
+  "edpb-2023-deceptive-design-patterns": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "eidelman-crandall-2012": {
@@ -1191,12 +1386,27 @@
     "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
+  "friedman-1996": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Value-sensitive design",
+    "registeredYear": 1996,
+    "registeredContainer": "Interactions",
+    "similarity": 1
+  },
   "friedman-et-al-2007": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
     "registeredTitle": "Searching for the sunk cost fallacy",
     "registeredYear": 2007,
     "registeredContainer": "Experimental Economics",
+    "similarity": 1
+  },
+  "friedman-hendry-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Value Sensitive Design: Shaping Technology with Moral Imagination",
+    "registeredYear": 2019,
     "similarity": 1
   },
   "frohlich-1993": {
@@ -1220,6 +1430,11 @@
   "frost-themeable-ui-history": {
     "status": "url-reachable",
     "checkedAt": "2026-11-24",
+    "httpStatus": 200
+  },
+  "ft-visual-vocabulary": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "fu-pirolli-2007": {
@@ -1275,6 +1490,11 @@
     "registeredContainer": "Humanities and Social Sciences Communications",
     "similarity": 1
   },
+  "gibbons-2016-design-critiques": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "glanzer-cunitz-1966": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -1306,6 +1526,11 @@
     "registeredYear": 2008,
     "registeredContainer": "Journal of Consumer Research",
     "similarity": 1
+  },
+  "google-conversation-design": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
   },
   "google-pair-guidebook": {
     "status": "url-reachable",
@@ -1398,6 +1623,11 @@
     "checkedAt": "2026-11-19",
     "httpStatus": 200
   },
+  "govuk-making-prototypes": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "govuk-manage-existing-content": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -1430,7 +1660,7 @@
   },
   "govuk-service-standard": {
     "status": "url-reachable",
-    "checkedAt": "2026-11-20",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "govuk-spacing": {
@@ -1462,6 +1692,30 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
     "httpStatus": 200
+  },
+  "gray-chivukula-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Ethical Mediation in UX Practice",
+    "registeredYear": 2019,
+    "registeredContainer": "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "gray-et-al-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The Dark (Patterns) Side of UX Design",
+    "registeredYear": 2018,
+    "registeredContainer": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "gray-et-al-2024": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "An Ontology of Dark Patterns Knowledge: Foundations, Definitions, and a Pathway for Shared Knowledge-Building",
+    "registeredYear": 2024,
+    "registeredContainer": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
   },
   "gray-salzman-1998": {
     "status": "doi-verified",
@@ -1660,6 +1914,14 @@
     "checkedAt": "2026-11-19",
     "httpStatus": 200
   },
+  "hattie-timperley-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The Power of Feedback",
+    "registeredYear": 2007,
+    "registeredContainer": "Review of Educational Research",
+    "similarity": 1
+  },
   "hax-toolkit-guidelines": {
     "status": "url-reachable",
     "checkedAt": "2026-11-09",
@@ -1697,6 +1959,14 @@
     "registeredTitle": "Distribution Theory for Glass's Estimator of Effect size and Related Estimators",
     "registeredYear": 1981,
     "registeredContainer": "Journal of Educational Statistics",
+    "similarity": 1
+  },
+  "heer-bostock-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Crowdsourcing graphical perception: using mechanical turk to assess visualization design",
+    "registeredYear": 2010,
+    "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "hekkert-thurgood-whitfield-2013": {
@@ -1794,6 +2064,22 @@
     "registeredTitle": "Meta-analysis of correlations among usability measures",
     "registeredYear": 2007,
     "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "horvitz-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Principles of mixed-initiative user interfaces",
+    "registeredYear": 1999,
+    "registeredContainer": "Proceedings of the SIGCHI conference on Human factors in computing systems the CHI is the limit - CHI '99",
+    "similarity": 1
+  },
+  "houde-hill-1997": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "What do Prototypes Prototype?",
+    "registeredYear": 1997,
+    "registeredContainer": "Handbook of Human-Computer Interaction",
     "similarity": 1
   },
   "hull-1932": {
@@ -1943,6 +2229,14 @@
     "registeredContainer": "Behavioural Public Policy",
     "similarity": 1
   },
+  "jain-et-al-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Evaluating and Informing the Design of Chatbots",
+    "registeredYear": 2018,
+    "registeredContainer": "Proceedings of the 2018 Designing Interactive Systems Conference",
+    "similarity": 1
+  },
   "john-kieras-1996": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -2070,6 +2364,14 @@
     "registeredContainer": "Cognitive Science",
     "similarity": 1
   },
+  "kim-heer-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Assessing Effects of Task and Data Distribution on the Effectiveness of Visual Encodings",
+    "registeredYear": 2018,
+    "registeredContainer": "Computer Graphics Forum",
+    "similarity": 1
+  },
   "kim-kankanhalli-2009": {
     "status": "doi-verified",
     "checkedAt": "2026-12-04",
@@ -2086,6 +2388,11 @@
     "registeredContainer": "Design and Culture",
     "similarity": 1
   },
+  "kimbell-2011-designing-for-service": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "kivetz-urminsky-zheng-2006": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -2100,6 +2407,14 @@
     "registeredTitle": "Confirmation, disconfirmation, and information in hypothesis testing.",
     "registeredYear": 1987,
     "registeredContainer": "Psychological Review",
+    "similarity": 1
+  },
+  "kluger-denisi-1996": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The effects of feedback interventions on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory.",
+    "registeredYear": 1996,
+    "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
   "kohavi-et-al-2009": {
@@ -2125,6 +2440,14 @@
     "registeredContainer": "Journal of Consumer Research",
     "similarity": 1
   },
+  "krause-et-al-2017": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Critique Style Guide: Improving Crowdsourced Design Feedback with a Natural Language Model",
+    "registeredYear": 2017,
+    "registeredContainer": "Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "krosnick-alwin-1987": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -2147,6 +2470,14 @@
     "registeredTitle": "A systematic review of risky-choice framing effects",
     "registeredYear": 2023,
     "registeredContainer": "EXCLI Journal",
+    "similarity": 1
+  },
+  "kulkarni-et-al-2013": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Peer and self assessment in massive online classes",
+    "registeredYear": 2013,
+    "registeredContainer": "ACM Transactions on Computer-Human Interaction",
     "similarity": 1
   },
   "kunda-1990": {
@@ -2186,6 +2517,30 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "le-dantec-poole-wyche-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Values as lived experience: evolving value sensitive design in support of value discovery",
+    "registeredYear": 2009,
+    "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "lee-see-2004": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Trust in Automation: Designing for Appropriate Reliance",
+    "registeredYear": 2004,
+    "registeredContainer": "Human Factors: The Journal of the Human Factors and Ergonomics Society",
+    "similarity": 1
+  },
+  "lemon-verhoef-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Understanding Customer Experience Throughout the Customer Journey",
+    "registeredYear": 2016,
+    "registeredContainer": "Journal of Marketing",
+    "similarity": 1
+  },
   "leppink-et-al-2013": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -2193,6 +2548,11 @@
     "registeredYear": 2013,
     "registeredContainer": "Behavior Research Methods",
     "similarity": 1
+  },
+  "levin-2019-figma-critiques": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
   },
   "levin-schneider-gaeth-1998": {
     "status": "doi-verified",
@@ -2306,6 +2666,14 @@
     "registeredContainer": "Perspectives on Psychological Science",
     "similarity": 1
   },
+  "lim-stolterman-tenenberg-2008": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The anatomy of prototypes: Prototypes as filters, prototypes as manifestations of design ideas",
+    "registeredYear": 2008,
+    "registeredContainer": "ACM Transactions on Computer-Human Interaction",
+    "similarity": 1
+  },
   "loewenstein-prelec-1993": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -2350,6 +2718,30 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
     "httpStatus": 200
+  },
+  "luger-sellen-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "\"Like Having a Really Bad PA\": The Gulf between User Expectation and Experience of Conversational Agents",
+    "registeredYear": 2016,
+    "registeredContainer": "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "luguri-strahilevitz-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Shining a Light on Dark Patterns",
+    "registeredYear": 2021,
+    "registeredContainer": "Journal of Legal Analysis",
+    "similarity": 1
+  },
+  "luther-et-al-2015": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Structuring, Aggregating, and Evaluating Crowdsourced Design Critique",
+    "registeredYear": 2015,
+    "registeredContainer": "Proceedings of the 18th ACM Conference on Computer Supported Cooperative Work &amp; Social Computing",
+    "similarity": 1
   },
   "m3-color-roles": {
     "status": "url-reachable",
@@ -2406,6 +2798,22 @@
     "registeredTitle": "Extending Fitts' law to two-dimensional tasks",
     "registeredYear": 1992,
     "registeredContainer": "Proceedings of the SIGCHI conference on Human factors in computing systems  - CHI '92",
+    "similarity": 1
+  },
+  "mackinlay-1986": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Automating the design of graphical presentations of relational information",
+    "registeredYear": 1986,
+    "registeredContainer": "ACM Transactions on Graphics",
+    "similarity": 1
+  },
+  "mackinlay-hanrahan-stolte-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Show Me: Automatic Presentation for Visual Analysis",
+    "registeredYear": 2007,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
     "similarity": 1
   },
   "macleod-2020": {
@@ -2494,6 +2902,22 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-20",
     "httpStatus": 200
+  },
+  "mathur-et-al-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites",
+    "registeredYear": 2019,
+    "registeredContainer": "Proceedings of the ACM on Human-Computer Interaction",
+    "similarity": 1
+  },
+  "mathur-kshirsagar-mayer-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "What Makes a Dark Pattern... Dark?: Design Attributes, Normative Considerations, and Measurement Methods",
+    "registeredYear": 2021,
+    "registeredContainer": "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
   },
   "mayer-moreno-2003": {
     "status": "doi-verified",
@@ -2616,6 +3040,14 @@
     "registeredContainer": "Journal of Mathematical Psychology",
     "similarity": 1
   },
+  "milton-johnson-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Service blueprinting and BPMN: a comparison",
+    "registeredYear": 2012,
+    "registeredContainer": "Managing Service Quality: An International Journal",
+    "similarity": 1
+  },
   "miron-shatz-2009": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -2672,6 +3104,13 @@
     "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
+  "moore-arar-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Conversational UX Design: A Practitioner's Guide to the Natural Conversation Framework",
+    "registeredYear": 2019,
+    "similarity": 1
+  },
   "moran-2016-desirability-toolkit": {
     "status": "url-reachable",
     "checkedAt": "2026-11-19",
@@ -2693,6 +3132,14 @@
     "registeredTitle": "It's the thought (and the Effort) That Counts: How Customizing for others Differs from Customizing for Oneself",
     "registeredYear": 2011,
     "registeredContainer": "Journal of Marketing",
+    "similarity": 1
+  },
+  "moritz-et-al-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Formalizing Visualization Design Knowledge as Constraints: Actionable and Extensible Models in Draco",
+    "registeredYear": 2019,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
     "similarity": 1
   },
   "ms-azure-monitor-heart": {
@@ -2734,6 +3181,14 @@
     "registeredContainer": "Communications of the ACM",
     "similarity": 1
   },
+  "murad-munteanu-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "\"I don't know what you're talking about, HALexa\": the case for voice user interface guidelines",
+    "registeredYear": 2019,
+    "registeredContainer": "Proceedings of the 1st International Conference on Conversational User Interfaces",
+    "similarity": 1
+  },
   "murdock-1962": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -2771,6 +3226,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "nass-moon-2000": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Machines and Mindlessness: Social Responses to Computers",
+    "registeredYear": 2000,
+    "registeredContainer": "Journal of Social Issues",
+    "similarity": 1
+  },
   "nei-color-vision-deficiency": {
     "status": "url-reachable",
     "checkedAt": "2026-11-24",
@@ -2795,6 +3258,14 @@
     "registeredTitle": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
     "registeredYear": 1998,
     "registeredContainer": "Review of General Psychology",
+    "similarity": 1
+  },
+  "nicol-macfarlane-dick-2006": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Formative assessment and self‐regulated learning: a model and seven principles of good feedback practice",
+    "registeredYear": 2006,
+    "registeredContainer": "Studies in Higher Education",
     "similarity": 1
   },
   "nielsen-1992-heuristic": {
@@ -2912,6 +3383,11 @@
     "checkedAt": "2026-11-11",
     "httpStatus": 200
   },
+  "nng-choosing-chart-types": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "nng-consistency-standards": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
@@ -2995,6 +3471,11 @@
   "nng-progress-indicators": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
+    "httpStatus": 200
+  },
+  "nng-service-blueprints": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "nng-skeleton-screens": {
@@ -3130,6 +3611,14 @@
     "registeredContainer": "Journal of Consumer Psychology",
     "similarity": 1
   },
+  "nouwens-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Dark Patterns after the GDPR: Scraping Consent Pop-ups and Demonstrating their Influence",
+    "registeredYear": 2020,
+    "registeredContainer": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "nunes-dreze-2006": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -3176,6 +3665,14 @@
     "registeredContainer": "Trends in Cognitive Sciences",
     "similarity": 1
   },
+  "ostrom-et-al-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Moving Forward and Making a Difference: Research Priorities for the Science of Service",
+    "registeredYear": 2010,
+    "registeredContainer": "Journal of Service Research",
+    "similarity": 1
+  },
   "ovsiankina-1928": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -3218,6 +3715,38 @@
     "registeredContainer": "Psychonomic Bulletin &amp; Review",
     "similarity": 1
   },
+  "parasuraman-riley-1997": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+    "registeredYear": 1997,
+    "registeredContainer": "Human Factors: The Journal of the Human Factors and Ergonomics Society",
+    "similarity": 1
+  },
+  "parasuraman-sheridan-wickens-2000": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "A model for types and levels of human interaction with automation",
+    "registeredYear": 2000,
+    "registeredContainer": "IEEE Transactions on Systems, Man, and Cybernetics - Part A: Systems and Humans",
+    "similarity": 1
+  },
+  "patricio-et-al-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Multilevel Service Design: From Customer Value Constellation to Service Experience Blueprinting",
+    "registeredYear": 2011,
+    "registeredContainer": "Journal of Service Research",
+    "similarity": 1
+  },
+  "patricio-fisk-cunha-2008": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Designing Multi-Interface Service Experiences: The Service Experience Blueprint",
+    "registeredYear": 2008,
+    "registeredContainer": "Journal of Service Research",
+    "similarity": 1
+  },
   "pearson-1895": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -3241,6 +3770,11 @@
     "registeredYear": 2025,
     "registeredContainer": "Frontiers in Neuroscience",
     "similarity": 1
+  },
+  "pernice-2016-prototype-fidelity": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
   },
   "pernice-2017-f-pattern": {
     "status": "url-reachable",
@@ -3349,6 +3883,14 @@
     "registeredContainer": "Human–Computer Interaction",
     "similarity": 1
   },
+  "porcheron-et-al-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Voice Interfaces in Everyday Life",
+    "registeredYear": 2018,
+    "registeredContainer": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "porter-2009-microcopy": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -3373,6 +3915,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "rapp-curti-boldi-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The human side of human-chatbot interaction: A systematic literature review of ten years of research on text-based chatbots",
+    "registeredYear": 2021,
+    "registeredContainer": "International Journal of Human-Computer Studies",
+    "similarity": 1
   },
   "react-aria": {
     "status": "url-reachable",
@@ -3583,6 +4133,22 @@
     "registeredContainer": "Journal of Experimental Psychology",
     "similarity": 1
   },
+  "sacks-schegloff-jefferson-1974": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "A simplest systematics for the organization of turn-taking for conversation",
+    "registeredYear": 1974,
+    "registeredContainer": "Language",
+    "similarity": 1
+  },
+  "saket-endert-demiralp-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Task-Based Effectiveness of Basic Visualizations",
+    "registeredYear": 2019,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
+    "similarity": 1
+  },
   "salah-2014": {
     "status": "doi-verified",
     "checkedAt": "2026-11-19",
@@ -3606,6 +4172,11 @@
     "registeredYear": 1988,
     "registeredContainer": "Journal of Risk and Uncertainty",
     "similarity": 1
+  },
+  "sangiorgi-2011": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
   },
   "sarstedt-neubert-barth-2017": {
     "status": "doi-verified",
@@ -3645,6 +4216,14 @@
     "registeredTitle": "Online Ratings as Constructed Signals: A Systematic Review of Generation, Interpretation, and Consumer Outcomes",
     "registeredYear": 2026,
     "registeredContainer": "International Journal of Consumer Studies",
+    "similarity": 1
+  },
+  "schegloff-jefferson-sacks-1977": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The Preference for Self-Correction in the Organization of Repair in Conversation",
+    "registeredYear": 1977,
+    "registeredContainer": "Language",
     "similarity": 1
   },
   "scheibehenne-greifeneder-todd-2010": {
@@ -3731,6 +4310,14 @@
     "registeredContainer": "Journal of Verbal Learning and Verbal Behavior",
     "similarity": 1
   },
+  "shilton-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Values and Ethics in Human-Computer Interaction",
+    "registeredYear": 2018,
+    "registeredContainer": "Foundations and Trends® in Human–Computer Interaction",
+    "similarity": 1
+  },
   "shneiderman-1982": {
     "status": "doi-verified",
     "checkedAt": "2026-11-17",
@@ -3789,10 +4376,34 @@
     "checkedAt": "2026-11-11",
     "httpStatus": 200
   },
+  "shostack-1982": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "How to Design a Service",
+    "registeredYear": 1982,
+    "registeredContainer": "European Journal of Marketing",
+    "similarity": 1
+  },
+  "shostack-1987": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Service Positioning through Structural Change",
+    "registeredYear": 1987,
+    "registeredContainer": "Journal of Marketing",
+    "similarity": 1
+  },
   "sigchi-about": {
     "status": "url-reachable",
     "checkedAt": "2026-11-04",
     "httpStatus": 200
+  },
+  "skau-kosara-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Arcs, Angles, or Areas: Individual Data Encodings in Pie and Donut Charts",
+    "registeredYear": 2016,
+    "registeredContainer": "Computer Graphics Forum",
+    "similarity": 1
   },
   "snyder-swann-1978": {
     "status": "doi-verified",
@@ -3824,6 +4435,14 @@
     "registeredTitle": "Towards a standard for pointing device evaluation, perspectives on 27 years of Fitts’ law research in HCI",
     "registeredYear": 2004,
     "registeredContainer": "International Journal of Human-Computer Studies",
+    "similarity": 1
+  },
+  "spence-lewandowsky-1991": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Displaying proportions and percentages",
+    "registeredYear": 1991,
+    "registeredContainer": "Applied Cognitive Psychology",
     "similarity": 1
   },
   "spencer-2000": {
@@ -3883,6 +4502,14 @@
     "checkedAt": "2026-11-12",
     "httpStatus": 200
   },
+  "susser-roessler-nissenbaum-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Technology, autonomy, and manipulation",
+    "registeredYear": 2019,
+    "registeredContainer": "Internet Policy Review",
+    "similarity": 1
+  },
   "sweller-1988": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -3923,10 +4550,26 @@
     "registeredContainer": "Educational Psychology Review",
     "similarity": 1
   },
+  "szafir-et-al-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Four types of ensemble coding in data visualizations",
+    "registeredYear": 2016,
+    "registeredContainer": "Journal of Vision",
+    "similarity": 1
+  },
   "tailwind-theme": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "talbot-setlur-anand-2014": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Four Experiments on the Perception of Bar Charts",
+    "registeredYear": 2014,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
+    "similarity": 1
   },
   "tan-netessine-2014": {
     "status": "doi-verified",
@@ -3968,6 +4611,14 @@
     "registeredTitle": "Feature Fatigue: When Product Capabilities Become Too Much of a Good Thing",
     "registeredYear": 2005,
     "registeredContainer": "Journal of Marketing Research",
+    "similarity": 1
+  },
+  "tohidi-et-al-2006": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Getting the right design and the design right",
+    "registeredYear": 2006,
+    "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "tokens-studio-docs": {
@@ -4134,6 +4785,22 @@
     "registeredContainer": "Minimalism Beyond the Nurnberg Funnel",
     "similarity": 1
   },
+  "vargo-lusch-2004": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Evolving to a New Dominant Logic for Marketing",
+    "registeredYear": 2004,
+    "registeredContainer": "Journal of Marketing",
+    "similarity": 1
+  },
+  "vasconcelos-et-al-2023": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+    "registeredYear": 2023,
+    "registeredContainer": "Proceedings of the ACM on Human-Computer Interaction",
+    "similarity": 1
+  },
   "venkatesh-2003": {
     "status": "doi-verified",
     "checkedAt": "2026-11-19",
@@ -4148,6 +4815,22 @@
     "registeredTitle": "Refining the Test Phase of Usability Evaluation: How Many Subjects Is Enough?",
     "registeredYear": 1992,
     "registeredContainer": "Human Factors: The Journal of the Human Factors and Ergonomics Society",
+    "similarity": 1
+  },
+  "virzi-sokolov-karis-1996": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Usability problem identification using both low- and high-fidelity prototypes",
+    "registeredYear": 1996,
+    "registeredContainer": "Proceedings of the SIGCHI conference on Human factors in computing systems common ground - CHI '96",
+    "similarity": 1
+  },
+  "viswanathan-linsey-2013": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Role of Sunk Cost in Engineering Idea Generation: An Experimental Investigation",
+    "registeredYear": 2013,
+    "registeredContainer": "Journal of Mechanical Design",
     "similarity": 1
   },
   "von-restorff-1933": {
@@ -4342,6 +5025,14 @@
     "registeredContainer": "Journal of Economic Psychology",
     "similarity": 1
   },
+  "walker-takayama-landay-2002": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "High-Fidelity or Low-Fidelity, Paper or Computer? Choosing Attributes when Testing Web Prototypes",
+    "registeredYear": 2002,
+    "registeredContainer": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+    "similarity": 1
+  },
   "wason-1960": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
@@ -4409,6 +5100,14 @@
     "registeredContainer": "Scientific American",
     "similarity": 1
   },
+  "weizenbaum-1966": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "ELIZA—A Computer Program For the Study of Natural Language Communication Between Man and Machine",
+    "registeredYear": 1966,
+    "registeredContainer": "Communications of the ACM",
+    "similarity": 1
+  },
   "wendsche-weigelt-syrek-2026": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -4466,6 +5165,14 @@
     "registeredContainer": "Nature Reviews Neuroscience",
     "similarity": 1
   },
+  "wongsuphasawat-et-al-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Voyager: Exploratory Analysis via Faceted Browsing of Visualization Recommendations",
+    "registeredYear": 2016,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
+    "similarity": 1
+  },
   "wroblewski-2013-spinner": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
@@ -4487,12 +5194,28 @@
     "registeredContainer": "Meta-Psychology",
     "similarity": 1
   },
+  "xu-huang-bailey-2014": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Voyant: generating structured feedback on visual designs using a crowd of non-experts",
+    "registeredYear": 2014,
+    "registeredContainer": "Proceedings of the 17th ACM conference on Computer supported cooperative work &amp; social computing",
+    "similarity": 1
+  },
   "yagi-kasagi-inoue-2023": {
     "status": "doi-verified",
     "checkedAt": "2026-12-04",
     "registeredTitle": "A review of the theoretical models of processing fluency",
     "registeredYear": 2023,
     "registeredContainer": "The Japanese journal of psychology",
+    "similarity": 1
+  },
+  "yang-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design",
+    "registeredYear": 2020,
+    "registeredContainer": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "yonelinas-2002": {
@@ -4517,6 +5240,30 @@
     "registeredTitle": "The machine inside the machine: users' models of pocket calculators",
     "registeredYear": 1981,
     "registeredContainer": "International Journal of Man-Machine Studies",
+    "similarity": 1
+  },
+  "yu-sangiorgi-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Service Design as an Approach to Implement the Value Cocreation Perspective in New Service Development",
+    "registeredYear": 2017,
+    "registeredContainer": "Journal of Service Research",
+    "similarity": 1
+  },
+  "yuan-et-al-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Almost an Expert: The Effects of Rubrics and Expertise on Perceived Value of Crowdsourced Design Critiques",
+    "registeredYear": 2016,
+    "registeredContainer": "Proceedings of the 19th ACM Conference on Computer-Supported Cooperative Work &amp; Social Computing",
+    "similarity": 1
+  },
+  "zacks-tversky-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Bars and lines: A study of graphic communication",
+    "registeredYear": 1999,
+    "registeredContainer": "Memory &amp; Cognition",
     "similarity": 1
   },
   "zajonc-1968": {

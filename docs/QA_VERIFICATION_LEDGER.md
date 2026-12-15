@@ -1209,3 +1209,178 @@ Change impact: one new entry, 7 new source records, one plate, one register reco
 | Build | `npm run build` | exit 0; 1000/1000 | PASS |
 | Entry review | `entry-review.cjs occams-razor` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block A release: PR #12 merged to `main` (`f85b6b0`)
+
+Release check only; no code changed after `c276543`, whose full QA run is recorded above.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Mergeability | GitHub API, PR #12 | mergeable, state clean; 21 ahead, 0 behind | PASS |
+| Preview deploy | commit status on `c276543` | Vercel success | PASS |
+| Merge | GitHub API merge (merge commit) | `f85b6b0` on `main` | PASS |
+| Production deploy | commit status on `f85b6b0` | Vercel success | PASS |
+| Live pages | `curl` production `/`, `/library/{occams-razor,parkinsons-law,pareto-principle,loss-aversion}`, `/coverage` | all 200 with correct titles | PASS |
+
+## 2026-12-15 — Block B: service-design published, on `ce13d15` + tree
+
+Change impact: one new entry in a previously empty subject, a new source file (9 records), a new plate file registered in the plate fragments, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <10 ids>` | 7 doi-verified, 3 url-reachable; Kimbell 2011 (open access) read in its main sections, Service Standard index and point 2 read, others at abstract level | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts service-design` | no integrity problems; 3 existing incoming links now resolve to a published entry | PASS |
+| Check | `npm run check` | exit 0; 675/675 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Service Design & Systems Thinking: 1 published, 15 planned | PASS |
+| Plate | `render-plates.tsx service-design`, light + dark | reads correctly; no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1001/1001 | PASS |
+| Entry review | `entry-review.cjs service-design` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: service-blueprints published, on `9d24360` + tree
+
+Change impact: one new entry, 4 source records appended to an existing source file, one plate added to an existing plate file, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <4 ids>` | 3 doi-verified (abstract level), 1 url-reachable (Gibbons 2017, read in full) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts service-blueprints` | no integrity problems | PASS |
+| Check | `npm run check` | exit 0; 677/677 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Service Design & Systems Thinking: 2 published, 14 planned | PASS |
+| Plate | `render-plates.tsx service-blueprints`, light + dark | reads correctly; labels fit their boxes; no marker on text (after widening boxes and shortening two support-row labels) | PASS |
+| Build | `npm run build` | exit 0; 1002/1002 | PASS |
+| Entry review | `entry-review.cjs service-blueprints` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: graphical-perception published, on `ba4cdda` + tree (committed as `b2455a4`)
+
+Change impact: one new entry in a previously empty subject, a new source file (10 records), a new plate file registered in the plate fragments, one register record, one back-link in `webers-law`, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <10 ids>` | 10 doi-verified; Cleveland & McGill 1984 pp. 531–539, 542 read; Heer & Bostock 2010 relevant sections read; others at abstract level | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts graphical-perception webers-law` | no integrity problems | PASS |
+| Check | `npm run check` | exit 0; 679/679 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Data Visualisation: 1 published, 16 planned | PASS |
+| Plate | `render-plates.tsx graphical-perception`, light + dark | reads correctly; no marker on text (after separating the header labels and shortening the angle arms) | PASS |
+| Build | `npm run build` | exit 0; 1002/1002; `/library/graphical-perception` prerendered | PASS |
+| Entry review | `entry-review.cjs graphical-perception` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+Note: the doc-update script for this entry stopped after the scope and state edits, so `b2455a4` went out without the PROGRESS and ledger rows; they were added in the follow-up docs commit. Content and code were unaffected.
+
+
+## 2026-12-15 — Block B: chart-selection published, on `53dea39` + tree
+
+Change impact: one new entry, 9 source records appended to `content/sources/dataviz.ts`, one plate added to an existing plate file, one register record, a fix to `scripts/verify-sources.ts` (null year handling), generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <9 ids>` | 7 doi-verified, 2 url-reachable; Saket et al. preprint, FT Visual Vocabulary README and NN/g article read; others at abstract level | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts chart-selection` | no integrity problems (after correcting an exercise kind to `assignment`) | PASS |
+| Check | `npm run check` | first run exit 2: typecheck failed on `registeredYear: null` for `amar-eagan-stasko-2005`; fixed the verify script and re-verified; rerun exit 0, 681/681 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Data Visualisation: 2 published, 15 planned | PASS |
+| Plate | `render-plates.tsx chart-selection`, light + dark | reads correctly; question labels fit their cards (after shortening one to "Trend over time?"); no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1002/1002; `/library/chart-selection` prerendered | PASS |
+| Entry review | `entry-review.cjs chart-selection` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: ethical-design published, on `eba9dbc` + tree
+
+Change impact: one new entry, a new source file (11 records), a new plate file registered in `_fragments.ts`, one register record, a back-link in `default-effect`, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <11 ids>` | 10 doi-verified, 1 url-reachable; Susser et al. read in relevant sections, DSIT framework read in principles and trade-offs; others abstract or bibliographic | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts ethical-design` | no integrity problems (after registering the plate) | PASS |
+| Check | `npm run check` | exit 0; 683/683 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Ethical & Responsible Design: 1 published, 13 planned | PASS |
+| Plate | `render-plates.tsx ethical-design`, light + dark | first render: test-row labels collided with the first column's verdicts; reworked as a tick or cross plus label under each card; reads correctly; no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1002/1002; `/library/ethical-design` prerendered | PASS |
+| Entry review | `entry-review.cjs ethical-design` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: deceptive-patterns published, on `128e825` + tree
+
+Change impact: one new entry, 9 source records appended to `content/sources/ethics.ts`, one plate added to `ethics-sheets.tsx`, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <9 ids>` | 7 doi-verified, 2 url-reachable; four preprints read in relevant sections, EDPB guidelines and Brignull's site read; three at abstract level | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts deceptive-patterns` | no integrity problems (after registering the plate) | PASS |
+| Check | `npm run check` | first run exit 1: editorial gate, a fourth analogy opening with 'Think of'; rewritten; rerun exit 0, 685/685 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Ethical & Responsible Design: 2 published, 12 planned | PASS |
+| Plate | `render-plates.tsx deceptive-patterns`, light + dark | reads correctly; prices fit beside markers; totals computed in code (49.00 + 6.99 = 55.99; pay 59.49); no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1002/1002; `/library/deceptive-patterns` prerendered | PASS |
+| Entry review | `entry-review.cjs deceptive-patterns` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: human-ai-interaction published, on `c29d9c9` + tree
+
+Change impact: one new entry in a new domain folder, a new source file (9 records), notes updated on two existing source records, a new plate file registered in `_fragments.ts`, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <9 ids>` | 9 doi-verified; three read as arXiv versions, six at abstract level; Amershi et al. read in full | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts human-ai-interaction` | no integrity problems; 14 references all verified | PASS |
+| Check | `npm run check` | exit 0; 687/687 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Emerging & Specialised Disciplines: 1 published, 30 planned | PASS |
+| Plate | `render-plates.tsx human-ai-interaction`, light + dark | reads correctly; phase labels clear of the cards; guideline tags clear of headings; no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1004/1004; `/library/human-ai-interaction` prerendered | PASS |
+| Entry review | `entry-review.cjs human-ai-interaction` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: conversational-ux published, on `fdea160` + tree
+
+Change impact: one new entry, a new source file (16 records), a second plate in `emerging-sheets.tsx`, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <16 ids>` | 14 doi-verified, 2 url-reachable | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts conversational-ux` | no integrity problems; 16 references all verified | PASS |
+| Check | `npm run check` | exit 0; 689/689 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Emerging & Specialised Disciplines: 2 published, 29 planned | PASS |
+| Plate | `render-plates.tsx conversational-ux`, light + dark | bubbles, chips and markers clear of each other; no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1005/1005; `/library/conversational-ux` prerendered | PASS |
+| Entry review | `entry-review.cjs conversational-ux` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: design-critique published, on `88b3b1a` + tree
+
+Change impact: one new entry in a new domain folder, a new source file (14 records), a new plate file registered in `_fragments.ts`, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <14 ids>` | 12 doi-verified, 2 url-reachable | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts design-critique` | no integrity problems; 14 references all verified | PASS |
+| Check | `npm run check` | exit 0; 691/691 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Design Practice & Technical Literacy: 1 published, 21 planned | PASS |
+| Plate | `render-plates.tsx design-critique`, light + dark | link labels inside their outline after one fix; markers clear of text; verdicts by tick and cross | PASS |
+| Build | `npm run build` | exit 0; 1005/1005; `/library/design-critique` prerendered | PASS |
+| Entry review | `entry-review.cjs design-critique` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: prototyping published, on `bd52dfd` + tree
+
+Change impact: one new entry, a new source file (8 records, two existing records reused), a second plate in `practice-sheets.tsx`, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <8 ids>` | 6 doi-verified, 2 url-reachable | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts prototyping` | no integrity problems; 10 references all verified | PASS |
+| Check | `npm run check` | exit 0; 693/693 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Design Practice & Technical Literacy: 2 published, 20 planned | PASS |
+| Plate | `render-plates.tsx prototyping`, light + dark | corner labels and questions clear of the triangle; markers clear of text; marker 4 in ink (accent reserved) | PASS |
+| Build | `npm run build` | exit 0; 1006/1006; `/library/prototyping` prerendered | PASS |
+| Entry review | `entry-review.cjs prototyping` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

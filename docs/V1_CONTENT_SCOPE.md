@@ -51,11 +51,11 @@ The first entry in each pair is that subject's foundation; the second is its mos
 
 | Subject | Foundation | Practical |
 |---|---|---|
-| Service Design & Systems Thinking | `service-design` | `service-blueprints` |
-| Data Visualisation | `graphical-perception` | `chart-selection` |
-| Ethical & Responsible Design | `ethical-design` | `deceptive-patterns` |
-| Emerging & Specialised Disciplines | `human-ai-interaction` | `conversational-ux` |
-| Design Practice & Technical Literacy | `design-critique` | `prototyping` |
+| Service Design & Systems Thinking | `service-design` (published 2026-12-15) | `service-blueprints` (published 2026-12-15) |
+| Data Visualisation | `graphical-perception` (published 2026-12-15) | `chart-selection` (published 2026-12-15) |
+| Ethical & Responsible Design | `ethical-design` (published 2026-12-15) | `deceptive-patterns` (published 2026-12-15) |
+| Emerging & Specialised Disciplines | `human-ai-interaction` (published 2026-12-15) | `conversational-ux` (published 2026-12-15) |
+| Design Practice & Technical Literacy | `design-critique` (published 2026-12-15) | `prototyping` (published 2026-12-15) |
 
 ### Block C — Accessibility & Inclusive Design core (9) → 11 published
 

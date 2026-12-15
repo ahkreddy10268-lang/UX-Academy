@@ -204,6 +204,7 @@ export default defineEntry({
     { target: "endowment-effect", type: "related-to", note: "Endowment, the sense that the default is already one's own, is one channel through which defaults work." },
     { target: "loss-aversion", type: "related-to", note: "Giving up a default can feel like a loss relative to the default as reference point." },
     { target: "deceptive-patterns", type: "applied-in", note: "Pre-ticked add-ons, hidden consents and hard-to-cancel renewals are defaults used as deceptive patterns." },
+    { target: "ethical-design", type: "related-to", note: "Because a default decides what happens when people do nothing, ethical design asks whose interest it serves and whether it would survive people understanding it." },
     { target: "consent-design", type: "related-to", note: "Preselected consent is not informed consent; consent design starts from active, visible choices." },
     { target: "user-autonomy", type: "related-to", note: "Every default decides for people who do not act, so visibility, reversibility and easy opt-out protect autonomy." },
     { target: "social-proof", type: "related-to", note: "Like a default, a popularity signal can be read as an endorsement; both deserve the same questions about who benefits and whether the signal is honest." },

@@ -671,3 +671,80 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - Back-link from `teslers-law`. All gates and suites PASS.
 - **Block A complete:** Domain 2 has 35 published, 11 addressed within, 0 planned.
 - **Next:** ask the owner to approve the merge to `main` (go-live, D-138); then Block B.
+
+## Session 78 (cont.) — Block A released (2026-12-15)
+
+- Owner approved the merge. ahkreddy10268-lang/UX-Academy#12 (21 commits) merged into `main` as `f85b6b0`; Vercel preview and production deployments succeeded; live pages checked (200). D-141.
+- **Next:** Block B (empty subjects), per D-138 and `docs/V1_CONTENT_SCOPE.md`.
+
+## Session 78 (cont.) — Block B begins: Service Design published (2026-12-15)
+
+- New `discipline` entry `service-design` (subject: Service Design & Systems Thinking, previously empty). Roots in service marketing (Shostack 1982; Bitner, Ostrom & Morgan 2008) and design practice (Kimbell 2011, read); service-dominant logic (Vargo & Lusch 2004); Multilevel Service Design's concept, system and encounter levels (Patrício et al. 2011); case-study evidence (Yu & Sangiorgi 2018); customer journeys across touchpoints (Lemon & Verhoef 2016); transformation design and power (Sangiorgi 2011); GOV.UK Service Standard practice. Limits stated: contested definitions, case-based evidence, need for cross-team authority.
+- New source file `content/sources/service-design.ts` and plate file `components/illustrations/concepts/service-sheets.tsx`.
+- All gates and suites PASS; build 1001/1001.
+- **Next:** `service-blueprints`.
+
+## Session 78 (cont.) — Block B: Service Blueprints published (2026-12-15)
+
+- New `technique` entry `service-blueprints` (Journeys, blueprints & mapping) with a `method` block. Origin in Shostack (1982, 1987); customer-focused blueprint and its five components and three lines (Bitner, Ostrom & Morgan 2008); Service Experience Blueprinting (Patrício, Fisk & Cunha 2008); multi-actor blueprints (Milton & Johnson 2012); practitioner procedure (Gibbons 2017, Nielsen Norman Group, read). Limits stated: evidence is case-based, a blueprint is a static snapshot of one scenario, and it goes stale without an owner.
+- New plate `serviceBlueprintsPlate` in `service-sheets.tsx`; register record `ux-process` / `relationship`.
+- All gates and suites PASS; build 1002/1002. The Service Design subject pair is complete.
+- **Next:** `graphical-perception` (Data Visualisation), starting with source research.
+
+## Session 78 (cont.) — Block B: Graphical Perception published (2026-12-15)
+
+- New `theory` entry `graphical-perception` (subject: Data Visualisation, previously empty). Cleveland & McGill (1984) read in the theory and experiment sections: ten elementary perceptual tasks, the six-rank ordering with its ties, the psychophysical basis (Stevens' power law, Weber's law and the framed rectangle), and the two experiments. Replication and follow-ups: Heer & Bostock 2010 (read), Talbot, Setlur & Anand 2014; disputes over pies (Spence & Lewandowsky 1991; Skau & Kosara 2016); task and data dependence (Kim & Heer 2018); ensemble coding (Szafir et al. 2016); "beyond precision" (Bertini, Correll & Franconeri 2020); Mackinlay's APT (1986).
+- New source file `content/sources/dataviz.ts`; new plate file `components/illustrations/concepts/dataviz-sheets.tsx`; back-link from `webers-law`.
+- All gates and suites PASS; build 1002/1002.
+- **Next:** `chart-selection`.
+
+## Session 78 (cont.) — Block B: Chart Selection published (2026-12-15)
+
+- New `technique` entry `chart-selection` (Data Visualisation › Chart design & practice). Question first (Moran 2022, NN/g, read), relationship categories (FT Visual Vocabulary, read), task-based effectiveness of five chart types across Amar et al.'s ten tasks (Saket, Endert & Demiralp 2019, preprint read), bars for discrete comparisons and lines for trends (Zacks & Tversky 1999), task typologies (Amar et al. 2005; Brehmer & Munzner 2013), data-distribution effects (Kim & Heer 2018) and recommenders (Mackinlay 1986; Show Me 2007; Voyager 2016; Draco 2019).
+- New plate `chartSelectionPlate` in `dataviz-sheets.tsx`.
+- Fixed `scripts/verify-sources.ts`: a Crossref `[[null]]` issued date was written as `registeredYear: null`, which broke the typecheck of `verification.json`.
+- All gates and suites PASS; build 1002/1002. The Data Visualisation pair is complete.
+- **Next:** `ethical-design` (Ethical & Responsible Design), starting with source research.
+
+## Session 78 (cont.) — Block B: Ethical Design published (2026-12-15)
+
+- New `concept` entry `ethical-design` (Ethical & Responsible Design › Ethical frameworks & responsibility, previously empty subject). Three questions: values and whose values count (Shilton 2018), affected people including indirect stakeholders (Friedman & Hendry 2019), and the kind of influence used: persuasion, coercion or manipulation, with manipulation's harm to autonomy (Susser, Roessler & Nissenbaum 2019, read in the relevant sections). Practice research on ethical mediation and dark patterns (Gray & Chivukula 2019; Chivukula et al. 2020; Gray et al. 2018), early persuasive-technology ethics (Berdichevsky & Neuenschwander 1999), trade-offs between principles (UK Data and AI Ethics Framework, DSIT 2025, read), and critiques of VSD (Le Dantec, Poole & Wyche 2009; Borning & Muller 2012). The entry states that no source read measures whether ethical design practices change outcomes.
+- New source file `content/sources/ethics.ts`; new plate file `components/illustrations/concepts/ethics-sheets.tsx`; back-link from `default-effect`.
+- All gates and suites PASS; build 1002/1002.
+- **Next:** `deceptive-patterns`, starting with source research (Gray et al. 2018 and the CMA 2022 evidence review are already registered).
+
+## Session 78 (cont.) — Block B: Deceptive Patterns published (2026-12-15)
+
+- New `anti-pattern` entry `deceptive-patterns` (Ethical & Responsible Design › Privacy, consent & manipulation), the first entry of that type. Definition and terminology (Mathur et al. 2019; Brignull's site; EDPB 2023), families of patterns converging in the 2024 ontology (Gray et al. 2024), attributes and the two mechanisms of decision space and information flow (Mathur et al. 2019; Mathur, Kshirsagar & Mayer 2021), prevalence on shopping sites, consent banners and mobile apps (Mathur et al. 2019; Nouwens et al. 2020; Di Geronimo et al. 2020), effectiveness (Luguri & Strahilevitz 2021, abstract; Nouwens et al. 2020), four normative lenses, and fixes (symmetry, honest signals, early disclosure, exit like entry).
+- 9 sources appended to `content/sources/ethics.ts`; new plate in `ethics-sheets.tsx`. The editorial gate caught a stock analogy opening ('Think of'), which was rewritten.
+- All gates and suites PASS; build 1002/1002. The Ethical & Responsible Design pair is complete.
+- **Next:** `human-ai-interaction` (Emerging), starting with source research.
+
+## Session 78 (cont.) — Block B: Human-AI Interaction Guidelines published (2026-12-15)
+
+- New `guideline` entry `human-ai-interaction` (Emerging › Human-AI interaction), the first Emerging entry. The eighteen guidelines in four moments and how they were derived and evaluated (Amershi et al. 2019, read in full: 168 recommendations → 20 → 18; 49 practitioners, 20 products, 785 examples; relevance and clarity, not outcomes), mixed-initiative and human factors roots (Horvitz 1999; Parasuraman & Riley 1997; Parasuraman, Sheridan & Wickens 2000; Lee & See 2004), appropriate reliance and algorithm aversion (Dietvorst et al. 2015), explanations and overreliance (Bansal et al. 2021; Buçinca et al. 2021; Vasconcelos et al. 2023), why AI is hard to design for (Yang et al. 2020), and two-dimensional human-centred AI (Shneiderman 2020); vendor guidance from Microsoft, Google and Apple.
+- New source file `content/sources/human-ai.ts` (9 records); notes on `amershi-et-al-2019` and `shneiderman-2020` updated to record what was read. New plate file `emerging-sheets.tsx`.
+- All gates and suites PASS; build 1004/1004.
+- **Next:** `conversational-ux` (Emerging), starting with source research.
+
+## Session 78 (cont.) — Block B: Conversational UX published (2026-12-15)
+
+- New `discipline` entry `conversational-ux` (Emerging › New modalities). Turn-taking and repair from conversation analysis (Sacks, Schegloff & Jefferson 1974; Schegloff, Jefferson & Sacks 1977), early chatbots (Weizenbaum 1966), social responses to computers (Nass & Moon 2000), the gap between expectation and experience in voice assistants (Luger & Sellen 2016; Cowan et al. 2017; Porcheron et al. 2018; Clark et al. 2019, read in full), chatbot social characteristics and repair (Chaves & Gerosa 2020; Ashktorab et al. 2019; Rapp, Curti & Boldi 2021), voice design guidance (Murad & Munteanu 2019), conversation analysis applied to design (Moore & Arar 2019), and practitioner guidance from Google (deprecated 2023) and NN/g.
+- New source file `content/sources/conversational.ts` (16 records); new plate in `emerging-sheets.tsx`.
+- All gates and suites PASS; build 1005/1005. The Emerging pair is complete.
+- **Next:** `design-critique` (Design Practice), starting with source research.
+
+## Session 78 (cont.) — Block B: Design Critique published (2026-12-15)
+
+- New `technique` entry `design-critique` (Design Practice › Professional practice & documentation), the first Design Practice entry. Critique versus design review and approval (Gibbons 2016; Levin 2019), why feedback can lower performance (Kluger & DeNisi 1996; Hattie & Timperley 2007), what makes a comment useful (Yuan et al. 2016; Krause et al. 2017), alternatives and parallel prototyping (Tohidi et al. 2006; Dow et al. 2010, read in full), psychological safety (Edmondson 1999), the studio genre (Dannels & Martin 2008), self-regulation (Nicol & Macfarlane-Dick 2006) and critique at scale (Xu, Huang & Bailey 2014; Luther et al. 2015; Kulkarni et al. 2013).
+- New source file `content/sources/critique.ts` (14 records); new plate file `practice-sheets.tsx`.
+- All gates and suites PASS; build 1005/1005.
+- **Next:** `prototyping` (Design Practice), starting with source research; it completes Block B.
+
+## Session 78 (cont.) — Block B: Prototyping published; Block B complete (2026-12-15)
+
+- New `technique` entry `prototyping` (Design Practice › Professional practice & documentation). What prototypes prototype — role, look and feel, implementation, integration (Houde & Hill 1997, read in full); fidelity by interactivity, visuals and content, Wizard of Oz and paper testing (Pernice 2016); low versus high fidelity in usability testing (Virzi, Sokolov & Karis 1996; Walker, Takayama & Landay 2002); parallel prototyping and sunk-cost fixation (Dow et al. 2010; Viswanathan & Linsey 2013); prototypes as filters and manifestations (Lim, Stolterman & Tenenberg 2008); objectives and prototyping cultures (Camburn et al. 2017); code prototypes in public services (GOV.UK).
+- New source file `content/sources/prototyping.ts` (8 records); second plate in `practice-sheets.tsx`.
+- All gates and suites PASS; build 1006/1006.
+- **Block B complete:** all five previously empty subjects (Service Design, Data Visualisation, Ethical & Responsible Design, Emerging, Design Practice) have their foundation and practical entries.
+- **Next:** owner decision on a PR and merge of `claude/domain-completion-20261123` to `main`.
