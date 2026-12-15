@@ -510,7 +510,7 @@ Standards, techniques and the lived experience of disability in digital products
 
 - ◻️ Models of Disability — *Concept* · `models-of-disability`
 - ✅ Accessibility — *Concept* · `accessibility-concept`
-- ◻️ Inclusive Design — *Concept* · `inclusive-design`
+- ✅ Inclusive Design — *Concept* · `inclusive-design`
 - ◻️ Universal Design — *Framework* · `universal-design`
 - ◻️ Inclusive Design Principles — *Framework* · `inclusive-design-principles`
 - ◻️ Accessibility Principles — *Principle* · `accessibility-principles`

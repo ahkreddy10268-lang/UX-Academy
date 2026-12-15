@@ -1395,3 +1395,19 @@ Change impact: merge of already-verified commits (tree identical to `62713d8`, w
 | Merge | `gh api -X PUT …/pulls/13/merge` (merge commit) | merged as `52c4fb1` | PASS |
 | Production deploy | Vercel status on `52c4fb1` | success | PASS |
 | Live pages | `curl` on the production site, `/library/<slug>` for the ten Block B entries | all 200; `/library/prototyping` serves the new content | PASS |
+
+## 2026-12-15 — Block C: inclusive-design published, on `87f4121` + tree
+
+Change impact: one new entry, a new source file `content/sources/inclusive.ts` (11 records; `un-crpd-2006` and `who-icf-2001` reused), a new plate file `accessibility-sheets.tsx` registered in `_fragments.ts`, one register record, generated docs. Full gate sequence and all site-wide suites run.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <11 ids>` | 8 doi-verified, 3 url-reachable | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts inclusive-design` | no integrity problems; 13 references all verified | PASS |
+| Check | `npm run check` | exit 0; 695/695 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | written | PASS |
+| Plate | `render-plates.tsx inclusive-design`, light + dark | row labels, verdicts and caption bar legible in both themes; markers clear of text | PASS |
+| Build | `npm run build` | exit 0; 1007/1007; `/library/inclusive-design` prerendered | PASS |
+| Entry review | `entry-review.cjs inclusive-design` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

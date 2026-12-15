@@ -5,10 +5,10 @@
 
 | Measure | Count |
 |---|---|
-| Registered Level-1 plates | 167 |
-| Published entries with a plate | 146 / 146 |
+| Registered Level-1 plates | 168 |
+| Published entries with a plate | 147 / 147 |
 | Subject plates | 20 / 20 |
-| Plates in the current system (dark technical or instructional sheet) | 165 |
+| Plates in the current system (dark technical or instructional sheet) | 166 |
 | Plates still in the earlier pastel style | 2 |
 | Level-2 figures | 47 |
 | Level-3 explorers (on plates) | 9 |
@@ -30,7 +30,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | 7 | Wireframe & Prototyping Illustrations | 1 | 1 | 0 | 0 | 1 / 0 / 0 | developing | — |
 | 8 | Visual Design & Composition Illustrations | 8 | 8 | 2 | 6 | 8 / 0 / 0 | developing | `gestalt-principles`, `colour-contrast-ratio`, `visual-hierarchy`, `modular-type-scale`, `aesthetic-and-minimalist-design` |
 | 9 | Design Systems Illustrations | 29 | 29 | 3 | 7 | 29 / 0 / 0 | developing | `atomic-design`, `design-system`, `design-tokens`, `primitive-tokens`, `semantic-tokens`, `theme-architecture`, `design-language`, `spacing-scales`, `typography-scales`, `colour-systems`, `elevation-systems`, `icon-systems`, `component-libraries`, `component-architecture`, `variants`, `component-properties`, `component-state-management`, `empty-states`, `loading-states`, `skeleton-screens`, `progressive-loading`, `error-states`, `data-tables`, `design-governance`, `design-system-versioning`, `design-qa`, `design-system-audits`, `multi-brand-systems` |
-| 10 | Usability & Accessibility Illustrations | 4 | 4 | 1 | 0 | 4 / 0 / 0 | developing | `usability`, `accessibility-concept`, `wcag` |
+| 10 | Usability & Accessibility Illustrations | 5 | 5 | 1 | 0 | 5 / 0 / 0 | developing | `usability`, `accessibility-concept`, `wcag`, `inclusive-design` |
 | 11 | Responsive & Adaptive Design Illustrations | 1 | 1 | 0 | 0 | 1 / 0 / 0 | developing | `responsive-systems` |
 | 12 | UX Evaluation & Optimization Illustrations | 16 | 15 | 7 | 2 | 16 / 0 / 0 | developing | `nielsen-usability-heuristics`, `keystroke-level-model`, `shneiderman-golden-rules`, `heuristic-evaluation`, `cognitive-walkthrough`, `usability-testing`, `system-usability-scale`, `nasa-tlx`, `net-promoter-score`, `task-success-rate`, `ab-testing`, `confidence-intervals`, `sample-size-estimation`, `heart-framework` |
 
@@ -41,7 +41,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | Conceptual & Metaphorical | 25 | 8 |
 | Process & Sequential | 36 | 15 |
 | Relationship & Systems | 24 | 12 |
-| Comparison & Contrast | 59 | 10 |
+| Comparison & Contrast | 60 | 10 |
 | Hierarchy & Classification | 23 | 2 |
 
 ## Level 1 audit (every registered plate)
@@ -187,6 +187,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | `conversational-ux` | entry | interaction-design | process | current · instructional sheet | retain | Sheet (D-138 Block B): an illustrative returns chat read top to bottom with four numbered mechanics: an opening that discloses the bot and its scope, a cooperative over-answer used in full, a customer self-correction met with an options repair (selected chip), and a closing handled from the implied meaning of 'That's all, thanks'. | 0 | — |
 | `design-critique` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (D-138 Block B): an illustrative sign-up screen with the detail under discussion outlined, beside two comments on it: an opinion with a directive (cross) and a critique that states the goal, the observation, its effect and an open question (tick, numbered markers). | 0 | — |
 | `prototyping` | entry | ux-concept | relationship | current · instructional sheet | retain | Sheet (D-138 Block B): a triangle after Houde and Hill (1997) with corners Role, Look and feel and Implementation, each with its question, and four numbered markers placing illustrative prototypes for a meal-planning app by what they explore, the fourth an integration prototype in the centre. | 0 | — |
+| `inclusive-design` | entry | usability-accessibility | comparison | current · instructional sheet | retain | Sheet (D-138 Block C): one illustrative video player shown sound-only and with captions, checked against three rows of people excluded permanently (deaf viewer), temporarily (ear infection) and situationally (loud train), crosses and ticks per version, and a last row asking who is still missing (a sign-language user, a question mark under captions). | 0 | — |
 | `usefulness` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (D-132): a utility-by-usability grid — right or wrong functions against hard or easy to use — with only the right-and-easy cell ticked as useful. | 0 | — |
 | `desirability` | entry | ux-concept | process | current · instructional sheet | retain | Sheet (D-132): an illustrative product-reaction-word study — a balanced word list with one participant's five picks, and the share of 20 people choosing each top word, including an unwanted one. | 0 | — |
 | `design-processes` | entry | ux-process | comparison | current · instructional sheet | retain | Sheet (D-132): three process models — Double Diamond, design thinking, ISO human-centred design — aligned row by row on the shared activities understand, frame, create and test, with an iterate arrow back up. | 0 | — |
@@ -413,6 +414,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | `conversational-ux` | An illustrative text chat with a shop's returns assistant, read from top to bottom, with the assistant's messages on the left and the customer's on the right. The assistant opens: 'I'm the shop's assistant, a bot. I can help with orders and returns.' The customer writes 'Return the blue trainers, size 9', and the assistant uses both details: 'Got it: blue trainers, size 9.' The customer corrects themselves: 'no wait, the ones from March'. The assistant asks 'Sorry, which pair did you mean?' and offers three options, 'Trainers, 2 Feb', 'Boots, 9 Mar' (selected) and 'Something else'. The customer writes 'That's all, thanks', and the assistant closes: 'Return started for the boots. Bye!' |
 | `design-critique` | An illustrative sign-up screen titled 'Create account', with Email and Password fields, a filled 'Create account' button and, directly beneath it, three links: 'Sign in', 'Google' and 'Help', outlined to show they are the detail under discussion. Beside the screen are two comments on that detail. The first, marked with a cross and labelled Opinion, says 'Too busy. Move the button up.' The second, marked with a tick and labelled Critique, says 'Goal: sign up quickly. Three links sit right under the button, so the button is harder to pick out. Could they move lower?', with numbered markers on its goal, observation, effect and question. |
 | `prototyping` | A triangle after Houde and Hill's model of what prototypes prototype. Its top corner is labelled Role, 'What is it for?'; its bottom-left corner Implementation, 'How will it work?'; its bottom-right corner Look and feel, 'What is it like?'. Four numbered markers place illustrative prototypes for a meal-planning app by the question each explores: 1 near Role, 2 near Look and feel, 3 near Implementation, and 4 in the centre, where all three are combined. |
+| `inclusive-design` | Two versions of the same illustrative video player sit side by side: the first plays with sound only; the second shows a caption bar reading 'Due 2pm'. Below them, rows list three people who meet the same barrier for different reasons: Permanent, a deaf viewer; Temporary, a viewer with an ear infection; Situational, a viewer on a loud train. Each row has a cross under the sound-only player and a tick under the captioned one. A last row, 'Still missing?', names a sign-language user, with a cross under sound only and a question mark under captions, because captions are not sign language. |
 | `usefulness` | A two-by-two grid. Rows are utility: 'Right functions' on top, 'Wrong functions' below. Columns are usability: 'Hard to use' on the left, 'Easy to use' on the right. Top right, the only cell with a tick: 'Useful' — does the job, easily. Top left, with a cross: 'Buried' — everything needed is there, but people cannot reach it. Bottom right, with a cross: 'Easy, wrong job' — smooth to use, but not what people need. Bottom left, with a cross: 'Neither'. |
 | `desirability` | An illustrative product-reaction-word study. Left, 'Pick five words': ten word cards in two columns — Calm, Busy, Clean, Cheap, Fresh, Dated, Clear, Boring, Friendly, Confusing — of which one participant's five choices (Calm, Clean, Fresh, Clear, Friendly) are bold and ticked. Right, 'Chosen by (of 20)': bars for the most-chosen words — Calm 70 %, Clear 55 %, Fresh 40 %, Friendly 35 %, Cheap 30 % — with Cheap, a word the team had listed as a risk, among them. |
 | `design-processes` | A table comparing three process models row by row. Columns: Double Diamond, Design thinking (IDEO's phases) and ISO human-centred design. Rows are the shared activities. Understand: Discover / Gather / Context of use. Frame: Define / Frame, synthesise / Requirements. Create: Develop / Generate, make / Design solutions. Test: Deliver / Test / Evaluate. On the left, a dashed arrow runs from the Test row back up to the Understand row, labelled iterate. |

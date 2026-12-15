@@ -754,3 +754,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - PR ahkreddy10268-lang/UX-Academy#13 (12 commits) merged into `main` as `52c4fb1` with the owner's approval, after the Vercel preview succeeded. Production deployment succeeded; all ten Block B entries return 200 on the live site.
 - Work branch `claude/domain-completion-20261123` fast-forwarded to `main`.
 - **Next:** Block C, starting with `inclusive-design`, once the owner says go.
+
+## Session 78 (cont.) — Block C: Inclusive Design published (2026-12-15)
+
+- New `concept` entry `inclusive-design` (Accessibility & Inclusive Design › Foundations), the first Block C entry. Definitions and principles from BSI via Cambridge's toolkit, Microsoft's toolkit and the IDRC; exclusion as a mismatch and its estimation (Waller et al. 2015, read in full); permanent, temporary and situational exclusion (Microsoft; Wobbrock 2019); simulation versus participation (Silverman, Gwinn & Van Boven 2014; Bennett & Rosner 2019); the social meaning of assistive technology (Shinohara & Wobbrock 2011); roots and schools (Newell & Gregor 2000; Wobbrock et al. 2011; Mankoff, Hayes & Kasnitz 2010).
+- New source file `content/sources/inclusive.ts` (11 records); new plate file `accessibility-sheets.tsx` (captions decision checked against permanent, temporary and situational exclusion, and "who is still missing?").
+- All gates and suites PASS; build 1007/1007.
+- **Next:** `semantic-html` (Block C), starting with source research.

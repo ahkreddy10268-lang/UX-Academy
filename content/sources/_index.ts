@@ -20,14 +20,15 @@ import m16 from "./foundations-frameworks";
 import m17 from "./fundamentals";
 import m18 from "./hci-history";
 import m19 from "./human-ai";
-import m20 from "./interaction-models";
-import m21 from "./interaction-principles";
-import m22 from "./measurement";
-import m23 from "./prototyping";
-import m24 from "./research-methods";
-import m25 from "./resources";
-import m26 from "./service-design";
-import m27 from "./ux-writing";
+import m20 from "./inclusive";
+import m21 from "./interaction-models";
+import m22 from "./interaction-principles";
+import m23 from "./measurement";
+import m24 from "./prototyping";
+import m25 from "./research-methods";
+import m26 from "./resources";
+import m27 from "./service-design";
+import m28 from "./ux-writing";
 
 export const rawSources: Source[] = [
   ...m0,
@@ -57,5 +58,6 @@ export const rawSources: Source[] = [
   ...m24,
   ...m25,
   ...m26,
-  ...m27
+  ...m27,
+  ...m28
 ];
