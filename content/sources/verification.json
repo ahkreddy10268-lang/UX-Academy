@@ -322,6 +322,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "berdichevsky-neuenschwander-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Toward an ethics of persuasive technology",
+    "registeredYear": 1999,
+    "registeredContainer": "Communications of the ACM",
+    "similarity": 1
+  },
   "bertini-correll-franconeri-2020": {
     "status": "doi-verified",
     "checkedAt": "2026-12-15",
@@ -408,6 +416,14 @@
     "registeredTitle": "Thinking aloud: reconciling theory and practice",
     "registeredYear": 2000,
     "registeredContainer": "IEEE Transactions on Professional Communication",
+    "similarity": 1
+  },
+  "borning-muller-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Next steps for value sensitive design",
+    "registeredYear": 2012,
+    "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "bornstein-1989": {
@@ -690,6 +706,14 @@
     "registeredTitle": "Using information scent to model user information needs and actions and the Web",
     "registeredYear": 2001,
     "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "chivukula-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Dimensions of UX Practice that Shape Ethical Awareness",
+    "registeredYear": 2020,
+    "registeredContainer": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "christensen-et-al-2016": {
@@ -990,6 +1014,11 @@
     "checkedAt": "2026-11-19",
     "httpStatus": 200
   },
+  "dsit-2025-data-ai-ethics-framework": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "dtcg-2026-thank-you-jina": {
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
@@ -1238,12 +1267,27 @@
     "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
+  "friedman-1996": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Value-sensitive design",
+    "registeredYear": 1996,
+    "registeredContainer": "Interactions",
+    "similarity": 1
+  },
   "friedman-et-al-2007": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
     "registeredTitle": "Searching for the sunk cost fallacy",
     "registeredYear": 2007,
     "registeredContainer": "Experimental Economics",
+    "similarity": 1
+  },
+  "friedman-hendry-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Value Sensitive Design: Shaping Technology with Moral Imagination",
+    "registeredYear": 2019,
     "similarity": 1
   },
   "frohlich-1993": {
@@ -1514,6 +1558,22 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
     "httpStatus": 200
+  },
+  "gray-chivukula-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Ethical Mediation in UX Practice",
+    "registeredYear": 2019,
+    "registeredContainer": "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "gray-et-al-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The Dark (Patterns) Side of UX Design",
+    "registeredYear": 2018,
+    "registeredContainer": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
   },
   "gray-salzman-1998": {
     "status": "doi-verified",
@@ -2258,6 +2318,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
     "httpStatus": 200
+  },
+  "le-dantec-poole-wyche-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Values as lived experience: evolving value sensitive design in support of value discovery",
+    "registeredYear": 2009,
+    "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
   },
   "lemon-verhoef-2016": {
     "status": "doi-verified",
@@ -3891,6 +3959,14 @@
     "registeredContainer": "Journal of Verbal Learning and Verbal Behavior",
     "similarity": 1
   },
+  "shilton-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Values and Ethics in Human-Computer Interaction",
+    "registeredYear": 2018,
+    "registeredContainer": "Foundations and Trends® in Human–Computer Interaction",
+    "similarity": 1
+  },
   "shneiderman-1982": {
     "status": "doi-verified",
     "checkedAt": "2026-11-17",
@@ -4074,6 +4150,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-12",
     "httpStatus": 200
+  },
+  "susser-roessler-nissenbaum-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Technology, autonomy, and manipulation",
+    "registeredYear": 2019,
+    "registeredContainer": "Internet Policy Review",
+    "similarity": 1
   },
   "sweller-1988": {
     "status": "doi-verified",

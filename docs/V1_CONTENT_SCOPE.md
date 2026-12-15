@@ -53,7 +53,7 @@ The first entry in each pair is that subject's foundation; the second is its mos
 |---|---|---|
 | Service Design & Systems Thinking | `service-design` (published 2026-12-15) | `service-blueprints` (published 2026-12-15) |
 | Data Visualisation | `graphical-perception` (published 2026-12-15) | `chart-selection` (published 2026-12-15) |
-| Ethical & Responsible Design | `ethical-design` | `deceptive-patterns` |
+| Ethical & Responsible Design | `ethical-design` (published 2026-12-15) | `deceptive-patterns` |
 | Emerging & Specialised Disciplines | `human-ai-interaction` | `conversational-ux` |
 | Design Practice & Technical Literacy | `design-critique` | `prototyping` |
 

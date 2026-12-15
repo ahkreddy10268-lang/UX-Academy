@@ -9,20 +9,21 @@ import m5 from "./core";
 import m6 from "./dataviz";
 import m7 from "./design-systems";
 import m8 from "./disability";
-import m9 from "./evaluation";
-import m10 from "./findability";
-import m11 from "./fitts";
-import m12 from "./formula-library";
-import m13 from "./foundations-frameworks";
-import m14 from "./fundamentals";
-import m15 from "./hci-history";
-import m16 from "./interaction-models";
-import m17 from "./interaction-principles";
-import m18 from "./measurement";
-import m19 from "./research-methods";
-import m20 from "./resources";
-import m21 from "./service-design";
-import m22 from "./ux-writing";
+import m9 from "./ethics";
+import m10 from "./evaluation";
+import m11 from "./findability";
+import m12 from "./fitts";
+import m13 from "./formula-library";
+import m14 from "./foundations-frameworks";
+import m15 from "./fundamentals";
+import m16 from "./hci-history";
+import m17 from "./interaction-models";
+import m18 from "./interaction-principles";
+import m19 from "./measurement";
+import m20 from "./research-methods";
+import m21 from "./resources";
+import m22 from "./service-design";
+import m23 from "./ux-writing";
 
 export const rawSources: Source[] = [
   ...m0,
@@ -47,5 +48,6 @@ export const rawSources: Source[] = [
   ...m19,
   ...m20,
   ...m21,
-  ...m22
+  ...m22,
+  ...m23
 ];

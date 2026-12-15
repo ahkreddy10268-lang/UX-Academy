@@ -705,3 +705,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - Fixed `scripts/verify-sources.ts`: a Crossref `[[null]]` issued date was written as `registeredYear: null`, which broke the typecheck of `verification.json`.
 - All gates and suites PASS; build 1002/1002. The Data Visualisation pair is complete.
 - **Next:** `ethical-design` (Ethical & Responsible Design), starting with source research.
+
+## Session 78 (cont.) — Block B: Ethical Design published (2026-12-15)
+
+- New `concept` entry `ethical-design` (Ethical & Responsible Design › Ethical frameworks & responsibility, previously empty subject). Three questions: values and whose values count (Shilton 2018), affected people including indirect stakeholders (Friedman & Hendry 2019), and the kind of influence used: persuasion, coercion or manipulation, with manipulation's harm to autonomy (Susser, Roessler & Nissenbaum 2019, read in the relevant sections). Practice research on ethical mediation and dark patterns (Gray & Chivukula 2019; Chivukula et al. 2020; Gray et al. 2018), early persuasive-technology ethics (Berdichevsky & Neuenschwander 1999), trade-offs between principles (UK Data and AI Ethics Framework, DSIT 2025, read), and critiques of VSD (Le Dantec, Poole & Wyche 2009; Borning & Muller 2012). The entry states that no source read measures whether ethical design practices change outcomes.
+- New source file `content/sources/ethics.ts`; new plate file `components/illustrations/concepts/ethics-sheets.tsx`; back-link from `default-effect`.
+- All gates and suites PASS; build 1002/1002.
+- **Next:** `deceptive-patterns`, starting with source research (Gray et al. 2018 and the CMA 2022 evidence review are already registered).

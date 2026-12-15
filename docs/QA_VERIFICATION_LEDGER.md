@@ -1288,3 +1288,19 @@ Change impact: one new entry, 9 source records appended to `content/sources/data
 | Build | `npm run build` | exit 0; 1002/1002; `/library/chart-selection` prerendered | PASS |
 | Entry review | `entry-review.cjs chart-selection` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: ethical-design published, on `eba9dbc` + tree
+
+Change impact: one new entry, a new source file (11 records), a new plate file registered in `_fragments.ts`, one register record, a back-link in `default-effect`, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <11 ids>` | 10 doi-verified, 1 url-reachable; Susser et al. read in relevant sections, DSIT framework read in principles and trade-offs; others abstract or bibliographic | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts ethical-design` | no integrity problems (after registering the plate) | PASS |
+| Check | `npm run check` | exit 0; 683/683 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Ethical & Responsible Design: 1 published, 13 planned | PASS |
+| Plate | `render-plates.tsx ethical-design`, light + dark | first render: test-row labels collided with the first column's verdicts; reworked as a tick or cross plus label under each card; reads correctly; no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1002/1002; `/library/ethical-design` prerendered | PASS |
+| Entry review | `entry-review.cjs ethical-design` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

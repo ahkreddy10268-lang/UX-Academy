@@ -765,7 +765,7 @@ Persuasion versus manipulation, privacy, trust and the responsibilities of desig
 
 ### Ethical frameworks & responsibility (`ethics-core`)
 
-- ◻️ Ethical Design — *Concept* · `ethical-design` · also: Design Ethics, Design Ethics Foundations
+- ✅ Ethical Design — *Concept* · `ethical-design` · also: Design Ethics, Design Ethics Foundations
 - ◻️ Responsible Product Design — *Concept* · `responsible-product-design` · also: Design Responsibilities
 - ◻️ Algorithmic Fairness — *Concept* · `algorithmic-fairness`
 - ◻️ Sustainable UX — *Concept* · `sustainable-ux`
