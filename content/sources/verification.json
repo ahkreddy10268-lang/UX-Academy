@@ -301,6 +301,14 @@
     "registeredContainer": "International Journal of Human–Computer Interaction",
     "similarity": 1
   },
+  "bansal-et-al-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance",
+    "registeredYear": 2021,
+    "registeredContainer": "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "bargas-avila-2007": {
     "status": "doi-verified",
     "checkedAt": "2026-11-16",
@@ -540,6 +548,14 @@
     "registeredTitle": "Goodbye Pareto Principle, Hello Long Tail: The Effect of Search Costs on the Concentration of Product Sales",
     "registeredYear": 2011,
     "registeredContainer": "Management Science",
+    "similarity": 1
+  },
+  "bucinca-malaya-gajos-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+    "registeredYear": 2021,
+    "registeredContainer": "Proceedings of the ACM on Human-Computer Interaction",
     "similarity": 1
   },
   "budiu-2020-information-scent": {
@@ -973,6 +989,14 @@
     "registeredTitle": "UI Dark Patterns and Where to Find Them: A Study on Mobile Applications and User Perception",
     "registeredYear": 2020,
     "registeredContainer": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "dietvorst-simmons-massey-2015": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Algorithm aversion: People erroneously avoid algorithms after seeing them err.",
+    "registeredYear": 2015,
+    "registeredContainer": "Journal of Experimental Psychology: General",
     "similarity": 1
   },
   "digitalgov-test-for-understanding": {
@@ -1950,6 +1974,14 @@
     "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
+  "horvitz-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Principles of mixed-initiative user interfaces",
+    "registeredYear": 1999,
+    "registeredContainer": "Proceedings of the SIGCHI conference on Human factors in computing systems the CHI is the limit - CHI '99",
+    "similarity": 1
+  },
   "hull-1932": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -2359,6 +2391,14 @@
     "registeredTitle": "Values as lived experience: evolving value sensitive design in support of value discovery",
     "registeredYear": 2009,
     "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "lee-see-2004": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Trust in Automation: Designing for Appropriate Reliance",
+    "registeredYear": 2004,
+    "registeredContainer": "Human Factors: The Journal of the Human Factors and Ergonomics Society",
     "similarity": 1
   },
   "lemon-verhoef-2016": {
@@ -3483,6 +3523,22 @@
     "registeredContainer": "Psychonomic Bulletin &amp; Review",
     "similarity": 1
   },
+  "parasuraman-riley-1997": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+    "registeredYear": 1997,
+    "registeredContainer": "Human Factors: The Journal of the Human Factors and Ergonomics Society",
+    "similarity": 1
+  },
+  "parasuraman-sheridan-wickens-2000": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "A model for types and levels of human interaction with automation",
+    "registeredYear": 2000,
+    "registeredContainer": "IEEE Transactions on Systems, Man, and Cybernetics - Part A: Systems and Humans",
+    "similarity": 1
+  },
   "patricio-et-al-2011": {
     "status": "doi-verified",
     "checkedAt": "2026-12-15",
@@ -4500,6 +4556,14 @@
     "registeredContainer": "Journal of Marketing",
     "similarity": 1
   },
+  "vasconcelos-et-al-2023": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+    "registeredYear": 2023,
+    "registeredContainer": "Proceedings of the ACM on Human-Computer Interaction",
+    "similarity": 1
+  },
   "venkatesh-2003": {
     "status": "doi-verified",
     "checkedAt": "2026-11-19",
@@ -4867,6 +4931,14 @@
     "registeredTitle": "A review of the theoretical models of processing fluency",
     "registeredYear": 2023,
     "registeredContainer": "The Japanese journal of psychology",
+    "similarity": 1
+  },
+  "yang-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Re-examining Whether, Why, and How Human-AI Interaction Is Uniquely Difficult to Design",
+    "registeredYear": 2020,
+    "registeredContainer": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "yonelinas-2002": {

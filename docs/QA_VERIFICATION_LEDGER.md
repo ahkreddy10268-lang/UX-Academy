@@ -1320,3 +1320,19 @@ Change impact: one new entry, 9 source records appended to `content/sources/ethi
 | Build | `npm run build` | exit 0; 1002/1002; `/library/deceptive-patterns` prerendered | PASS |
 | Entry review | `entry-review.cjs deceptive-patterns` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: human-ai-interaction published, on `c29d9c9` + tree
+
+Change impact: one new entry in a new domain folder, a new source file (9 records), notes updated on two existing source records, a new plate file registered in `_fragments.ts`, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <9 ids>` | 9 doi-verified; three read as arXiv versions, six at abstract level; Amershi et al. read in full | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts human-ai-interaction` | no integrity problems; 14 references all verified | PASS |
+| Check | `npm run check` | exit 0; 687/687 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Emerging & Specialised Disciplines: 1 published, 30 planned | PASS |
+| Plate | `render-plates.tsx human-ai-interaction`, light + dark | reads correctly; phase labels clear of the cards; guideline tags clear of headings; no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1004/1004; `/library/human-ai-interaction` prerendered | PASS |
+| Entry review | `entry-review.cjs human-ai-interaction` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

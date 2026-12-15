@@ -261,7 +261,9 @@ export default defineSources([
     topics: ["human-AI interaction", "design guidelines", "AI-infused systems"],
     access: "open",
     verification: "bibliographic",
-    notes: "Design guidelines for human-AI interaction synthesised from prior work and evaluated with practitioners; a professional-research guideline set, not a body of controlled evidence for each guideline.",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Full text read 2026-12-15 (Microsoft Research author copy). 168 recommendations from industry, public articles and research were clustered into 35 concepts, filtered to 20 guidelines, cut to 18 after an internal modified heuristic evaluation of 13 products, tested in a heuristic-evaluation study with 49 HCI practitioners on 20 products in 10 categories (785 examples: 313 applications, 277 violations, 89 neutral, 106 'does not apply'), and rephrased after an expert review with 11 experts. The guidelines are grouped by when they apply (initially, during interaction, when wrong, over time). The study tests relevance and clarity, not whether following a guideline improves outcomes for users.",
   },
   {
     id: "beyer-holtzblatt-1998",

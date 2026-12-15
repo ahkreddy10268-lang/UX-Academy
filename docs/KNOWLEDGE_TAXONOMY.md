@@ -789,7 +789,7 @@ AI, spatial, conversational and domain-specific design practice.
 
 ### Human-AI interaction (`ai`)
 
-- ◻️ Human-AI Interaction Guidelines — *Guideline* · `human-ai-interaction`
+- ✅ Human-AI Interaction Guidelines — *Guideline* · `human-ai-interaction`
 - ◻️ AI UX — *Emerging concept* · `ai-ux`
 - ◻️ Generative AI Interfaces — *Emerging concept* · `generative-ai-interfaces`
 - ◻️ Agentic AI Interfaces — *Emerging concept* · `agentic-ai-interfaces`

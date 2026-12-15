@@ -17,13 +17,14 @@ import m13 from "./formula-library";
 import m14 from "./foundations-frameworks";
 import m15 from "./fundamentals";
 import m16 from "./hci-history";
-import m17 from "./interaction-models";
-import m18 from "./interaction-principles";
-import m19 from "./measurement";
-import m20 from "./research-methods";
-import m21 from "./resources";
-import m22 from "./service-design";
-import m23 from "./ux-writing";
+import m17 from "./human-ai";
+import m18 from "./interaction-models";
+import m19 from "./interaction-principles";
+import m20 from "./measurement";
+import m21 from "./research-methods";
+import m22 from "./resources";
+import m23 from "./service-design";
+import m24 from "./ux-writing";
 
 export const rawSources: Source[] = [
   ...m0,
@@ -49,5 +50,6 @@ export const rawSources: Source[] = [
   ...m20,
   ...m21,
   ...m22,
-  ...m23
+  ...m23,
+  ...m24
 ];

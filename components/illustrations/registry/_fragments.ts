@@ -16,5 +16,6 @@ import decisionSheets from "../concepts/decision-sheets";
 import serviceSheets from "../concepts/service-sheets";
 import datavizSheets from "../concepts/dataviz-sheets";
 import ethicsSheets from "../concepts/ethics-sheets";
+import emergingSheets from "../concepts/emerging-sheets";
 
-export const fragments: IllustrationEntry[] = [...lawsPsychology, ...researchMetrics, ...frameworksVisual, ...interactionSheets, ...researchSheets, ...contentSheets, ...findabilitySheets, ...decisionSheets, ...serviceSheets, ...datavizSheets, ...ethicsSheets, ...fundamentalsSheets, ...domains];
+export const fragments: IllustrationEntry[] = [...lawsPsychology, ...researchMetrics, ...frameworksVisual, ...interactionSheets, ...researchSheets, ...contentSheets, ...findabilitySheets, ...decisionSheets, ...serviceSheets, ...datavizSheets, ...ethicsSheets, ...emergingSheets, ...fundamentalsSheets, ...domains];

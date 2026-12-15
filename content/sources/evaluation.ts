@@ -502,7 +502,9 @@ export default defineSources([
     topics: ["human-centred AI", "automation", "human control"],
     access: "open",
     verification: "bibliographic",
-    notes: "Proposes a two-dimensional framework in which high automation and high human control can coexist.",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Proposes a two-dimensional framework in which high automation and high human control can coexist. Read 2026-12-15 in the arXiv draft (2002.04087, version of 23 February 2020), which describes the four quadrants, the regions of excessive automation and excessive human control, and the goal of reliable, safe and trustworthy systems.",
   },
   {
     id: "nielsen-1995-problems-found",

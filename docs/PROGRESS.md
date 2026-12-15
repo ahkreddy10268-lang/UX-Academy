@@ -719,3 +719,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - 9 sources appended to `content/sources/ethics.ts`; new plate in `ethics-sheets.tsx`. The editorial gate caught a stock analogy opening ('Think of'), which was rewritten.
 - All gates and suites PASS; build 1002/1002. The Ethical & Responsible Design pair is complete.
 - **Next:** `human-ai-interaction` (Emerging), starting with source research.
+
+## Session 78 (cont.) — Block B: Human-AI Interaction Guidelines published (2026-12-15)
+
+- New `guideline` entry `human-ai-interaction` (Emerging › Human-AI interaction), the first Emerging entry. The eighteen guidelines in four moments and how they were derived and evaluated (Amershi et al. 2019, read in full: 168 recommendations → 20 → 18; 49 practitioners, 20 products, 785 examples; relevance and clarity, not outcomes), mixed-initiative and human factors roots (Horvitz 1999; Parasuraman & Riley 1997; Parasuraman, Sheridan & Wickens 2000; Lee & See 2004), appropriate reliance and algorithm aversion (Dietvorst et al. 2015), explanations and overreliance (Bansal et al. 2021; Buçinca et al. 2021; Vasconcelos et al. 2023), why AI is hard to design for (Yang et al. 2020), and two-dimensional human-centred AI (Shneiderman 2020); vendor guidance from Microsoft, Google and Apple.
+- New source file `content/sources/human-ai.ts` (9 records); notes on `amershi-et-al-2019` and `shneiderman-2020` updated to record what was read. New plate file `emerging-sheets.tsx`.
+- All gates and suites PASS; build 1004/1004.
+- **Next:** `conversational-ux` (Emerging), starting with source research.
