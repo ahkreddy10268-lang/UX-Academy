@@ -3,7 +3,7 @@
  * Sheet canvas; colour only through S.* tokens; text at or above T.min.
  */
 import type { IllustrationEntry } from "../illustration-types";
-import { Marker, S, T, UiFrame, UiText, Verdict } from "../system/sheet";
+import { Marker, S, T, UiButton, UiFrame, UiText, Verdict } from "../system/sheet";
 
 const hair = { vectorEffect: "non-scaling-stroke" as const, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
 
@@ -96,5 +96,94 @@ export const inclusiveDesignPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [inclusiveDesignPlate];
+/* Semantic HTML: one card that looks the same, built from divs or from HTML elements, and what assistive technology and the keyboard get from each. */
+const SH_L = 12;
+const SH_R = 212;
+
+export const semanticHtmlPlate: IllustrationEntry = {
+  slug: "semantic-html",
+  title: "Semantic HTML plate",
+  canvas: "sheet",
+  description:
+    "An illustrative checkout card with the heading 'Checkout' and a 'Pay now' button, labelled 'Same look, two builds'. Below it, two columns. The left, 'DIV MARKUP', shows the card built as '<div> Checkout' and '<div> Pay now'; a screen reader announces only 'Checkout' and 'Pay now', and a cross marks 'Tab skips it'. The right, 'HTML ELEMENTS', shows '<h2> Checkout' and '<button> Pay now'; a screen reader announces 'Checkout, heading 2' and 'Pay now, button', and a tick marks 'Tab, Enter, Space'. Numbered markers point to the card, the element names, the announcements and the keyboard row.",
+  key: [
+    { n: "1", label: "Same pixels", detail: "styling can make a div look exactly like a heading or a button; the screen shows nothing of the difference" },
+    { n: "2", label: "Elements carry meaning", detail: "h2 and button have defined semantics in the HTML standard; div has none" },
+    { n: "3", label: "Meaning reaches assistive technology", detail: "the browser maps each element to a role in the accessibility tree, so a screen reader can say 'heading 2' and 'button' and list headings for navigation" },
+    { n: "4", label: "Behaviour comes with it", detail: "a native button is focusable and works with Enter and Space; a div needs a role, tabindex and key handling added by hand" },
+  ],
+  Art: () => (
+    <g>
+      <UiText x={10} y={40} size={T.strong} weight={600}>
+        Same look,
+      </UiText>
+      <UiText x={10} y={60} size={T.strong} weight={600}>
+        two builds
+      </UiText>
+      <UiFrame x={150} y={8} w={200} h={84}>
+        <UiText x={16} y={24} size={T.strong} weight={600}>
+          Checkout
+        </UiText>
+        <UiButton x={16} y={32} w={96} label="Pay now" />
+      </UiFrame>
+
+      <path d="M200 104 V292" stroke={S.rule} strokeWidth="0.8" {...hair} />
+
+      <UiText x={SH_L} y={118} tone="ink3" mono>
+        DIV MARKUP
+      </UiText>
+      <UiText x={SH_R} y={118} tone="ink3" mono>
+        HTML ELEMENTS
+      </UiText>
+
+      <UiText x={SH_L} y={144} mono>
+        {"<div> Checkout"}
+      </UiText>
+      <UiText x={SH_L} y={162} mono>
+        {"<div> Pay now"}
+      </UiText>
+      <UiText x={SH_R} y={144} mono>
+        {"<h2> Checkout"}
+      </UiText>
+      <UiText x={SH_R} y={162} mono>
+        {"<button> Pay now"}
+      </UiText>
+
+      <UiText x={SH_L} y={192} tone="ink2">
+        Screen reader hears
+      </UiText>
+      <UiText x={SH_R} y={192} tone="ink2">
+        Screen reader hears
+      </UiText>
+      <UiText x={SH_L} y={212} weight={600}>
+        Checkout
+      </UiText>
+      <UiText x={SH_L} y={230} weight={600}>
+        Pay now
+      </UiText>
+      <UiText x={SH_R} y={212} weight={600}>
+        Checkout, heading 2
+      </UiText>
+      <UiText x={SH_R} y={230} weight={600}>
+        Pay now, button
+      </UiText>
+
+      <Verdict x={SH_L + 9} y={265} ok={false} />
+      <UiText x={SH_L + 26} y={270}>
+        Tab skips it
+      </UiText>
+      <Verdict x={SH_R + 9} y={265} ok />
+      <UiText x={SH_R + 26} y={270}>
+        Tab, Enter, Space
+      </UiText>
+
+      <Marker x={150} y={8} n={1} />
+      <Marker x={376} y={153} n={2} />
+      <Marker x={376} y={221} n={3} />
+      <Marker x={376} y={265} n={4} />
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [inclusiveDesignPlate, semanticHtmlPlate];
 export default plates;

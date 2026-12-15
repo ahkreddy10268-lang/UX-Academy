@@ -59,7 +59,7 @@ The first entry in each pair is that subject's foundation; the second is its mos
 
 ### Block C — Accessibility & Inclusive Design core (9) → 11 published
 
-~~`pour`~~ (addressed within `wcag`) · `inclusive-design` (published 2026-12-15) · `semantic-html` · `keyboard-accessibility` · `focus-management` · `aria` · `screen-readers` · `accessible-forms` · `non-colour-indicators` · `cognitive-accessibility`
+~~`pour`~~ (addressed within `wcag`) · `inclusive-design` (published 2026-12-15) · `semantic-html` (published 2026-12-15) · `keyboard-accessibility` · `focus-management` · `aria` · `screen-readers` · `accessible-forms` · `non-colour-indicators` · `cognitive-accessibility`
 
 ### Block D — UI & Visual Design core (6) → 7 published
 

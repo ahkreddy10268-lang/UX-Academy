@@ -761,3 +761,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - New source file `content/sources/inclusive.ts` (11 records); new plate file `accessibility-sheets.tsx` (captions decision checked against permanent, temporary and situational exclusion, and "who is still missing?").
 - All gates and suites PASS; build 1007/1007.
 - **Next:** `semantic-html` (Block C), starting with source research.
+
+## Session 78 (cont.) — Block C: Semantic HTML published (2026-12-15)
+
+- New `technique` entry `semantic-html` (Accessibility & Inclusive Design › Techniques & assistive technology). Element semantics and the div of last resort (HTML Living Standard); browser mappings to accessibility APIs (HTML-AAM, Working Draft); native first and the limits of ARIA (ARIA in HTML, Recommendation); WCAG 1.3.1 and 4.1.2; headings and landmarks in WebAIM's 2024 screen-reader survey; the 2026 WebAIM Million; user studies by Lazar et al. 2007, Power et al. 2012 and Borodin et al. 2010.
+- New source file `content/sources/semantic.ts` (13 records); second plate in `accessibility-sheets.tsx` (one card, div build versus element build).
+- All gates and suites PASS; build 1008/1008.
+- **Next:** `keyboard-accessibility` (Block C), starting with source research.

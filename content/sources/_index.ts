@@ -27,8 +27,9 @@ import m23 from "./measurement";
 import m24 from "./prototyping";
 import m25 from "./research-methods";
 import m26 from "./resources";
-import m27 from "./service-design";
-import m28 from "./ux-writing";
+import m27 from "./semantic";
+import m28 from "./service-design";
+import m29 from "./ux-writing";
 
 export const rawSources: Source[] = [
   ...m0,
@@ -59,5 +60,6 @@ export const rawSources: Source[] = [
   ...m25,
   ...m26,
   ...m27,
-  ...m28
+  ...m28,
+  ...m29
 ];

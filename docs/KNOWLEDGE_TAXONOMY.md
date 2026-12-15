@@ -532,7 +532,7 @@ Standards, techniques and the lived experience of disability in digital products
 - ◻️ Keyboard Accessibility — *Technique* · `keyboard-accessibility`
 - ◻️ Focus Management — *Technique* · `focus-management`
 - ◻️ Focus Order — *Technique* · `focus-order`
-- ◻️ Semantic HTML — *Technique* · `semantic-html`
+- ✅ Semantic HTML — *Technique* · `semantic-html`
 - ◻️ Non-Colour Indicators — *Technique* · `non-colour-indicators`
 - ◻️ Reduced Motion — *Technique* · `reduced-motion`
 - ◻️ Accessible Forms — *Technique* · `accessible-forms`

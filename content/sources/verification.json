@@ -466,6 +466,14 @@
     "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
+  "borodin-et-al-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "More than meets the eye: a survey of screen-reader browsing strategies",
+    "registeredYear": 2010,
+    "registeredContainer": "Proceedings of the 2010 International Cross Disciplinary Conference on Web Accessibility (W4A)",
+    "similarity": 1
+  },
   "bosch-et-al-2016": {
     "status": "doi-verified",
     "checkedAt": "2026-12-15",
@@ -2535,6 +2543,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "lazar-et-al-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "What Frustrates Screen Reader Users on the Web: A Study of 100 Blind Users",
+    "registeredYear": 2007,
+    "registeredContainer": "International Journal of Human-Computer Interaction",
+    "similarity": 1
+  },
   "le-dantec-poole-wyche-2009": {
     "status": "doi-verified",
     "checkedAt": "2026-12-15",
@@ -3002,6 +3018,11 @@
   "mdn-custom-properties": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
+    "httpStatus": 200
+  },
+  "mdn-html-accessibility": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "mdn-lazy-loading": {
@@ -3934,6 +3955,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
     "httpStatus": 200
+  },
+  "power-et-al-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Guidelines are only half of the story: accessibility problems encountered by blind users on the web",
+    "registeredYear": 2012,
+    "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
   },
   "primer-component-status": {
     "status": "url-reachable",
@@ -4936,6 +4965,16 @@
     "checkedAt": "2026-11-24",
     "httpStatus": 200
   },
+  "w3c-html-aam": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "w3c-html-aria": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "w3c-international-specs": {
     "status": "url-reachable",
     "checkedAt": "2026-11-24",
@@ -4971,9 +5010,19 @@
     "checkedAt": "2026-11-16",
     "httpStatus": 200
   },
+  "w3c-understanding-info-relationships": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "w3c-understanding-labels-instructions": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
+    "httpStatus": 200
+  },
+  "w3c-understanding-name-role-value": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "w3c-understanding-non-text-contrast": {
@@ -5014,6 +5063,11 @@
   "w3c-wai-aria-12": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
+    "httpStatus": 200
+  },
+  "w3c-wai-page-structure-tutorial": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "w3c-wai-tables-tutorial": {
@@ -5114,6 +5168,16 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "webaim-million-2026": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "webaim-screen-reader-survey-10": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "webdev-cls": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
@@ -5190,6 +5254,16 @@
   "whatwg-html": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
+    "httpStatus": 200
+  },
+  "whatwg-html-div": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "whatwg-html-semantics": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "who-global-report-health-equity-disability-2022": {
