@@ -263,6 +263,7 @@ export default defineEntry({
     { target: "fitts-law", type: "contrasts-with", note: "Fitts's law predicts movement time; Weber's law describes the smallest perceivable change in a stimulus." },
     { target: "hick-hyman-law", type: "contrasts-with", note: "Hick-Hyman relates decision time to choice uncertainty; Weber's law relates discrimination thresholds to intensity." },
     { target: "steering-law", type: "contrasts-with", note: "The steering law predicts time through a constrained path; Weber's law concerns perception, not movement." },
+    { target: "graphical-perception", type: "applied-in", note: "Cleveland and McGill use Weber's law to explain why framed rectangles, read as position on non-aligned scales, are easier to judge than bare bar lengths." },
     { target: "power-law-of-practice", type: "contrasts-with", note: "Both are quantitative laws with limited ranges; the practice law describes time across repetitions, Weber's law perceptual thresholds." },
   ],
 

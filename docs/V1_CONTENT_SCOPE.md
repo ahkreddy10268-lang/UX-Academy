@@ -52,7 +52,7 @@ The first entry in each pair is that subject's foundation; the second is its mos
 | Subject | Foundation | Practical |
 |---|---|---|
 | Service Design & Systems Thinking | `service-design` (published 2026-12-15) | `service-blueprints` (published 2026-12-15) |
-| Data Visualisation | `graphical-perception` | `chart-selection` |
+| Data Visualisation | `graphical-perception` (published 2026-12-15) | `chart-selection` |
 | Ethical & Responsible Design | `ethical-design` | `deceptive-patterns` |
 | Emerging & Specialised Disciplines | `human-ai-interaction` | `conversational-ux` |
 | Design Practice & Technical Literacy | `design-critique` | `prototyping` |

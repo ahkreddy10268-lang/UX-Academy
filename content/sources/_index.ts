@@ -6,22 +6,23 @@ import m2 from "./cognition-hci";
 import m3 from "./cognitive-effects";
 import m4 from "./comparisons-workshops";
 import m5 from "./core";
-import m6 from "./design-systems";
-import m7 from "./disability";
-import m8 from "./evaluation";
-import m9 from "./findability";
-import m10 from "./fitts";
-import m11 from "./formula-library";
-import m12 from "./foundations-frameworks";
-import m13 from "./fundamentals";
-import m14 from "./hci-history";
-import m15 from "./interaction-models";
-import m16 from "./interaction-principles";
-import m17 from "./measurement";
-import m18 from "./research-methods";
-import m19 from "./resources";
-import m20 from "./service-design";
-import m21 from "./ux-writing";
+import m6 from "./dataviz";
+import m7 from "./design-systems";
+import m8 from "./disability";
+import m9 from "./evaluation";
+import m10 from "./findability";
+import m11 from "./fitts";
+import m12 from "./formula-library";
+import m13 from "./foundations-frameworks";
+import m14 from "./fundamentals";
+import m15 from "./hci-history";
+import m16 from "./interaction-models";
+import m17 from "./interaction-principles";
+import m18 from "./measurement";
+import m19 from "./research-methods";
+import m20 from "./resources";
+import m21 from "./service-design";
+import m22 from "./ux-writing";
 
 export const rawSources: Source[] = [
   ...m0,
@@ -45,5 +46,6 @@ export const rawSources: Source[] = [
   ...m18,
   ...m19,
   ...m20,
-  ...m21
+  ...m21,
+  ...m22
 ];

@@ -735,7 +735,7 @@ Encoding data for perception, accuracy and decision-making.
 
 ### Perception & encoding (`dataviz-core`)
 
-- ◻️ Graphical Perception — *Theory* · `graphical-perception`
+- ✅ Graphical Perception — *Theory* · `graphical-perception`
 - ◻️ Visual Encoding — *Concept* · `visual-encoding`
 - ◻️ Data Hierarchy — *Concept* · `data-hierarchy`
 - ◻️ Statistical Graphics — *Concept* · `statistical-graphics`

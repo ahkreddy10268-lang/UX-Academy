@@ -315,6 +315,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "bertini-correll-franconeri-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Why Shouldn’t All Charts Be Scatter Plots? Beyond Precision-Driven Visualizations",
+    "registeredYear": 2020,
+    "registeredContainer": "2020 IEEE Visualization Conference (VIS)",
+    "similarity": 1
+  },
   "bevan-carter-harker-2015": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -701,6 +709,22 @@
     "registeredTitle": "Power-Law Distributions in Empirical Data",
     "registeredYear": 2009,
     "registeredContainer": "SIAM Review",
+    "similarity": 1
+  },
+  "cleveland-mcgill-1984": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods",
+    "registeredYear": 1984,
+    "registeredContainer": "Journal of the American Statistical Association",
+    "similarity": 1
+  },
+  "cleveland-mcgill-1985": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Graphical Perception and Graphical Methods for Analyzing Scientific Data",
+    "registeredYear": 1985,
+    "registeredContainer": "Science",
     "similarity": 1
   },
   "cloudscape-genai-follow-up": {
@@ -1707,6 +1731,14 @@
     "registeredContainer": "Journal of Educational Statistics",
     "similarity": 1
   },
+  "heer-bostock-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Crowdsourcing graphical perception: using mechanical turk to assess visualization design",
+    "registeredYear": 2010,
+    "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "hekkert-thurgood-whitfield-2013": {
     "status": "doi-verified",
     "checkedAt": "2026-12-04",
@@ -2078,6 +2110,14 @@
     "registeredContainer": "Cognitive Science",
     "similarity": 1
   },
+  "kim-heer-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Assessing Effects of Task and Data Distribution on the Effectiveness of Visual Encodings",
+    "registeredYear": 2018,
+    "registeredContainer": "Computer Graphics Forum",
+    "similarity": 1
+  },
   "kim-kankanhalli-2009": {
     "status": "doi-verified",
     "checkedAt": "2026-12-04",
@@ -2427,6 +2467,14 @@
     "registeredTitle": "Extending Fitts' law to two-dimensional tasks",
     "registeredYear": 1992,
     "registeredContainer": "Proceedings of the SIGCHI conference on Human factors in computing systems  - CHI '92",
+    "similarity": 1
+  },
+  "mackinlay-1986": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Automating the design of graphical presentations of relational information",
+    "registeredYear": 1986,
+    "registeredContainer": "ACM Transactions on Graphics",
     "similarity": 1
   },
   "macleod-2020": {
@@ -3873,6 +3921,14 @@
     "checkedAt": "2026-11-04",
     "httpStatus": 200
   },
+  "skau-kosara-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Arcs, Angles, or Areas: Individual Data Encodings in Pie and Donut Charts",
+    "registeredYear": 2016,
+    "registeredContainer": "Computer Graphics Forum",
+    "similarity": 1
+  },
   "snyder-swann-1978": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
@@ -3903,6 +3959,14 @@
     "registeredTitle": "Towards a standard for pointing device evaluation, perspectives on 27 years of Fitts’ law research in HCI",
     "registeredYear": 2004,
     "registeredContainer": "International Journal of Human-Computer Studies",
+    "similarity": 1
+  },
+  "spence-lewandowsky-1991": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Displaying proportions and percentages",
+    "registeredYear": 1991,
+    "registeredContainer": "Applied Cognitive Psychology",
     "similarity": 1
   },
   "spencer-2000": {
@@ -4002,10 +4066,26 @@
     "registeredContainer": "Educational Psychology Review",
     "similarity": 1
   },
+  "szafir-et-al-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Four types of ensemble coding in data visualizations",
+    "registeredYear": 2016,
+    "registeredContainer": "Journal of Vision",
+    "similarity": 1
+  },
   "tailwind-theme": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "talbot-setlur-anand-2014": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Four Experiments on the Perception of Bar Charts",
+    "registeredYear": 2014,
+    "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
+    "similarity": 1
   },
   "tan-netessine-2014": {
     "status": "doi-verified",
