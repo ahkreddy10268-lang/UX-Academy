@@ -442,6 +442,14 @@
     "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
+  "bosch-et-al-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Tales from the Dark Side: Privacy Dark Strategies and Privacy Dark Patterns",
+    "registeredYear": 2016,
+    "registeredContainer": "Proceedings on Privacy Enhancing Technologies",
+    "similarity": 1
+  },
   "brashier-marsh-2020": {
     "status": "doi-verified",
     "checkedAt": "2026-12-04",
@@ -465,6 +473,11 @@
     "registeredYear": 2013,
     "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
     "similarity": 1
+  },
+  "brignull-deceptive-design": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
   },
   "brockner-1992": {
     "status": "doi-verified",
@@ -954,6 +967,14 @@
     "registeredContainer": "Psychonomic Bulletin &amp; Review",
     "similarity": 1
   },
+  "di-geronimo-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "UI Dark Patterns and Where to Find Them: A Study on Mobile Applications and User Perception",
+    "registeredYear": 2020,
+    "registeredContainer": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "digitalgov-test-for-understanding": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -1042,6 +1063,11 @@
   "dubberly-how-do-you-design": {
     "status": "url-reachable",
     "checkedAt": "2026-11-19",
+    "httpStatus": 200
+  },
+  "edpb-2023-deceptive-design-patterns": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "eidelman-crandall-2012": {
@@ -1573,6 +1599,14 @@
     "registeredTitle": "The Dark (Patterns) Side of UX Design",
     "registeredYear": 2018,
     "registeredContainer": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
+  "gray-et-al-2024": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "An Ontology of Dark Patterns Knowledge: Foundations, Definitions, and a Pathway for Shared Knowledge-Building",
+    "registeredYear": 2024,
+    "registeredContainer": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "gray-salzman-1998": {
@@ -2500,6 +2534,14 @@
     "checkedAt": "2026-11-16",
     "httpStatus": 200
   },
+  "luguri-strahilevitz-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Shining a Light on Dark Patterns",
+    "registeredYear": 2021,
+    "registeredContainer": "Journal of Legal Analysis",
+    "similarity": 1
+  },
   "m3-color-roles": {
     "status": "url-reachable",
     "checkedAt": "2026-11-24",
@@ -2659,6 +2701,22 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-20",
     "httpStatus": 200
+  },
+  "mathur-et-al-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites",
+    "registeredYear": 2019,
+    "registeredContainer": "Proceedings of the ACM on Human-Computer Interaction",
+    "similarity": 1
+  },
+  "mathur-kshirsagar-mayer-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "What Makes a Dark Pattern... Dark?: Design Attributes, Normative Considerations, and Measurement Methods",
+    "registeredYear": 2021,
+    "registeredContainer": "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
   },
   "mayer-moreno-2003": {
     "status": "doi-verified",
@@ -3319,6 +3377,14 @@
     "registeredTitle": "The IKEA effect: When labor leads to love",
     "registeredYear": 2011,
     "registeredContainer": "Journal of Consumer Psychology",
+    "similarity": 1
+  },
+  "nouwens-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Dark Patterns after the GDPR: Scraping Consent Pop-ups and Demonstrating their Influence",
+    "registeredYear": 2020,
+    "registeredContainer": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "nunes-dreze-2006": {

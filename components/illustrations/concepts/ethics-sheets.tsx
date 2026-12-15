@@ -4,6 +4,7 @@
  */
 import type { IllustrationEntry } from "../illustration-types";
 import { Marker, S, UiButton, UiText, Verdict } from "../system/sheet";
+import type { ReactNode } from "react";
 
 const hair = { vectorEffect: "non-scaling-stroke" as const, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
 
@@ -94,5 +95,89 @@ export const ethicalDesignPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [ethicalDesignPlate];
+/* Deceptive patterns: one illustrative checkout carrying five patterns, and a join path beside a cancel path. Prices are illustrative; the totals are computed. */
+const DP_ITEM = 49.0;
+const DP_COVER = 6.99;
+const DP_FEE = 3.5;
+const DP_SHOWN = DP_ITEM + DP_COVER;
+const DP_CHARGED = DP_SHOWN + DP_FEE;
+const gbp = (n: number) => `£${n.toFixed(2)}`;
+const DP_CANCEL = ["Settings", "Account", "Plan", "Survey", "Call us"];
+
+function dpRow(y: number, left: ReactNode, right: string) {
+  return (
+    <g>
+      {left}
+      <UiText x={206} y={y} anchor="end" mono>{right}</UiText>
+    </g>
+  );
+}
+
+export const deceptivePatternsPlate: IllustrationEntry = {
+  slug: "deceptive-patterns",
+  title: "Deceptive patterns plate",
+  canvas: "sheet",
+  description:
+    `An illustrative checkout screen carrying five deceptive patterns, and beside it a comparison of joining and cancelling. The checkout opens with a banner reading 'Offer ends in 09:59'. The basket lists headphones at ${gbp(DP_ITEM)} and, already ticked, 'Travel cover' at ${gbp(DP_COVER)}. A grey line says '14 people viewing'. The total shown is ${gbp(DP_SHOWN)}, but the filled pay button reads 'Pay ${gbp(DP_CHARGED)}', ${gbp(DP_FEE)} more than the total. Beneath it, a small grey link reads 'No, I like paying more'. On the right, joining takes one step, 'Join', while cancelling takes five: Settings, Account, Plan, Survey and Call us.`,
+  key: [
+    { n: "1", label: "Fake urgency (urgency)", detail: "a countdown that may reset; 157 timers on 140 shopping sites reset or outlived their deadline (Mathur et al. 2019)" },
+    { n: "2", label: "Pre-ticked extra (sneaking)", detail: "an optional product already in the basket, using the default effect against the buyer" },
+    { n: "3", label: "Activity message (social engineering)", detail: "popularity claims that cannot be checked; third-party plug-ins were found offering ready-made ones" },
+    { n: "4", label: "Hidden cost (sneaking)", detail: "the button charges more than the total shown: a fee revealed only at the last step" },
+    { n: "5", label: "Confirmshaming (interface interference)", detail: "the refusal is worded to shame, and set small and grey beside a large filled button" },
+    { n: "6", label: "Hard to cancel (obstruction)", detail: "one step to join, five to leave, ending in a phone call" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <rect x={8} y={8} width={232} height={284} rx={10} fill={S.surface} stroke={S.ruleStrong} strokeWidth="0.8" {...hair} />
+      <UiText x={20} y={32} weight={600}>Checkout</UiText>
+      <rect x={20} y={44} width={186} height={26} rx={6} fill={S.soft} stroke={S.ink3} strokeWidth="0.8" {...hair} />
+      <UiText x={30} y={61.5} weight={600}>Offer ends in 09:59</UiText>
+
+      {dpRow(98, <UiText x={20} y={98}>Headphones</UiText>, gbp(DP_ITEM))}
+      {dpRow(126, (
+        <g>
+          <rect x={20} y={114} width={14} height={14} rx={3} fill={S.ink} stroke={S.ink2} strokeWidth="1" {...hair} />
+          <path d="M23.5 121 L26 123.5 L30.5 118" fill="none" stroke={S.surface} strokeWidth="1.6" {...hair} />
+          <UiText x={42} y={126}>Travel cover</UiText>
+        </g>
+      ), gbp(DP_COVER))}
+      <UiText x={20} y={152} tone="ink3">14 people viewing</UiText>
+      <line x1={20} y1={166} x2={206} y2={166} stroke={S.rule} strokeWidth="0.8" {...hair} />
+      {dpRow(188, <UiText x={20} y={188} weight={600}>Total</UiText>, gbp(DP_SHOWN))}
+      <UiButton x={20} y={204} w={186} h={30} label={`Pay ${gbp(DP_CHARGED)}`} />
+      <UiText x={20} y={262} tone="ink3">No, I like paying more</UiText>
+
+      <UiText x={252} y={24} mono tone="ink3">Join</UiText>
+      <UiText x={324} y={24} mono tone="ink3">Cancel</UiText>
+      <rect x={252} y={36} width={62} height={26} rx={6} fill={S.ink} />
+      <UiText x={283} y={53.5} anchor="middle" weight={600} tone="surface">Join</UiText>
+      {DP_CANCEL.map((t, i) => {
+        const y = 36 + i * 40;
+        return (
+          <g key={t}>
+            <rect x={324} y={y} width={68} height={26} rx={6} fill={S.surface} stroke={S.ink3} strokeWidth="0.9" {...hair} />
+            <UiText x={358} y={y + 17.5} anchor="middle">{t}</UiText>
+            {i < DP_CANCEL.length - 1 && <path d={`M358 ${y + 28} V${y + 37}`} stroke={S.ink3} strokeWidth="1" {...hair} />}
+          </g>
+        );
+      })}
+      <UiText x={252} y={258} mono tone="ink3">1 step</UiText>
+      <UiText x={324} y={258} mono tone="ink3">5 steps</UiText>
+
+      {detail && (
+        <>
+          <Marker x={226} y={57} n={1} />
+          <Marker x={226} y={121} n={2} />
+          <Marker x={226} y={147} n={3} />
+          <Marker x={226} y={219} n={4} />
+          <Marker x={226} y={257} n={5} />
+          <Marker x={380} y={282} n={6} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [ethicalDesignPlate, deceptivePatternsPlate];
 export default plates;

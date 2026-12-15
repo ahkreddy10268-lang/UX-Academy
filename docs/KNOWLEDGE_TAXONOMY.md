@@ -781,7 +781,7 @@ Persuasion versus manipulation, privacy, trust and the responsibilities of desig
 - ◻️ Transparency — *Concept* · `transparency`
 - ◻️ User Autonomy — *Concept* · `user-autonomy`
 - ◻️ Behaviour Change Design — *Concept* · `behaviour-change-design`
-- ◻️ Deceptive Patterns (Dark Patterns) — *Anti-pattern* · `deceptive-patterns`
+- ✅ Deceptive Patterns (Dark Patterns) — *Anti-pattern* · `deceptive-patterns`
 
 ## 19. Emerging & Specialised Disciplines (`emerging`)
 

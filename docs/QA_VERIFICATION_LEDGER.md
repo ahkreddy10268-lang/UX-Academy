@@ -1304,3 +1304,19 @@ Change impact: one new entry, a new source file (11 records), a new plate file r
 | Build | `npm run build` | exit 0; 1002/1002; `/library/ethical-design` prerendered | PASS |
 | Entry review | `entry-review.cjs ethical-design` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: deceptive-patterns published, on `128e825` + tree
+
+Change impact: one new entry, 9 source records appended to `content/sources/ethics.ts`, one plate added to `ethics-sheets.tsx`, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <9 ids>` | 7 doi-verified, 2 url-reachable; four preprints read in relevant sections, EDPB guidelines and Brignull's site read; three at abstract level | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts deceptive-patterns` | no integrity problems (after registering the plate) | PASS |
+| Check | `npm run check` | first run exit 1: editorial gate, a fourth analogy opening with 'Think of'; rewritten; rerun exit 0, 685/685 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Ethical & Responsible Design: 2 published, 12 planned | PASS |
+| Plate | `render-plates.tsx deceptive-patterns`, light + dark | reads correctly; prices fit beside markers; totals computed in code (49.00 + 6.99 = 55.99; pay 59.49); no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1002/1002; `/library/deceptive-patterns` prerendered | PASS |
+| Entry review | `entry-review.cjs deceptive-patterns` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

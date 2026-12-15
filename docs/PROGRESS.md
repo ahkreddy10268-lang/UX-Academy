@@ -712,3 +712,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - New source file `content/sources/ethics.ts`; new plate file `components/illustrations/concepts/ethics-sheets.tsx`; back-link from `default-effect`.
 - All gates and suites PASS; build 1002/1002.
 - **Next:** `deceptive-patterns`, starting with source research (Gray et al. 2018 and the CMA 2022 evidence review are already registered).
+
+## Session 78 (cont.) — Block B: Deceptive Patterns published (2026-12-15)
+
+- New `anti-pattern` entry `deceptive-patterns` (Ethical & Responsible Design › Privacy, consent & manipulation), the first entry of that type. Definition and terminology (Mathur et al. 2019; Brignull's site; EDPB 2023), families of patterns converging in the 2024 ontology (Gray et al. 2024), attributes and the two mechanisms of decision space and information flow (Mathur et al. 2019; Mathur, Kshirsagar & Mayer 2021), prevalence on shopping sites, consent banners and mobile apps (Mathur et al. 2019; Nouwens et al. 2020; Di Geronimo et al. 2020), effectiveness (Luguri & Strahilevitz 2021, abstract; Nouwens et al. 2020), four normative lenses, and fixes (symmetry, honest signals, early disclosure, exit like entry).
+- 9 sources appended to `content/sources/ethics.ts`; new plate in `ethics-sheets.tsx`. The editorial gate caught a stock analogy opening ('Think of'), which was rewritten.
+- All gates and suites PASS; build 1002/1002. The Ethical & Responsible Design pair is complete.
+- **Next:** `human-ai-interaction` (Emerging), starting with source research.
