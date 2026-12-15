@@ -61,7 +61,7 @@ export default defineEntry({
       implementation: [
         "Give every interactive element at least one strong static cue — not just a hover state, which does not exist on touch screens.",
         "Use consistent styling for each interaction type across the product (all links look alike, all buttons look alike).",
-        "Don't rely on colour alone; combine with underline, shape, icon or label (WCAG 1.4.1 Use of Color).",
+        "Don't rely on colour alone; combine with underline, shape, icon or label (WCAG 1.4.1 Use of Color) {{src:w3c-wcag-22}}.",
         "Provide visible keyboard focus indicators — they are signifiers for keyboard users.",
         "Use text labels for ambiguous icons; icon-only controls depend on conventions users may not share.",
         "Remove misleading cues from non-interactive elements.",
@@ -81,7 +81,7 @@ export default defineEntry({
       evidence: [
         "The concept is analytic and definitional; its usefulness lies in precise diagnosis.",
         "Practitioner eyetracking evidence suggests weak or flat clickability cues increase search effort {{src:moran-2017-flat-ui}}.",
-        "Accessibility guidance requiring that information is not conveyed by colour alone, and that focus is visible, encodes signifier robustness as normative requirements (see [[wcag]]).",
+        "Accessibility guidance requiring that information is not conveyed by colour alone, and that focus is visible, encodes signifier robustness as normative requirements {{src:w3c-wcag-22}} (see [[wcag]]).",
       ],
       debates: [
         "**Minimalism vs. discoverability.** Strong signifiers add visual weight; removing them reduces clutter but risks undiscoverable actions. The balance depends on user familiarity and action frequency.",

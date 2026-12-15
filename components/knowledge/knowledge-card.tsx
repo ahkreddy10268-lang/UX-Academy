@@ -14,10 +14,10 @@
  */
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { DifficultyMark, EvidenceMark } from "@/components/ui/marks";
+import { DifficultyMark, EvidenceMark, StatusMark } from "@/components/ui/marks";
 import { catClass } from "@/lib/content/categories";
 import { TYPE_LABEL } from "@/lib/content/labels";
-import type { Difficulty, EvidenceClass, KnowledgeType } from "@/lib/content/schema";
+import type { ContentStatus, Difficulty, EvidenceClass, KnowledgeType } from "@/lib/content/schema";
 import { BookmarkToggle } from "./bookmark-toggle";
 
 export type CardData = {
@@ -32,6 +32,8 @@ export type CardData = {
   difficulty?: Difficulty;
   evidence?: EvidenceClass;
   planned?: boolean;
+  /** content status; a mark is shown for anything between planned and published (e.g. drafted) */
+  status?: ContentStatus;
   expression?: string;
   hasLab?: boolean;
   hasCalculator?: boolean;
@@ -62,9 +64,9 @@ function Features({ d }: { d: CardData }) {
   if (!d.hasLab && !d.hasCalculator && !d.hasVisual) return null;
   return (
     <span className="flex gap-1.5">
-      {d.hasCalculator && <span className="rounded-full bg-sunken px-2 py-px text-[11px] font-medium text-ink-2">Calculator</span>}
-      {d.hasLab && <span className="rounded-full bg-sunken px-2 py-px text-[11px] font-medium text-ink-2">Lab</span>}
-      {d.hasVisual && <span className="rounded-full bg-sunken px-2 py-px text-[11px] font-medium text-ink-2">Diagram</span>}
+      {d.hasCalculator && <span className="rounded-full bg-sunken px-2 py-px text-2xs font-medium text-ink-2">Calculator</span>}
+      {d.hasLab && <span className="rounded-full bg-sunken px-2 py-px text-2xs font-medium text-ink-2">Lab</span>}
+      {d.hasVisual && <span className="rounded-full bg-sunken px-2 py-px text-2xs font-medium text-ink-2">Diagram</span>}
     </span>
   );
 }
@@ -96,6 +98,7 @@ export function KnowledgeCard({ d, variant, plate, headingLevel = 3 }: { d: Card
 
   const meta = (
     <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-rule pt-3">
+      {d.status && d.status !== "published" && d.status !== "planned" && <StatusMark status={d.status} />}
       {d.evidence && <EvidenceMark evidence={d.evidence} />}
       {d.difficulty && <DifficultyMark level={d.difficulty} />}
       <Features d={d} />
@@ -155,7 +158,7 @@ export function KnowledgeCard({ d, variant, plate, headingLevel = 3 }: { d: Card
         </div>
         <p className="mt-3 line-clamp-3 text-sm text-ink-2">{d.summary}</p>
         {d.method && (
-          <p className="mt-3 flex flex-wrap gap-1.5 text-[11px] font-medium">
+          <p className="mt-3 flex flex-wrap gap-1.5 text-2xs font-medium">
             <span className="rounded-full border border-rule px-2 py-px text-ink-2">{PURPOSE[d.method.purpose]}</span>
             <span className="rounded-full border border-rule px-2 py-px text-ink-2">{DATA[d.method.data]}</span>
           </p>
@@ -185,7 +188,7 @@ export function KnowledgeCard({ d, variant, plate, headingLevel = 3 }: { d: Card
         <div className="pt-3">{meta}</div>
       </div>
       {v === "lab" && (
-        <p className="flex items-center justify-between border-t border-rule bg-soft px-4 py-2 font-mono text-[11px] font-medium uppercase tracking-[0.06em] text-ink-2">
+        <p className="label flex items-center justify-between border-t border-rule bg-soft px-4 py-2 !text-ink-2">
           Includes an interactive lab <span aria-hidden>→</span>
         </p>
       )}

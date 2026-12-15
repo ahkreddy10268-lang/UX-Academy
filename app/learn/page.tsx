@@ -45,7 +45,7 @@ export default function LearnPage() {
                   </span>
                 )}
                 <Link href={s.href} className="btn btn-secondary btn-sm">
-                  <span className="font-mono text-[11px] text-ink-3">{String(i + 1).padStart(2, "0")}</span> {s.label}
+                  <span className="font-mono text-2xs text-ink-3">{String(i + 1).padStart(2, "0")}</span> {s.label}
                 </Link>
               </li>
             ))}
@@ -69,7 +69,7 @@ export default function LearnPage() {
                       <span className="mr-2 font-mono text-ink-3">{a.letter}</span>
                       {a.title}
                     </span>
-                    {a.domains.length > 0 && <span className="shrink-0 font-mono text-[11px] text-ink-3">{n} published</span>}
+                    {a.domains.length > 0 && <span className="shrink-0 font-mono text-2xs text-ink-3">{n} published</span>}
                   </p>
                   <p className="mt-1 text-sm text-ink-2">{a.description}</p>
                   <p className="mt-auto flex flex-wrap gap-x-3 gap-y-1 pt-3 text-sm">

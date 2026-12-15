@@ -90,7 +90,8 @@ export const domains: Domain[] = [
         title: "Human performance laws & models",
         description: "Quantitative regularities measured in controlled experiments.",
         items: [
-          ...g("law", "Fitts's Law", "Hick-Hyman Law", "Steering Law", "Power Law of Practice", "Weber's Law|webers-law", "Fechner's Law|fechners-law"),
+          ...g("law", "Fitts's Law", "Hick-Hyman Law", "Steering Law", "Power Law of Practice", "Weber's Law|webers-law"),
+          ...within("webers-law", g("law", "Fechner's Law|fechners-law")),
         ],
       },
       {
@@ -502,7 +503,7 @@ export const domains: Domain[] = [
         title: "Standards & conformance",
         items: [
           ...g("standard", "WCAG", "EN 301 549"), ...within("wcag", g("standard", "ISO/IEC 40500")), ...g("standard", "WAI-ARIA|aria", "Section 508", "European Accessibility Act"),
-          ...g("principle", "POUR Principles|pour"),
+          ...within("wcag", g("principle", "POUR Principles|pour")),
           ...within("wcag", g("concept", "Success Criteria", "Conformance Levels")),
         ],
       },

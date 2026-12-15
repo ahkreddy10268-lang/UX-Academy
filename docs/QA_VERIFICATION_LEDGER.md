@@ -892,3 +892,320 @@ Owner instruction: merge. PR #7 gained 20 commits after the earlier merge (Spaci
 **Re-run at snapshot `bdb125c`** (15 more commits arrived during testing: the Colour Systems upgrade). Conflicts in generated docs and `verification.json` regenerated or re-verified. Results: check 641 tests PASS; taxonomy PASS; 8 new sources 8/8 `url-reachable`; build 1000/1000; entry review (spacing-scales, typography-scales, colour-systems) 24/24; e2e 44/44; atlas 36/36; keyboard 45/45; colour-studio 46/46; devices 155/155; e2e-redesign 65/66 (LIB-1 only); crawl 0 problems and a11y 0 violations on 9 routes. Commits pushed to PR #7 after `bdb125c` are not included.
 
 Content of the three enriched entries was checked by automated gates only, not editorially reviewed in this session.
+
+### Domain 2 Batch 9 — Cognitive Ease, rebuild (2026-12-04, branch `claude/domain-completion-20261123`, base `d96b423`)
+
+Context: the original batch (local commit `f8fde56`, 2026-11-24) was lost with the session container before it could be pushed. Rebuilt from the reviewed text recorded in the session; nothing was re-authored. Work branch recreated with `git checkout -b claude/domain-completion-20261123 origin/main` (a fast-forward of the remote branch at `472c20b`). Dependencies reinstalled with `npm ci`.
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Baseline | `npm run check` on `d96b423` | 23 files, 641 tests | PASS |
+| Source verification | `npm run sources:verify -- kahneman-2011 alter-oppenheimer-2009 oppenheimer-2008 dechene-et-al-2010 brashier-marsh-2020 reber-schwarz-winkielman-2004 yagi-kasagi-inoue-2023 taylor-et-al-2020 muhmenthaler-meier-2026` (live Crossref) | 8/8 `doi-verified`; `kahneman-2011` bibliographic (no DOI or URL) | PASS |
+| Entry integrity | `npx tsx scripts/entry-integrity.ts cognitive-ease` | No problems; Level-2 figure `cognitive-ease.judgement`; plate register true | PASS |
+| Check | `npm run check` | Exit 0; 23 files, 643 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | 1082 links; 122 published at three depths; Domain 2: 21 published, 10 addressed within | PASS |
+| Generated docs | `npm run docs:generate` | Exit 0; Domain 2: 12 planned, 3 drafted, 21 published, 10 addressed within | PASS |
+| Plate render | `NODE_PATH=$(npm root -g) npx tsx scripts/render-plates.tsx cognitive-ease` | Matches the reviewed plate; no overlap | PASS |
+| Level-2 figure | Playwright screenshots at 390 light and 1440 dark | Smallest text 13.5 px at 390 px; no overlap | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `node tests/browser/entry-review.cjs cognitive-ease aesthetic-usability-effect cognitive-load-theory recognition-over-recall` | 32/32 | PASS |
+| e2e / atlas / keyboard / colour-studio / devices | `node tests/browser/{e2e,atlas,keyboard,colour-studio,devices}.cjs` | 44/44, 36/36, 45/45, 46/46, 155/155 | PASS |
+| e2e-redesign | `node tests/browser/e2e-redesign.cjs` | 65/66; count (33) passes; remaining FAIL is LIB-1, pre-existing | FAIL (pre-existing, LIB-1) |
+| Crawl / a11y | 11 routes incl. the new entry and its back-linked entries | 0 problems / 0 violations | PASS |
+| Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 (preview build accepted) | see commit |
+
+Review: the original targeted review and correction pass (2026-11-24) are carried over unchanged; the restored text includes all of its corrections. Source limits: CE-1.
+
+### Domain 2 Batch 10 — Mere Exposure Effect, rebuild (2026-12-04, branch `claude/domain-completion-20261123`, base `719cb49`)
+
+Context: original batch (local commit `6350cd2`, 2026-11-24) lost with the container. Rebuilt from the reviewed text; nothing re-authored beyond the recorded review corrections.
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Source verification | `npm run sources:verify -- zajonc-1968 bornstein-1989 bornstein-dagostino-1992 monahan-murphy-zajonc-2000 montoya-et-al-2017 hekkert-thurgood-whitfield-2013 zajonc-2001` (live Crossref) | 7/7 `doi-verified`; `reber-schwarz-winkielman-2004` already verified | PASS |
+| Entry integrity | `npx tsx scripts/entry-integrity.ts mere-exposure-effect` | No problems; Level-2 figure `mere-exposure-effect.curves`; plate register true | PASS |
+| Check | `npm run check` | Exit 0; 23 files, 645 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | 1091 links; 123 published at three depths; Domain 2: 22 published, 10 addressed within | PASS |
+| Generated docs | `npm run docs:generate` | Exit 0; Domain 2: 11 planned, 3 drafted, 22 published, 10 addressed within | PASS |
+| Plate render | `render-plates.tsx mere-exposure-effect` | Matches the reviewed plate; no overlap | PASS |
+| Level-2 figure | Playwright at 390 light and 1440 dark | Smallest text 13.5 px at 390 px; no overlap | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs mere-exposure-effect cognitive-ease aesthetic-usability-effect` | 24/24 | PASS |
+| e2e / atlas / keyboard / colour-studio / devices | site-wide suites | 44/44, 36/36, 45/45, 46/46, 155/155 | PASS |
+| e2e-redesign | `node tests/browser/e2e-redesign.cjs` | 65/66; count (34) passes; remaining FAIL is LIB-1, pre-existing | FAIL (pre-existing, LIB-1) |
+| Crawl / a11y | `/library/{mere-exposure-effect,cognitive-ease,aesthetic-usability-effect}`, `/library`, `/learn` | 0 problems / 0 violations | PASS |
+| Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 | see commit |
+
+Source limits: ME-1.
+
+### Domain 2 Batch 11 — Decision Fatigue, rebuild (2026-12-04, branch `claude/domain-completion-20261123`, base `5dc902e`)
+
+Context: original batch (local commit `6ed24b6`, 2026-11-24) lost with the container. Rebuilt from the reviewed text; bibliographic fields re-fetched from Crossref.
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Source verification | `npm run sources:verify -- maier-et-al-2025 pignatiello-martin-hickman-2018 danziger-levav-avnaim-pesso-2011 glockner-2016 hagger-et-al-2016` | 5/5 `doi-verified` | PASS |
+| Entry integrity | `npx tsx scripts/entry-integrity.ts decision-fatigue` | No problems; Level-2 figure `decision-fatigue.explanations`; plate register true | PASS |
+| Check | `npm run check` | Exit 0; 23 files, 647 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | 1098 links; 124 published at three depths; Domain 2: 23 published, 10 addressed within | PASS |
+| Generated docs | `npm run docs:generate` | Exit 0; Domain 2: 10 planned, 3 drafted, 23 published, 10 addressed within | PASS |
+| Plate render | `render-plates.tsx decision-fatigue` | First render: 'working-memory demand now' overflowed its card and marker 2 crowded the caption; fixed with two-line card bodies and a moved marker; re-render clean | PASS (after fix) |
+| Level-2 figure | Playwright at 390 light and 1440 dark | Smallest text 13.5 px at 390 px; no overlap | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs decision-fatigue default-effect choice-overload` | 24/24 | PASS |
+| e2e / atlas / keyboard / colour-studio / devices | site-wide suites | 44/44, 36/36, 45/45, 46/46, 155/155 | PASS |
+| e2e-redesign | `node tests/browser/e2e-redesign.cjs` | 65/66; count (35) passes; remaining FAIL is LIB-1, pre-existing | FAIL (pre-existing, LIB-1) |
+| Crawl / a11y | `/library/{decision-fatigue,default-effect,choice-overload}`, `/library`, `/learn` | 0 problems / 0 violations | PASS |
+| Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 | see commit |
+
+Source limits: DF-1.
+
+### Domain 2 Batch 12 — Status Quo Bias, rebuild (2026-12-04, branch `claude/domain-completion-20261123`, base `70d8d57`)
+
+Context: original batch (local commit `6b3e2ee`, 2026-11-24) lost with the container. Rebuilt from the reviewed text; bibliographic fields re-fetched from Crossref; abstracts re-read (two attribution corrections, recorded in the plan).
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Source verification | `npm run sources:verify -- samuelson-zeckhauser-1988 kahneman-knetsch-thaler-1991 anderson-2003 eidelman-crandall-2012 kim-kankanhalli-2009 xiao-et-al-2021 godefroid-plattfaut-niehaves-2022 han-quadflieg-ludwig-2023` | 8/8 `doi-verified` | PASS |
+| Schema | `vitest tests/content.test.ts` | First run: summary 327 > 320 characters; shortened to 272 | PASS (after fix) |
+| Entry integrity | `npx tsx scripts/entry-integrity.ts status-quo-bias mere-exposure-effect` | No problems; Level-2 figure `status-quo-bias.explanations`; plate register true | PASS |
+| Check | `npm run check` | Exit 0; 23 files, 649 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | 1105 links; 125 published at three depths; Domain 2: 24 published, 10 addressed within | PASS |
+| Generated docs | `npm run docs:generate` | Exit 0; Domain 2: 9 planned, 3 drafted, 24 published, 10 addressed within | PASS |
+| Plate render | `render-plates.tsx status-quo-bias` | Clean; no overlap | PASS |
+| Level-2 figure | Playwright at 390 light and 1440 dark | Smallest text 13.5 px at 390 px; second lines of the cognitive and commitment boxes changed from muted to ink (they are examples, not notes) | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs status-quo-bias mere-exposure-effect default-effect` | 24/24; re-run after the figure fix 8/8 | PASS |
+| e2e / atlas / keyboard / colour-studio / devices | site-wide suites | 44/44, 36/36, 45/45, 46/46, 155/155 | PASS |
+| e2e-redesign | `node tests/browser/e2e-redesign.cjs` | 65/66; count (36) passes; remaining FAIL is LIB-1, pre-existing | FAIL (pre-existing, LIB-1) |
+| Crawl / a11y | `/library/{status-quo-bias,mere-exposure-effect,default-effect,decision-fatigue}`, `/library`, `/learn` | 0 problems / 0 violations | PASS |
+| Push | `git push origin claude/domain-completion-20261123` | Owner-authorised 2026-12-04 | see commit |
+
+Source limits: SQB-1.
+
+### LIB-1 fix — library plates and status marks for drafted entries (2026-12-04, base `157acfb`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Type-check / lint | `npx tsc --noEmit -p .`; `npx eslint` on the three changed files | Clean | PASS |
+| Check | `npm run check` | 23 files, 649 tests | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| e2e-redesign | `node tests/browser/e2e-redesign.cjs` | **66/66** (first page 24 plates; "Show more" 48 plates); test unchanged | PASS |
+| e2e / atlas / keyboard / colour-studio / devices | site-wide suites | 44/44, 36/36, 45/45, 46/46, 155/155 | PASS |
+| Crawl / a11y | `/library`, `/library?view=list`, `/library/{anchoring-effect,framing-effect,loss-aversion}`, `/` | 0 problems / 0 violations | PASS |
+| Visual | Playwright screenshots of the `anchoring-effect` card (grid, list) at 1280 | Plate shown; 'Drafted' mark beside evidence and level | PASS |
+
+### CIT-1 fix — citation markers and integrity script (2026-12-04, base `3f686d0`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Integrity, all entries | `npx tsx scripts/entry-integrity.ts <all 128 slugs>` | 0 problems (was 39 flagged: 9 substantive, 30 further reading) | PASS |
+| Check | `npm run check` | 23 files, 649 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | 1105 links; 125 published | PASS |
+| Generated docs | `npm run docs:generate` | Exit 0 | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs` on the 7 changed entries | 56/56 | PASS |
+| Crawl / a11y | the 7 changed entry pages | 0 problems / 0 violations | PASS |
+
+
+## 2026-12-14 — UI-A2, UI-A5, UI-A6 fixes; v1.0 scope draft (tree before commit, on `0f3b911`)
+
+Change impact: three UI components (entry action row, subject page eyebrow, home search) plus docs. No content change, so no docs:generate or taxonomy re-run.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Check | `npm run check` | 649/649 tests, typecheck, lint | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Rendered measurement | scratch Playwright script, 390 and 1440 px | Action row: all four buttons `btn btn-secondary btn-sm`, 32 px, weight 600; pressed = ink fill. Eyebrow 'Subject 02'. Placeholder 'Search topics' 97 px in a 139 px box at 390 px (was clipped) | PASS |
+| e2e / e2e-redesign | `tests/browser/e2e.cjs`, `e2e-redesign.cjs` | 44/44, 66/66 | PASS |
+| Keyboard / devices / atlas | `keyboard.cjs`, `devices.cjs`, `atlas.cjs` | 45/45, 155/155, 36/36 | PASS |
+| a11y / crawl | `/`, `/library`, `/library/status-quo-bias`, `/topics/laws-effects` | 0 violations / 0 problems | PASS |
+
+## 2026-12-14 — UI-A3, UI-A4 (12 px floor, `.field` family; D-136), on `541edd5`
+
+Change impact: shared CSS (`.subject-tag`, new `.field-lg`) and about 30 components, so the whole browser set was run.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Check | `npm run check` | 649/649 tests, typecheck, lint | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Rendered audit | scratch Playwright script, 13 routes × 390/1440 px | No overflow. No text under 12 px outside figures, except superscript citation markers (D-128). No hand-styled inputs except the compound home search box | PASS |
+| Browser suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46 | PASS |
+| a11y / crawl | 10 routes | 0 violations / 0 problems | PASS |
+| Screenshots | `/library` 390 px, `/topics` 1440 px | Fields aligned; search row 44 px | PASS |
+
+## 2026-12-14 — UI-A1 button migration and FORM-1 (D-137), on `7448e18`
+
+Change impact: shared CSS (new button, tab, option and chip variants) and about 25 components, including the shell and the calculator kit. The whole browser set was run, plus targeted measurements.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Check | `npm run check` | 649/649 tests, typecheck, lint | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| JSX inventory | TypeScript AST scan of every `<button>` | 48 → 17 without `btn`/`chip`; all 17 use `tab`/`option`/`field`/`nav-item` or are documented exceptions | PASS |
+| Rendered inventory | 20 routes × 390/1440 px | 18 → 5 style groups, all shared classes or documented exceptions | PASS |
+| Calculators | all 25 at 390/1200/1440 px | No column overflow, no covered controls (was: SUS ratings 3–5 covered at 1200+) | PASS |
+| Browser suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46 | PASS |
+| a11y / crawl | 10 + 8 routes, light and dark | 0 violations / 0 problems | PASS |
+| Screenshots | library 390/1440, view switch, entry tabs, quiz answered, Colour Studio tabs, SUS | One control style throughout | PASS |
+
+## 2026-12-14 — v1.0 scope approved; Fechner and POUR addressed within (D-138), on `ff27d57`
+
+Change impact: two `coveredBy` values in `content/taxonomy.ts` and docs. Content, docs:generate, build and the affected pages were checked.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Check | `npm run check` | 649/649 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | All taxonomy, link and depth checks pass; 125 published, 25 addressed within | PASS |
+| Generated docs | `npm run docs:generate` | Coverage 125 / +25 within / 408 planned | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Pages | crawl of 7 affected routes; a11y on 3 | 200s, 0 problems / 0 violations; `/library/pour` and `/library/fechners-law` read "Explained within" with a link to the host; Accessibility path step unchanged and resolves to WCAG | PASS |
+| Suites | e2e, atlas | 44/44, 36/36 | PASS |
+
+## 2026-12-14 — Block A: loss-aversion, framing-effect, anchoring-effect published (D-139), on `916bffc` + tree
+
+Change impact: three entries (content and status), one new formula module with tests, three plates, one register record, generated docs. Full gate sequence and all site-wide browser suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <24 ids>` | 24/24 doi-verified (8 loss-aversion, 7 framing, 9 anchoring; overlaps counted once per entry) | PASS |
+| Abstracts | OpenAlex / Crossref / publisher | Read: Brown 2024, Walasek 2024, Gal & Rucker 2018, Composto 2025, Kühberger 2023 (full text), Yoon 2019, Epley & Gilovich 2006, Frederick & Mochon 2012, Schley & Weingarten 2026. Not reachable: Kühberger 1998, Li 2021, Mussweiler & Strack 1999, Lieder 2018 (SRC-2). Unverifiable figures removed. | PASS with SRC-2 |
+| Integrity | `npx tsx scripts/entry-integrity.ts` ×3 | no integrity problems in 3 entries | PASS |
+| Check | `npm run check` | 653/653 tests (4 new prospect-value tests), typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass; 128 published, 25 within | PASS |
+| Generated docs | `npm run docs:generate` | 128 / +25 within / 408 planned; Domain 2: 27 published, 11 within, 8 planned | PASS |
+| Plates | `render-plates.tsx` ×3, light + dark | loss side steeper than gain side, both sides curved; no marker on text | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs` ×3 | 24/24 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: confirmation-bias published, on `9e91a0f` + tree
+
+Change impact: one new entry, 12 new source records (and one corrected source note for `walasek-mullett-stewart-2024`), one plate, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <12 ids>` | 12/12 doi-verified; abstracts read via OpenAlex for all 12 (Lord et al. 1979 record truncated near its end, so its polarization result is not cited) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts confirmation-bias` | no integrity problems | PASS |
+| Check | `npm run check` | 655/655 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 28 published, 11 within, 7 planned | PASS |
+| Plate | `render-plates.tsx confirmation-bias`, light + dark | nested sets read correctly; no marker on text | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs confirmation-bias` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: availability-heuristic published, on `6d8fba1` + tree
+
+Change impact: one new entry, 7 new source records, one plate, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <7 ids>` | 7/7 doi-verified; abstracts read for 6 (Schwarz et al. 1991 via a German-language PsycINFO abstract); T&K 1973 has no abstract in Crossref/OpenAlex and is cited only for origin | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts availability-heuristic` | no integrity problems | PASS |
+| Check | `npm run check` | 657/657 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 29 published, 11 within, 6 planned | PASS |
+| Plate | `render-plates.tsx availability-heuristic`, light + dark | reads correctly; no marker on text | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs availability-heuristic` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: endowment-effect published, on `003dd49` + tree
+
+Change impact: one new entry, 10 new source records, one plate, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <10 ids>` | 10/10 doi-verified; abstracts read for 9; Thaler 1980 not read and cited only for origin; Tunçel & Hammitt 2014 read via its RePEc abstract (two statements cited) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts endowment-effect` | no integrity problems | PASS |
+| Check | `npm run check` | 659/659 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 30 published, 11 within, 5 planned | PASS |
+| Plate | `render-plates.tsx endowment-effect`, light + dark | reads correctly; marker 2 moved off the WTA label | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs endowment-effect` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: sunk-cost-effect published, on `6bd5931` + tree
+
+Change impact: one new entry, 13 new source records, one plate, one register record, one back-link in `status-quo-bias`, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <13 ids>` | 13/13 doi-verified; Roth et al. 2015 read in full (EconStor OA copy); 10 read at abstract level; Staw 1976 and Arkes & Blumer 1985 not read, cited through Roth et al. | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts sunk-cost-effect status-quo-bias` | no integrity problems | PASS |
+| Check | `npm run check` | 661/661 tests, typecheck, lint (first run caught a stock summary opening, reworded) | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 31 published, 11 within, 4 planned | PASS |
+| Plate | `render-plates.tsx sunk-cost-effect`, light + dark | reads correctly; chip widened so 'Future benefit' fits; no marker on text | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs sunk-cost-effect` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: ikea-effect published, on `a1e198a` + tree
+
+Change impact: one new entry, 9 new source records, one plate, one register record, one back-link in `endowment-effect`, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <9 ids>` | 9/9 doi-verified; all read at abstract level (Mochon et al. 2012 via Semantic Scholar) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts ikea-effect endowment-effect` | no integrity problems | PASS |
+| Check | `npm run check` | 663/663 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 32 published, 11 within, 3 planned | PASS |
+| Plate | `render-plates.tsx ikea-effect`, light + dark | reads correctly; struck-through "disabled" chips replaced by plain chips; no marker on text | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs ikea-effect` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: pareto-principle published, on `9860997` + tree
+
+Change impact: one new entry, 6 new source records, a new formula module with 4 unit tests, one plate drawn from it, one register record, a lint fix in the sunk-cost plate, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+**Correction to the two previous rows.** `npm run check` for `a1e198a` (sunk-cost-effect) and `9860997` (ikea-effect) was recorded as PASS, but the QA command grepped only the test summary; lint was failing on an unescaped apostrophe in the sunk-cost plate (`react/no-unescaped-entities`). Tests, typecheck, build and browser suites did pass. Fixed in this change; `npm run check` now exits 0 and the exit code is checked.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <6 ids>` | 6/6 doi-verified; Newman 2005 read in full (arXiv); others at abstract level; Persky PDF 403, abstract only | PASS |
+| Formula | `vitest lib/formulas/formulas.test.ts -t power-law` | 4/4 (Newman's 86% example, 80/20 ⇒ α ≈ 2.161, curve shape, input validation) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts pareto-principle` | no integrity problems | PASS |
+| Check | `npm run check` | exit 0; 669/669 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 33 published, 11 within, 2 planned | PASS |
+| Plate | `render-plates.tsx pareto-principle`, light + dark | curves and shares computed from the formula; axis labels moved clear of marker 1 | PASS |
+| Build | `npm run build` | 1000/1000 | PASS |
+| Entry review | `entry-review.cjs pareto-principle` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: parkinsons-law published, on `ed18ad6` + tree
+
+Change impact: one new entry, 7 new source records, one plate, one register record, one back-link (`doherty-threshold`), generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <7 ids>` | 7/7 doi-verified; five read at abstract level; Aronson & Landy 1967 and Bryan & Locke 1967 have no available abstract and are cited for title-level claims only | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts parkinsons-law` | no integrity problems | PASS |
+| Check | `npm run check` | exit 0; 671/671 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 34 published, 11 within, 1 planned | PASS |
+| Plate | `render-plates.tsx parkinsons-law`, light + dark | reads correctly; marker 2 moved off the column label | PASS |
+| Build | `npm run build` | exit 0; 1000/1000 | PASS |
+| Entry review | `entry-review.cjs parkinsons-law` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-14 — Block A: occams-razor published (Block A complete), on `750c8f4` + tree
+
+Change impact: one new entry, 7 new source records, one plate, one register record, one back-link (`teslers-law`), generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <7 ids>` | 6/6 doi-verified + SEP url-reachable; SEP read (intro, §§1–2), Domingos 1999 preprint read in part, others at abstract level (OpenAlex, PubMed) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts occams-razor teslers-law` | no integrity problems | PASS |
+| Check | `npm run check` | exit 0; 673/673 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Domain 2: 35 published, 11 within, 0 planned | PASS |
+| Plate | `render-plates.tsx occams-razor`, light + dark | reads correctly; no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1000/1000 | PASS |
+| Entry review | `entry-review.cjs occams-razor` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

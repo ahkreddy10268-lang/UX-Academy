@@ -60,7 +60,7 @@ export default defineEntry({
       implementation: [
         "Audit primary actions: are the most frequent targets the largest and closest to the user's likely starting point?",
         "Expand hit areas with padding rather than enlarging visible chrome; make whole rows, cards or label-plus-control combinations clickable where it is semantically correct.",
-        "Respect platform minimum target sizes and WCAG 2.2 target-size criteria, then go larger for primary actions.",
+        "Respect platform minimum target sizes and WCAG 2.2 target-size criteria {{src:w3c-wcag-22}}, then go larger for primary actions.",
         "Separate small destructive targets from frequent ones: Fitts's law speeds pointing, but nearby targets also increase the chance of hitting the wrong one.",
         "For pop-up and contextual menus, open them at the pointer so the first item is near zero distance.",
       ],
@@ -116,7 +116,7 @@ export default defineEntry({
       "Place a form's primary action close to the last field rather than in a distant corner.",
     ],
     mobile: [
-      "Size touch targets at or above platform guidance (Apple suggests at least 44×44 pt; Material suggests 48×48 dp) and above WCAG 2.2's 24×24 CSS px minimum.",
+      "Size touch targets at or above platform guidance (Apple suggests at least 44×44 pt {{src:apple-hig}}; Material suggests 48×48 dp {{src:material-3}}) and above WCAG 2.2's 24×24 CSS px minimum {{src:w3c-wcag-22}}.",
       "Place frequent actions where the thumb naturally rests; bottom navigation and sticky action bars reduce reach distance.",
     ],
     enterprise: [

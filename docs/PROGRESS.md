@@ -457,6 +457,31 @@ Owner: approve the push of the status fix, set Vercel's production branch to `ma
 - Back-links from `colour-contrast-ratio` and `feedback-principle`; `modular-type-scale` already linked and its "Weber–Fechner-type psychophysics" wording was corrected.
 - All gates and every site-wide browser suite run (shared `lib/**` change). e2e count 31 → 32; LIB-1 still the only e2e-redesign failure.
 - **Next:** `cognitive-ease`.
+
+## Session 77 — Container loss; Domain 2 Batch 9 Cognitive Ease rebuilt and pushed (2026-12-04)
+
+- The session container was replaced; the local branch holding four unpushed lessons (Cognitive Ease, Mere Exposure Effect, Decision Fatigue, Status Quo Bias; commits `f8fde56`, `6350cd2`, `6ed24b6`, `6b3e2ee`) was lost. GitHub had everything to `d96b423` (`main`).
+- Owner decisions (2026-12-04): rebuild all four; push to the work branch after each passes its gates, accepting a Vercel preview; then fix known issues, LIB-1 first.
+- Work branch recreated from `origin/main` (a fast-forward of the remote branch). Cognitive Ease restored from the reviewed text, DOIs re-verified (8/8), all gates re-run with the same results as the original batch.
+- **Next:** rebuild `mere-exposure-effect`.
+
+## Session 77 (cont.) — Domain 2 Batch 10 Mere Exposure Effect rebuilt and pushed (2026-12-04)
+
+- Restored from the reviewed text (contributors as initials); 7 new sources re-verified live (7/7 DOIs) plus Reber et al. 2004; Level-1 plate and Level-2 figure (illustrative curve shapes) restored; back-links from `cognitive-ease` and `aesthetic-usability-effect`; e2e detailed-diagram count 33 → 34.
+- All gates re-run with the same results as the original batch (QA ledger).
+- **Next:** rebuild `decision-fatigue`.
+
+## Session 77 (cont.) — Domain 2 Batch 11 Decision Fatigue rebuilt and pushed (2026-12-04)
+
+- Restored from the reviewed text; 5 sources with bibliographic fields re-fetched from Crossref and DOI-verified 5/5; Level-1 plate (two-line card bodies after a render check found an overflow) and Level-2 figure; back-link from `default-effect`; e2e detailed-diagram count 34 → 35.
+- All gates passed (QA ledger).
+- **Next:** rebuild `status-quo-bias`.
+
+## Session 77 (cont.) — Domain 2 Batch 12 Status Quo Bias rebuilt and pushed (2026-12-04)
+
+- Restored from the reviewed text; 8 sources with bibliographic fields re-fetched from Crossref and DOI-verified 8/8; abstracts re-read, which tightened two attributions (switching costs → Kim & Kankanhalli; dropped an unsupported note on Han et al.); summary shortened to the 320-character limit; figure line weights made consistent; back-link from `mere-exposure-effect`; e2e detailed-diagram count 35 → 36.
+- All four lost lessons are now rebuilt and pushed.
+- **Next:** known issues, LIB-1 first (owner decision 2026-12-04). `confirmation-bias` is not authorised.
 Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Content candidates awaiting approval: `loss-aversion`, `findability`.
 
 ## Session 66 — UX & UI Fundamentals educational quality audit (2026-11-23)
@@ -559,3 +584,90 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - QA in disposable Vercel sandbox from the feature branch: `npm ci` PASS (0 vulnerabilities); `npm run check` PASS (23 test files / 626 tests, typecheck, lint); taxonomy PASS (1,046 links, Design Systems 29/29); `npm run docs:generate` PASS; `npm run build` PASS (998 static pages).
 - Browser review: `entry-review.cjs colour-systems` PASS 8/8 across 1440/768/390 px in light/dark; axe 0, overflow 0, browser errors 0, clipped figure text 0, internal links 12/12 and keyboard flashcards 7/7.
 - Accepted upgrades now total 12/29; 17 topics remain, plus the final site-wide change-impact suite. No taxonomy/schema/progress identity changes, main-branch write, merge or production deployment.
+
+## Session 77 (cont.) — Known issue LIB-1 fixed (2026-12-04)
+
+- The library built plates only for published entries while its default scope also lists drafted ones, so drafted cards had no plate and no status label, unlike their entry pages. Now every entry gets its plate and non-published cards show the existing `StatusMark` in grid and list views (D-134). Files: `app/library/page.tsx`, `components/knowledge/knowledge-card.tsx`, `components/library/library-explorer.tsx`.
+- e2e-redesign 66/66 (was 65/66); all other suites unchanged.
+- **Next:** the uncited-reference warnings, then the site-wide UI consistency audit (findings to the owner before any larger redesign).
+
+## Session 77 (cont.) — Citation integrity fixed across the library (2026-12-04)
+
+- Scanned all 128 entries: 9 substantive references were attributed in prose without a citation marker; markers added where the text already named the source (CIT-1). 30 further-reading references were being counted as integrity problems by `scripts/entry-integrity.ts`; the script now reports them separately, matching the schema's `further` role. Integrity: 0 problems in 128 entries.
+- **Next:** site-wide UI consistency audit; findings to the owner before any larger redesign.
+
+## Session 77 (cont.) — Site-wide UI consistency audit (2026-12-04)
+
+- Rendered DOM audit of 22 routes at 390 and 1440 px plus source scans and screenshots, against the CLAUDE.md design rules. Six findings (UI-A1–A6) in `docs/UI_CONSISTENCY_AUDIT_2026-12-04.md`; none implemented, per the owner's instruction to list findings before any larger redesign. No overflow, transforms, gradients or third-party icons; axe 0 violations.
+- **Next:** owner decides which findings to fix and the 11 px question (UI-A3).
+
+## Session 78 — Block A: three drafts published (2026-12-14)
+
+- `loss-aversion`, `framing-effect`, `anchoring-effect` verified and published (D-139). Every source DOI-verified; claims re-checked against abstracts; figures that could not be traced to text actually read were removed (SRC-2 lists the four unreadable sources).
+- The loss-aversion plate did not show a steeper loss side. It is now computed from a new, tested `lib/formulas/decision.ts` (prospect-theory value function, T&K 1992 medians) with a dotted mirror of the gain side. Markers moved off text on all three plates.
+- All gates and site-wide suites PASS (QA ledger). Domain 2: 27 published, 11 within, 8 planned.
+- **Next:** `confirmation-bias`, then `availability-heuristic`, then the specialist topics; then ask the owner about the merge to `main`.
+
+## Session 78 (cont.) — Confirmation Bias published (2026-12-14)
+
+- New `cognitive-bias` entry in `decision-biases`: three stages (search, evaluation, testing), the positive-test-strategy qualification (Klayman & Ha), motivated and argumentative accounts, UX practice (interview questions, blind coding, pre-registered analysis, consider-the-opposite). 12 sources, all DOI-verified and read at abstract level; no figure cited beyond what the abstracts report.
+- Plate: Wason's rule-discovery task as nested sets — tests inside a too-narrow guess always pass; only a test outside it reveals the error.
+- All gates and suites PASS. Domain 2: 28 published, 11 within, 7 planned.
+- **Next:** `availability-heuristic`.
+
+## Session 78 (cont.) — Availability Heuristic published (2026-12-14)
+
+- New `cognitive-bias` entry: content versus experience of recall (Schwarz et al. 1991, 6 vs 12 examples), the 2018 ease-of-retrieval meta-analysis (medium effect, ease mediates a third to half, publication bias), risk and product-failure evidence, and the regressed-frequency alternative (Hertwig et al. 2005). UX practice: count before concluding in synthesis, base rates in risk content, survey questions that ask for many examples.
+- Plate: the 6-versus-12 task as two cards, with exposure, memorability and imaginability as sources of availability.
+- All gates and suites PASS. Domain 2: 29 published, 11 within, 6 planned.
+- **Next:** Block A specialist topics, starting with `endowment-effect` (decide first whether it is addressed within `loss-aversion`).
+
+## Session 78 (cont.) — Endowment Effect published (2026-12-14)
+
+- Owner decision: own entry rather than coverage within `loss-aversion` (D-140).
+- New `cognitive-bias` entry, evidence `contested`: the WTP–WTA gap (Kahneman, Knetsch & Thaler 1990), the loss-aversion account, the procedural challenge (Plott & Zeiler 2005, 2007) and the replies (Isoni, Loomes & Sugden 2011; Plott & Zeiler 2011), expectation-based reference points (Ericson & Fuster 2014), felt ownership (Peck & Shu 2009; Reb & Connolly 2007), and the meta-analytic moderators (Tunçel & Hammitt 2014). UX practice: trials and customisation create felt ownership; WTP and WTA questions in research measure different things; cancellation flows must not exploit it.
+- Three candidate sources (Morewedge & Giblin 2015; Morewedge et al. 2009; Horowitz & McConnell 2002) could not be read and were left out.
+- Plate: one mug, buyer and owner, with WTP and WTA ticks on one value scale (labelled illustrative), and what the gap depends on.
+- All gates and suites PASS. Domain 2: 30 published, 11 within, 5 planned.
+- **Next:** `sunk-cost-effect`.
+
+## Session 78 (cont.) — Sunk Cost Effect published (2026-12-14)
+
+- New `cognitive-bias` entry, evidence `peer-reviewed` with qualifications: utilization versus progress decisions; the Roth, Robbert & Straus (2015) meta-analysis (d ≈ 0.50 over 100 effect sizes, highly heterogeneous; weaker with time since payment for things already paid for, stronger after long gaps in project funding); small or null results (Friedman et al. 2007; Ashraf, Berry & Shapiro 2010) and a small field effect (Ho, Png & Reza 2018); accounts: "don't waste", self-justification, project completion, rational reasons. UX practice: kill criteria for design projects, reading post-payment usage (payment depreciation, screening), honest cancellation flows.
+- The meta-analysis was read in full from its open-access EconStor copy (the publisher page required sign-in, which was not bypassed). Staw 1976 and Arkes & Blumer 1985 had no readable abstract and are cited through it.
+- Plate: a timeline split at "Now" (spent versus still to come) and the two decision types.
+- Back-link added from `status-quo-bias`. All gates and suites PASS. Domain 2: 31 published, 11 within, 4 planned.
+- **Next:** `ikea-effect`.
+
+## Session 78 (cont.) — IKEA Effect published (2026-12-14)
+
+- New `cognitive-bias` entry, evidence `peer-reviewed`: valuation of self-made products (Norton, Mochon & Ariely 2012), its completion boundary, the "I designed it myself" effect in mass customization (Franke, Schreier & Kaiser 2010), a conceptual replication (Sarstedt et al. 2017), and the debated mechanisms (competence, psychological ownership, self-concept). UX practice: completable setup and guided customization; discounting creators' ratings of their own designs; reading co-design ratings with care; no manufactured effort for retention.
+- The 2011 HBS working-paper version of the original article was read but its figures are not cited (they may differ from the published version).
+- Plate: build → finished → valued more, with a branch to failed or undone → effect fades; strip of proposed reasons.
+- Back-link from `endowment-effect`. All gates and suites PASS. Domain 2: 32 published, 11 within, 3 planned.
+- **Next:** `pareto-principle`.
+
+## Session 78 (cont.) — Pareto Principle published (2026-12-14)
+
+- New `rule-of-thumb` entry in `popular-ux-laws`, evidence `practitioner-recommendation`: 80/20 as a label, not a constant; the power-law share W = P^((α−2)/(α−1)) (Newman 2005, read in full); Pareto's income-distribution law (Persky 1992); testing claimed power laws (Clauset et al. 2009); fault concentration that shifts between releases (Fenton & Ohlsson 2000); search tools flattening sales concentration (Brynjolfsson et al. 2011). UX practice: Pareto charts of findings weighted by severity, re-measuring, not cutting the tail by default.
+- New formula module `lib/formulas/distribution.ts` with unit tests; the plate draws its curves and the top-20% shares from it.
+- The popular "80% of Italy's land" origin story (Laws of UX) is flagged as unconfirmed in the sources read.
+- Found and fixed a lint error (unescaped apostrophe) in the sunk-cost plate committed in `a1e198a`; earlier QA greps had shown only the test summary. `npm run check` exit code is now checked explicitly.
+- All gates and suites PASS. Domain 2: 33 published, 11 within, 2 planned.
+- **Next:** `parkinsons-law`.
+
+## Session 78 (cont.) — Parkinson's Law published (2026-12-14)
+
+- New `rule-of-thumb` entry in `popular-ux-laws`, evidence `practitioner-recommendation`: the satirical 1955 maxim (origin as reported by Laws of UX; essay not read), the excess-time effect carrying over to later tasks (Aronson & Gerard 1966; replication by Aronson & Landy 1967, title-level), the goal-setting reading (Bryan & Locke 1967, title-level), workload changing speed and quality within limits (KC & Terwiesch 2009; Tan & Netessine 2014), the planning fallacy as the opposing bias (Buehler, Griffin & Ross 1994) and project-scheduling models (Gutierrez & Kouvelis 1991). UX practice: keep task time within what users expect by removing work (prefill, autofill); no countdown pressure; realistic timeboxes from past durations.
+- Excluded: Ariely & Wertenbroch 2002 (retracted).
+- Plate: excess time carried over to a self-paced next task (lengths labelled illustrative) and a strip on the limits of pressure.
+- Back-link from `doherty-threshold`. All gates and suites PASS. Domain 2: 34 published, 11 within, 1 planned.
+- **Next:** `occams-razor` (last Block A topic); then ask the owner to approve the merge to `main`.
+
+## Session 78 (cont.) — Occam's Razor published; Block A complete (2026-12-14)
+
+- New `rule-of-thumb` entry in `popular-ux-laws`, evidence `practitioner-recommendation`: the razor as a tie-breaker among options that fit equally well; history and the loose tie to Ockham, parsimony versus elegance (Stanford Encyclopedia of Philosophy, Baker); Domingos's two razors (comprehensibility defended, accuracy not universal); overfitting and generalisability (Pitt & Myung 2002); Bayesian model comparison (MacKay 1992); preference for simple explanations (Lombrozo 2007); overlooked subtraction (Adams et al. 2021); feature fatigue (Thompson, Hamilton & Rust 2005). UX practice: subtraction audits, 'what can we remove?' in critique, staging essential complexity, testing simple explanations rather than stopping at them.
+- Plate: equal fit with two versus four causes, and the two readings.
+- Back-link from `teslers-law`. All gates and suites PASS.
+- **Block A complete:** Domain 2 has 35 published, 11 addressed within, 0 planned.
+- **Next:** ask the owner to approve the merge to `main` (go-live, D-138); then Block B.

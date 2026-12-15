@@ -53,14 +53,14 @@ export function SearchTrigger() {
         onClick={() => setOpen(true)}
         onPointerEnter={prefetchSearch}
         onFocus={prefetchSearch}
-        className="inline-flex h-10 w-full min-w-0 items-center gap-2.5 rounded-sm border border-rule bg-surface px-3 text-sm text-ink-3 shadow-card transition-colors hover:border-rule-strong hover:text-ink-2 sm:max-w-[28rem]"
+        className="field !flex min-w-0 items-center gap-2.5 text-left !text-ink-3 sm:max-w-[28rem]"
         aria-haspopup="dialog"
       >
         <Icon name="search" size={18} className="shrink-0" />
         <span className="truncate text-ink-3">
           Search<span className="hidden sm:inline"> concepts, formulas, methods…</span>
         </span>
-        <kbd className="ml-auto hidden rounded-xs border border-rule bg-soft px-1.5 font-mono text-[11px] leading-5 text-ink-3 md:inline">⌘K</kbd>
+        <kbd className="ml-auto hidden rounded-xs border border-rule bg-soft px-1.5 font-mono text-2xs leading-5 text-ink-3 md:inline">⌘K</kbd>
       </button>
       <dialog
         ref={dialog}
@@ -127,7 +127,7 @@ function SearchPanel({ onDone }: { onDone: () => void }) {
           placeholder="Search — e.g. Fitts, cognitive load, SUS, contrast"
           className="h-14 flex-1 bg-transparent text-lg outline-none placeholder:text-ink-3"
         />
-        <button type="button" onClick={onDone} className="text-sm text-ink-3 hover:text-ink">
+        <button type="button" onClick={onDone} className="btn btn-ghost btn-sm">
           Esc
         </button>
       </div>

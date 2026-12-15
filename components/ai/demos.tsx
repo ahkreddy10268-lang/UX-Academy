@@ -37,7 +37,7 @@ function useTimers() {
 }
 
 function AiLabel() {
-  return <span className="rounded-xs border border-rule-strong bg-soft px-1.5 py-px font-mono text-[10px] font-medium uppercase tracking-[0.08em] text-ink-2">AI-generated</span>;
+  return <span className="label rounded-xs border border-rule-strong bg-soft px-1.5 py-px !text-ink-2">AI-generated</span>;
 }
 
 function Bubble({ who, children }: { who: "you" | "ai"; children: ReactNode }) {
@@ -76,7 +76,7 @@ export function DemoFrame({ title, status, children, onReset }: { title: string;
           {[0, 1, 2].map((i) => (
             <span key={i} aria-hidden className="h-2 w-2 rounded-full bg-rule-strong" />
           ))}
-          <span className="ml-2 truncate font-mono text-[11px] text-ink-3">{title}</span>
+          <span className="ml-2 truncate font-mono text-2xs text-ink-3">{title}</span>
         </div>
         <div className="space-y-3 p-3 sm:p-4">{children}</div>
       </div>
@@ -126,7 +126,7 @@ function PromptsDemo() {
                       setStatus(`Suggestion placed in the composer: edit it or send.`);
                     }}
                   >
-                    <span className="font-mono text-[10px] uppercase tracking-[0.08em] text-ink-3">{s.kind} · </span>
+                    <span className="label">{s.kind} · </span>
                     {s.text}
                   </button>
                 </li>
@@ -676,7 +676,7 @@ function ApprovalDemo() {
               </span>
               <span className="min-w-0 flex-1 text-ink">
                 {s.text}
-                {s.risky && <span className="ml-1.5 rounded-xs border border-warn px-1 font-mono text-[10px] uppercase tracking-[0.06em] text-warn">needs approval · payment</span>}
+                {s.risky && <span className="label ml-1.5 rounded-xs border border-warn px-1 !text-warn">needs approval · payment</span>}
                 <span className="sr-only">{i < done ? " (done)" : ""}</span>
               </span>
               {phase === "preview" && !s.risky && (

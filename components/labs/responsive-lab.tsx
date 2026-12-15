@@ -36,7 +36,7 @@ export function ResponsiveLab() {
               <span className="formula tabular text-ink-2">{width}px</span>
             </label>
             <input id={id} type="range" min={320} max={1440} step={10} value={width} onChange={(e) => setWidth(Number(e.target.value))} className="mt-2 w-full" />
-            <div className="mt-1 flex justify-between text-[11px] text-ink-3">
+            <div className="mt-1 flex justify-between text-2xs text-ink-3">
               <span>320</span>
               <span>600</span>
               <span>1024</span>
@@ -77,7 +77,7 @@ export function ResponsiveLab() {
               </div>
             </div>
           </div>
-          {scale < 1 && <p className="mt-2 text-center text-[11px] text-ink-3">Shown at {Math.round(scale * 100)}% to fit</p>}
+          {scale < 1 && <p className="mt-2 text-center text-2xs text-ink-3">Shown at {Math.round(scale * 100)}% to fit</p>}
         </div>
       </div>
     </div>

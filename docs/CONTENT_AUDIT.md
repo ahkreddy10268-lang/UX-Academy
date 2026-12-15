@@ -315,3 +315,18 @@ Taxonomy structure unchanged (no topic added, removed, renamed or moved). Each d
 | Viability | Addressed within | `design-thinking` | Same D-129 candidate. The entry defines it (can the solution succeed and endure within real-world constraints?), lists Cagan's business-viability risks (channel, contracts and compliance, acquisition cost, monetisation, brand), corrects the 'viability = profit' misconception, and gives a scenario and a quiz item. |
 | Human-Centred Design | Addressed within | `user-centred-design` | The UCD entry already lists "Human-centred design (HCD, ISO term)" as an alternate name, explains the ISO 9241-210 human-centred design process, principles and activities, and the reason ISO prefers 'human-centred' (stakeholders beyond direct users), with a misconception and flashcard on the distinction. IDEO's different use of the term (human-centred design as a value orientation, design thinking as its application) is explained in `design-thinking`. A separate entry would duplicate UCD's process explanation. D-129's dependency chain (human-centred-design → co-design, participatory design, inclusive design) now runs through the UCD entry. |
 | History of HCI | Addressed within | `human-computer-interaction` | The HCI entry already gives the field's history in five sourced eras (vision, emergence around 1980, situated and distributed accounts, beyond the desktop, histories and framings) with a Level-2 timeline figure, competing framings and an attribution note on the limits of origin stories. A separate entry, with the sources that could be read, would repeat that account. The entry's two forward references to a planned history entry were rewritten, and its relation now points to `history-of-interface-design`, which covers interaction styles rather than the field. A fuller history (more non-US and women's contributions) remains a recorded gap for a future improvement pass. |
+
+## Session 2026-12-14 — v1.0 scope trims: coverage decisions (owner approval of D-135 changes)
+
+Taxonomy structure unchanged: no topic added, removed, renamed or moved. Each decision sets only `coveredBy` on an existing topic, whose host is published and was checked to explain it.
+
+| Topic | Decision | Host | Reason |
+|---|---|---|---|
+| Fechner's Law | Addressed within | `webers-law` | The Weber's law entry states Fechner's proposal: perceived magnitude grows with the logarithm of intensity. It names the extra assumption that proposal requires, and it shows that the two laws are logically independent (Algom 2021). It is also tied to Fechner throughout its explanation, practice and relations. A separate entry would repeat that comparison without new verified sources. |
+| POUR Principles | Addressed within | `wcag` | The WCAG entry defines the four principles and lists them in its key terms. It explains how WCAG 2.2 is layered (principles, then 13 guidelines, then success criteria) and already relates `pour` as the structure its criteria are organised under. The Accessibility foundations learning path keeps its `pour` step, which now resolves to the host. |
+
+Planned with the owner but not yet applied, because their hosts are unwritten:
+- `informed-consent` will be addressed within `research-ethics`.
+- `alignment`, `repetition` and `scale` (and, where the host truly teaches them, `balance`, `unity` and `variety`) will be addressed within `visual-design-principles`.
+
+Each `coveredBy` is set only after its host is published and checked.

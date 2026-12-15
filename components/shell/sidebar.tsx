@@ -27,7 +27,7 @@ function NavList({ pathname, collapsible, onNavigate }: { pathname: string; coll
     <div className="space-y-4">
       {navGroups.map((g) => (
         <div key={g.id}>
-          <p className={`label px-3 text-[0.6875rem] ${collapsible ? "collapse-hide" : ""}`} id={`nav-${g.id}-${collapsible ? "s" : "d"}`}>
+          <p className={`label px-3 ${collapsible ? "collapse-hide" : ""}`} id={`nav-${g.id}-${collapsible ? "s" : "d"}`}>
             {g.label}
           </p>
           {collapsible && <span aria-hidden className="collapse-show mx-auto my-1 block h-px w-6 bg-rule" />}
@@ -128,7 +128,7 @@ export function MobileNav() {
         aria-haspopup="dialog"
         aria-expanded={open}
         aria-controls="mobile-menu"
-        className="inline-flex h-10 items-center gap-2 rounded-sm px-2.5 text-sm font-medium text-ink-2 hover:bg-sunken hover:text-ink"
+        className="btn btn-ghost !px-2.5"
       >
         <Icon name="menu" />
         <span className="sr-only sm:not-sr-only">Menu</span>
@@ -151,7 +151,7 @@ export function MobileNav() {
                 type="button"
                 autoFocus
                 onClick={() => setOpen(false)}
-                className="inline-flex h-10 items-center gap-2 rounded-sm px-2.5 text-sm font-medium text-ink-2 hover:bg-sunken hover:text-ink"
+                className="btn btn-ghost !px-2.5"
               >
                 <Icon name="close" />
                 Close

@@ -11,6 +11,10 @@ import { DoubleDiamondProcess } from "./concepts/double-diamond";
 import { FittsAnatomy, FittsComparison } from "./concepts/fitts-law";
 import { PracticeModels } from "./concepts/power-law-of-practice";
 import { WeberMeasurement } from "./concepts/webers-law";
+import { FluencyJudgement } from "./concepts/cognitive-ease";
+import { ExposureCurves } from "./concepts/mere-exposure-effect";
+import { FatigueExplanations } from "./concepts/decision-fatigue";
+import { StatusQuoExplanations } from "./concepts/status-quo-bias";
 import { generalisedWeberThreshold, weberFraction, weberThreshold } from "@/lib/formulas/psychophysics";
 import { GestaltAnnotated, GestaltSpacing } from "./concepts/gestalt-principles";
 import { HeuristicDecision, HeuristicFlow } from "./concepts/heuristic-evaluation";
@@ -259,6 +263,90 @@ export const visualExplanations: VisualExplanation[] = [
     verification: "illustrative",
     sources: ["haigh-apthorp-bizo-2021", "penconek-2025"],
     Component: WeberMeasurement,
+  },
+  {
+    id: "cognitive-ease.judgement",
+    language: "sheet",
+    slug: "cognitive-ease",
+    type: "process",
+    method: "process",
+    level: 2,
+    title: "From processing ease to a possible judgement",
+    objective: "How processing conditions produce a feeling of fluency, how that feeling is interpreted, and how it can influence a judgement that knowledge, source evidence and context can qualify.",
+    takeaway: "Ease becomes a judgement only through interpretation, so the same feeling can be read as familiarity, truth or liking, and evidence about the claim or its source can outweigh it.",
+    summary: [
+      "Conceptual sketch, not a measured model. 1. Processing conditions: perceptual clarity, conceptual priming, simple wording, repetition and easy recall can each make processing smoother (Alter & Oppenheimer, 2009).",
+      "2. Felt fluency: the person experiences the processing as easy, or, without those conditions, as hard.",
+      "3. Interpretation: the feeling carries no label saying where it came from, so it is read as a signal, for example that the claim is familiar or true. Ease caused by repetition or presentation can be misattributed.",
+      "4. Possible judgement: statements can seem more true (Dechêne et al., 2010) and material more familiar, likeable or certain. These are tendencies, not rules.",
+      "Moderators: knowledge, source evidence and context can qualify or override the interpretation and the judgement; people can check claims against facts and sources in memory but do not always do so (Brashier & Marsh, 2020). Noticing why something feels easy may also reduce how much the feeling counts; that last step is the academy's interpretation, not tested in the sources cited.",
+    ],
+    verification: "content-checked",
+    sources: ["alter-oppenheimer-2009", "dechene-et-al-2010", "brashier-marsh-2020"],
+    Component: FluencyJudgement,
+  },
+  {
+    id: "mere-exposure-effect.curves",
+    language: "sheet",
+    slug: "mere-exposure-effect",
+    type: "comparison",
+    method: "comparison",
+    level: 2,
+    title: "Possible shapes of the exposure-liking relationship",
+    objective: "Compare the shapes the relationship between repeated exposure and liking can take, and the conditions that change the shape, without implying a universal curve or number.",
+    takeaway: "Liking can rise with exposure, level off, decline or barely change; the shape depends on the stimulus and procedure, so no fixed number of exposures follows from the research.",
+    summary: [
+      "Illustrative shapes, not data; the axes have no scale.",
+      "Rises, then levels off: ratings rose roughly with the logarithm of frequency in Zajonc's experiments, so early exposures made the biggest difference (Zajonc, 1968); product images showed a linear rise over the tested range (Hekkert et al., 2013).",
+      "Rises, then declines: across 268 curve estimates the average pattern was an inverted-U under particular conditions (Montoya et al., 2017).",
+      "Little change: Zajonc expected little or no effect for stimuli that are already very familiar (Zajonc, 1968).",
+      "Conditions that can change the shape: visual or auditory stimuli, exposure duration, sequence, when ratings are taken (Montoya et al., 2017), prior familiarity and attention to design (Hekkert et al., 2013). There is no universal peak or number of exposures.",
+    ],
+    verification: "illustrative",
+    sources: ["zajonc-1968", "montoya-et-al-2017", "hekkert-thurgood-whitfield-2013"],
+    Component: ExposureCurves,
+  },
+  {
+    id: "decision-fatigue.explanations",
+    language: "sheet",
+    slug: "decision-fatigue",
+    type: "conceptual",
+    method: "relationship",
+    level: 2,
+    title: "What is observed, and what might explain it",
+    objective: "Separate the observed shift toward less effortful decisions from the theories proposed to explain it and from context that can produce the same pattern.",
+    takeaway: "A late-session shift toward easier choices is an observation; resource depletion is not supported, and case order and session timing can produce the pattern without fatigue.",
+    summary: [
+      "1. Observed in some studies: later decisions shift toward less effortful options such as defaults, deferral or the status quo; supported in 45% of quantitatively tested cases in a review of healthcare studies (Maier et al., 2025).",
+      "2. Possible explanations, which are theories: resource depletion (ego depletion), which a 23-lab replication found close to zero (Hagger et al., 2016); and shifts in attention or motivation, which need testing. A concept analysis frames decision fatigue through ego depletion while noting doubts (Pignatiello et al., 2018).",
+      "3. Alternative explanations: non-random case order, sessions that end at a time limit and harder cases placed earlier can produce the same declining pattern without fatigue (Glöckner, 2016).",
+      "4. Context to record: time, order, workload and breaks; randomise order where fair, so that patterns can be tested.",
+      "Observed is not explained, and no fixed decision budget follows from the evidence.",
+    ],
+    verification: "content-checked",
+    sources: ["maier-et-al-2025", "hagger-et-al-2016", "pignatiello-martin-hickman-2018", "glockner-2016"],
+    Component: FatigueExplanations,
+  },
+  {
+    id: "status-quo-bias.explanations",
+    language: "sheet",
+    slug: "status-quo-bias",
+    type: "conceptual",
+    method: "relationship",
+    level: 2,
+    title: "Reasons to stay, and what people do",
+    objective: "Show the three families of reasons people stay with the current option, which of them are rational, and the outcomes a decision about the status quo can take.",
+    takeaway: "Some reasons to stay are rational; status quo bias is only the pull beyond what real costs justify, and it did not appear in every scenario tested.",
+    summary: [
+      "Rational decision making: real costs and risks of changing, such as switching costs, which were central to user resistance before a new enterprise system (Kim & Kankanhalli, 2009). These can justify staying.",
+      "Cognitive misperception: for example losses from changing weighing more than equal gains, and treating existence as a sign of goodness. The three families follow a review of status quo bias research (Godefroid et al., 2022).",
+      "Psychological commitment: for example consistency with past choices; in the information-systems study, colleagues' opinions and self-efficacy for change acted through switching costs (Kim & Kankanhalli, 2009).",
+      "Possible outcomes: stay with the status quo, switch, defer or delegate. Staying, deferring and delegating are forms of decision avoidance; status quo preservation reliably reduced regret in a meta-analysis (Han et al., 2023).",
+      "Staying is a bias only beyond what real costs justify, and the bias appeared in three of four replicated scenarios, not all (Xiao et al., 2021).",
+    ],
+    verification: "content-checked",
+    sources: ["xiao-et-al-2021", "kim-kankanhalli-2009", "godefroid-plattfaut-niehaves-2022", "han-quadflieg-ludwig-2023"],
+    Component: StatusQuoExplanations,
   },
   {
     id: "double-diamond.process",
@@ -999,6 +1087,10 @@ export const quickTakeaways: Record<string, string> = {
   "information-foraging-theory": "People weigh the gain they expect from a source against the cost of reaching it, judged from the cues in front of them: that estimate decides which link they follow, what they consume and when they leave.",
   "information-scent": "Scent is the visitor's estimate, made before the click, of whether a page will meet their need; judge a label by whether people reach the right page and find what they expected, not by how many click it.",
   "power-law-of-practice": "Practice usually makes a task faster, quickly at first and then more slowly towards a floor; the exact curve differs between people, so measure individuals and do not treat one curve as a law.",
+  "status-quo-bias": "People stay with the current option more than its merits explain, but many reasons to stay are rational; diagnose switching costs first, make change easy and reversible, and never exploit inertia.",
+  "decision-fatigue": "After many decisions people may choose more easily, but the evidence is mixed and the willpower explanation failed replication; remove unnecessary decisions, put important ones first and make easy options safe.",
+  "mere-exposure-effect": "Seeing something repeatedly can make people like it more, but the rise can level off or reverse and depends on the stimulus; liking is not trust, usability or quality, so measure each separately.",
+  "cognitive-ease": "Ease of processing feels like evidence but is not: it can make claims seem familiar, true or likeable, so design for real understanding and test comprehension and calibrated trust, not only how easy something felt.",
   "webers-law": "The smallest change people can notice tends to grow in proportion to the starting level, but only over a range and with a fraction that differs by sense and method: measure thresholds on the real device instead of assuming a value.",
   "postels-law": "Be flexible about harmless variation, precise about meaning, strict about safety and consistent in what you send: accept different formats of the same value, ask when meaning is unclear, and never let tolerance bypass validation.",
   "zeigarnik-effect": "Interrupted tasks are not generally remembered better, but people often return to them: save the work, show the next step and let people choose when to be reminded, rather than keeping them feeling unfinished.",

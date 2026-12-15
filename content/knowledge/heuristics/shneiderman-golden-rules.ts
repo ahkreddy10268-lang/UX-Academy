@@ -8,7 +8,7 @@ export default defineEntry({
   summary:
     "Eight principles of interface design from Ben Shneiderman's textbook Designing the User Interface — consistency, universal usability, feedback, closure, error prevention, reversal, user control and reduced memory load.",
   definition:
-    "Shneiderman's Eight Golden Rules are design principles presented in *Designing the User Interface* (first edition 1987) for building interactive systems that are learnable, efficient and controllable. In the sixth edition they are: strive for consistency; seek universal usability; offer informative feedback; design dialogs to yield closure; prevent errors; permit easy reversal of actions; keep users in control; and reduce short-term memory load. They are **principles**, intended to be interpreted and refined for each environment, not a checklist of testable rules.",
+    "Shneiderman's Eight Golden Rules are design principles presented in *Designing the User Interface* (first edition 1987) for building interactive systems that are learnable, efficient and controllable. In the sixth edition they are: strive for consistency; seek universal usability; offer informative feedback; design dialogs to yield closure; prevent errors; permit easy reversal of actions; keep users in control; and reduce short-term memory load {{src:shneiderman-golden-rules-page}}. They are **principles**, intended to be interpreted and refined for each environment, not a checklist of testable rules.",
   primaryType: "heuristic",
   secondaryTypes: ["principle"],
   domain: "heuristics",

@@ -5,7 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import { KnowledgeCard, type CardData } from "@/components/knowledge/knowledge-card";
 import { snippet, useSearch } from "@/components/search/use-search";
-import { DifficultyMark, EvidenceMark, TypeMark } from "@/components/ui/marks";
+import { DifficultyMark, EvidenceMark, StatusMark, TypeMark } from "@/components/ui/marks";
 import { catClass } from "@/lib/content/categories";
 import { Icon } from "@/components/shell/icons";
 import { DIFFICULTY_LABEL, EVIDENCE_LABEL, EVIDENCE_ORDER, TYPE_LABEL } from "@/lib/content/labels";
@@ -151,7 +151,7 @@ export function LibraryExplorer({
   const domainCounts = new Map(domains.map((d) => [d.id, docs.filter((x) => x.domain === d.id && x.status !== "planned").length]));
   const noFilters = !f.q && active === 0;
 
-  const control = "mt-1 h-10 w-full rounded-sm border border-line-control bg-surface px-2.5 text-sm";
+  const control = "field mt-1";
   const selects: [keyof Filters, string, string[][], boolean?][] = [
     ["domain", "Subject", [["", "All subjects"], ...domains.map((d) => [d.id, d.title])]],
     ["sub", "Subcategory", [["", f.domain ? "All subcategories" : "Choose a subject first"], ...subOptions.map((x) => [x.id, x.title])], !f.domain],
@@ -203,7 +203,7 @@ export function LibraryExplorer({
                 value={f.q}
                 onChange={(e) => set("q", e.target.value)}
                 placeholder="Titles, definitions, full text…"
-                className="h-11 w-full rounded-sm border border-line-control bg-surface pl-10 pr-3 text-base"
+                className="field field-lg !pl-10"
               />
             </div>
           </div>
@@ -212,7 +212,7 @@ export function LibraryExplorer({
               <label htmlFor={`${ids}-sort`} className="text-xs font-medium text-ink-2">
                 Sort
               </label>
-              <select id={`${ids}-sort`} className={`${control} h-11`} value={f.sort} onChange={(e) => set("sort", e.target.value as Sort)}>
+              <select id={`${ids}-sort`} className="field field-lg mt-1" value={f.sort} onChange={(e) => set("sort", e.target.value as Sort)}>
                 <option value="">{f.q.trim() ? "Best match" : "Title A–Z"}</option>
                 {Object.entries(SORT_LABEL)
                   .filter(([k]) => f.q.trim() || k !== "title")
@@ -223,7 +223,7 @@ export function LibraryExplorer({
                   ))}
               </select>
             </div>
-            <button type="button" onClick={() => setDrawer(true)} className="inline-flex h-11 items-center gap-2 rounded-sm border border-line-control bg-surface px-3 text-sm font-medium lg:hidden">
+            <button type="button" onClick={() => setDrawer(true)} className="btn btn-secondary !h-11 !px-3 lg:!hidden">
               <Icon name="filter" size={18} />
               Filters{active ? ` (${active})` : ""}
             </button>
@@ -243,11 +243,11 @@ export function LibraryExplorer({
                       type="button"
                       aria-pressed={on}
                       onClick={() => set("domain", on ? "" : d.id)}
-                      className={`inline-flex h-9 items-center gap-2 rounded-full border px-3 text-sm transition-colors ${on ? "border-c bg-c-wash font-semibold text-c-ink" : "border-rule bg-surface text-ink-2 hover:border-rule-strong hover:text-ink"}`}
+                      className="chip h-9 hover:border-rule-strong hover:text-ink"
                     >
                       <span aria-hidden className="h-2 w-2 rounded-full bg-c" />
                       {d.short}
-                      <span className="tabular text-xs text-ink-3">{domainCounts.get(d.id)}</span>
+                      <span className="chip-count tabular">{domainCounts.get(d.id)}</span>
                     </button>
                   </li>
                 );
@@ -264,7 +264,7 @@ export function LibraryExplorer({
                 <li key={t.type} className="shrink-0">
                   <button type="button" aria-pressed={on} title={t.description} onClick={() => set("type", on ? "" : t.type)} className="chip h-9 hover:border-rule-strong hover:text-ink">
                     {t.label}
-                    <span className="tabular text-xs text-ink-3">{t.count}</span>
+                    <span className="chip-count tabular">{t.count}</span>
                   </button>
                 </li>
               );
@@ -287,7 +287,7 @@ export function LibraryExplorer({
             </p>
             <div className="flex items-center gap-3">
               {active > 0 && (
-                <button type="button" className="text-sm font-medium text-accent-ink hover:underline" onClick={clear}>
+                <button type="button" className="btn btn-text" onClick={clear}>
                   Clear {active} {active === 1 ? "filter" : "filters"}
                 </button>
               )}
@@ -298,7 +298,7 @@ export function LibraryExplorer({
                     type="button"
                     aria-pressed={f.view === v}
                     onClick={() => set("view", v)}
-                    className={`inline-flex h-8 items-center gap-1.5 rounded-xs px-2.5 ${f.view === v ? "bg-surface font-semibold text-accent-ink shadow-card" : "text-ink-2 hover:text-ink"}`}
+                    className="btn btn-ghost btn-sm !px-2.5"
                   >
                     <Icon name={v} size={16} />
                     {v === "grid" ? "Grid" : v === "list" ? "List" : "A–Z"}
@@ -345,6 +345,7 @@ export function LibraryExplorer({
                       <>
                         <p className="mt-1 max-w-read text-ink-2">{snip ?? d.summary}</p>
                         <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2">
+                          {d.status !== "published" && <StatusMark status={d.status} />}
                           {d.evidence && <EvidenceMark evidence={d.evidence} />}
                           {d.difficulty && <DifficultyMark level={d.difficulty} />}
                         </div>
@@ -409,14 +410,14 @@ export function LibraryExplorer({
         <div className="flex h-full flex-col">
           <div className="flex items-center justify-between border-b border-rule px-5 py-4">
             <p className="t-sub">Filters</p>
-            <button type="button" onClick={() => setDrawer(false)} className="h-9 rounded-sm px-3 text-sm font-medium hover:bg-sunken">
+            <button type="button" onClick={() => setDrawer(false)} className="btn btn-ghost btn-sm">
               Done
             </button>
           </div>
           <div className="flex-1 overflow-y-auto px-5 py-5">
             {filterFields("drawer", "stack")}
             {active > 0 && (
-              <button type="button" className="mt-5 text-sm font-medium text-accent-ink underline" onClick={clear}>
+              <button type="button" className="btn btn-text mt-5" onClick={clear}>
                 Clear {active} {active === 1 ? "filter" : "filters"}
               </button>
             )}

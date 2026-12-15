@@ -190,7 +190,7 @@ export function KnowledgeGraph({ nodes, edges, domains }: { nodes: GNode[]; edge
                   <circle r={r + 6} className="fill-transparent" />
                   <circle r={r} fill={n.planned ? "var(--surface)" : "var(--c)"} stroke={isFocus ? "var(--ink)" : n.planned ? "var(--ink-3)" : "var(--paper)"} strokeWidth={isFocus ? 3 : 1.4} />
                   {(!n.planned || isFocus || near) && (
-                    <text y={-r - 5} textAnchor="middle" className={`pointer-events-none text-[11px] ${isFocus ? "fill-accent-ink font-semibold" : "fill-ink-2"}`}>
+                    <text y={-r - 5} textAnchor="middle" className={`pointer-events-none text-2xs ${isFocus ? "fill-accent-ink font-semibold" : "fill-ink-2"}`}>
                       {n.title.length > 28 ? n.title.slice(0, 26) + "…" : n.title}
                     </text>
                   )}

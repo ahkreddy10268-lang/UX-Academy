@@ -69,7 +69,7 @@ function TopicRow({ t, q, typeLabel }: { t: MatchedTopic; q: string; typeLabel: 
           )}
           {t.coveredBy && <span className="block text-xs text-ink-3">Explained in {t.coveredBy.title} →</span>}
         </span>
-        <span className="text-[11px] uppercase tracking-[0.06em] text-ink-3">{typeLabel}</span>
+        <span className="text-2xs uppercase tracking-[0.06em] text-ink-3">{typeLabel}</span>
         <StatusTag status={t.status} />
       </Link>
     </li>
@@ -252,7 +252,7 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
   const toggleSub = (d: string) => (s: string) => (filtering ? setSearchClosed((x) => flip(x, `${d}/${s}`)) : setClosedSubs((x) => flip(x, `${d}/${s}`)));
 
   const shownTopics = visible.reduce((a, d) => a + d.subcategories.reduce((b, s) => b + s.topics.length, 0), 0);
-  const control = "mt-1 h-11 w-full rounded-sm border border-line-control bg-surface px-2.5 text-sm";
+  const control = "field field-lg mt-1";
 
   return (
     <div className="space-y-5">
@@ -271,7 +271,7 @@ export function AtlasExplorer({ atlas }: { atlas: Atlas }) {
                 onChange={(e) => onQuery(e.target.value)}
                 placeholder="Search domains, subcategories and topics…"
                 autoComplete="off"
-                className="h-11 w-full rounded-sm border border-line-control bg-surface pl-10 pr-3 text-base"
+                className="field field-lg !pl-10"
               />
             </div>
           </div>

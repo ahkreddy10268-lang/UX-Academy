@@ -23,7 +23,7 @@ export function VisualFigure({ v, headingLevel = 3 }: { v: VisualExplanation; he
           <span aria-hidden className="text-ink-3">·</span>
           <span className="text-ink-3">Level {v.level} · {v.level === 2 ? "detailed explanation" : v.level === 3 ? "interactive model" : "quick visual"}</span>
           {v.verification === "illustrative" && (
-            <span className="rounded-full border border-dashed border-planned-line px-2 py-px text-[11px] font-medium text-planned">Illustrative example</span>
+            <span className="rounded-full border border-dashed border-planned-line px-2 py-px text-2xs font-medium text-planned">Illustrative example</span>
           )}
         </p>
         <H id={`${v.id}-title`} className="t-sub mt-1.5 text-lg">

@@ -389,7 +389,7 @@ export default async function GuidePage({ params }: PageProps<"/guides/[id]">) {
                         <span className="formula mr-2 text-sm text-ink-3">{f.id}</span>
                         <span className="font-semibold text-ink">{f.screen}</span>
                       </span>
-                      <span className="justify-self-start rounded-xs border border-rule-strong px-1.5 py-0.5 font-mono text-[11px] text-ink sm:justify-self-end">
+                      <span className="justify-self-start rounded-xs border border-rule-strong px-1.5 py-0.5 font-mono text-2xs text-ink sm:justify-self-end">
                         Severity {f.severity} · {SEVERITY_LABEL[f.severity]}
                       </span>
                       <span className="text-sm text-ink-2 sm:col-span-2">

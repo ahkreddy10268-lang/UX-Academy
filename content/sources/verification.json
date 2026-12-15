@@ -33,6 +33,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "adams-et-al-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "People systematically overlook subtractive changes",
+    "registeredYear": 2021,
+    "registeredContainer": "Nature",
+    "similarity": 1
+  },
   "adobe-spectrum": {
     "status": "url-reachable",
     "checkedAt": "2026-11-06",
@@ -70,6 +78,14 @@
     "registeredContainer": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
+  "alter-oppenheimer-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Uniting the Tribes of Fluency to Form a Metacognitive Nation",
+    "registeredYear": 2009,
+    "registeredContainer": "Personality and Social Psychology Review",
+    "similarity": 1
+  },
   "amershi-et-al-2019": {
     "status": "doi-verified",
     "checkedAt": "2026-11-04",
@@ -84,6 +100,14 @@
     "registeredTitle": "Acquisition of cognitive skill.",
     "registeredYear": 1982,
     "registeredContainer": "Psychological Review",
+    "similarity": 1
+  },
+  "anderson-2003": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The psychology of doing nothing: Forms of decision avoidance result from reason and emotion.",
+    "registeredYear": 2003,
+    "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
   "anderson-2004": {
@@ -133,6 +157,46 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "arkes-ayton-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The sunk cost and Concorde effects: Are humans less rational than lower animals?",
+    "registeredYear": 1999,
+    "registeredContainer": "Psychological Bulletin",
+    "similarity": 1
+  },
+  "arkes-blumer-1985": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The psychology of sunk cost",
+    "registeredYear": 1985,
+    "registeredContainer": "Organizational Behavior and Human Decision Processes",
+    "similarity": 1
+  },
+  "aronson-gerard-1966": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Beyond Parkinson's law: The effect of excess time on subsequent performance.",
+    "registeredYear": 1966,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "aronson-landy-1967": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Further steps beyond Parkinson's Law: A replication and extension of the excess time effect",
+    "registeredYear": 1967,
+    "registeredContainer": "Journal of Experimental Social Psychology",
+    "similarity": 1
+  },
+  "ashraf-berry-shapiro-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Can Higher Prices Stimulate Product Use? Evidence from a Field Experiment in Zambia",
+    "registeredYear": 2010,
+    "registeredContainer": "American Economic Review",
+    "similarity": 1
   },
   "atkinson-shiffrin-1968": {
     "status": "doi-verified",
@@ -216,6 +280,11 @@
     "registeredYear": 1975,
     "registeredContainer": "Journal of Verbal Learning and Verbal Behavior",
     "similarity": 1
+  },
+  "baker-sep-simplicity": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-14",
+    "httpStatus": 200
   },
   "bangor-kortum-miller-2008": {
     "status": "doi-verified",
@@ -318,12 +387,44 @@
     "registeredContainer": "IEEE Transactions on Professional Communication",
     "similarity": 1
   },
+  "bornstein-1989": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Exposure and affect: Overview and meta-analysis of research, 1968–1987.",
+    "registeredYear": 1989,
+    "registeredContainer": "Psychological Bulletin",
+    "similarity": 1
+  },
+  "bornstein-dagostino-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Stimulus recognition and the mere exposure effect.",
+    "registeredYear": 1992,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "brashier-marsh-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Judging Truth",
+    "registeredYear": 2020,
+    "registeredContainer": "Annual Review of Psychology",
+    "similarity": 1
+  },
   "braun-clarke-2006": {
     "status": "doi-verified",
     "checkedAt": "2026-11-16",
     "registeredTitle": "Using thematic analysis in psychology",
     "registeredYear": 2006,
     "registeredContainer": "Qualitative Research in Psychology",
+    "similarity": 1
+  },
+  "brockner-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Escalation of Commitment to a Failing Course of Action: Toward Theoretical Progress",
+    "registeredYear": 1992,
+    "registeredContainer": "The Academy of Management Review",
     "similarity": 1
   },
   "brooke-1996": {
@@ -357,6 +458,30 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "brown-et-al-2024": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Meta-analysis of Empirical Estimates of Loss Aversion",
+    "registeredYear": 2024,
+    "registeredContainer": "Journal of Economic Literature",
+    "similarity": 1
+  },
+  "bryan-locke-1967": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Parkinson's Law as a goal-setting phenomenon",
+    "registeredYear": 1967,
+    "registeredContainer": "Organizational Behavior and Human Performance",
+    "similarity": 1
+  },
+  "brynjolfsson-hu-simester-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Goodbye Pareto Principle, Hello Long Tail: The Effect of Search Costs on the Concentration of Product Sales",
+    "registeredYear": 2011,
+    "registeredContainer": "Management Science",
+    "similarity": 1
+  },
   "budiu-2020-information-scent": {
     "status": "url-reachable",
     "checkedAt": "2026-11-20",
@@ -366,6 +491,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "buehler-griffin-ross-1994": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Exploring the \"planning fallacy\": Why people underestimate their task completion times.",
+    "registeredYear": 1994,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
   },
   "burmistrov-et-al-2015": {
     "status": "doi-verified",
@@ -554,6 +687,14 @@
     "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
+  "clauset-shalizi-newman-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Power-Law Distributions in Empirical Data",
+    "registeredYear": 2009,
+    "registeredContainer": "SIAM Review",
+    "similarity": 1
+  },
   "cloudscape-genai-follow-up": {
     "status": "url-reachable",
     "checkedAt": "2026-11-09",
@@ -583,6 +724,22 @@
     "registeredTitle": "A power primer.",
     "registeredYear": 1992,
     "registeredContainer": "Psychological Bulletin",
+    "similarity": 1
+  },
+  "composito-et-al-2025": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A meta-analysis of query theory, a psychological process account of framing effects",
+    "registeredYear": 2025,
+    "registeredContainer": "Journal of Risk and Uncertainty",
+    "similarity": 1
+  },
+  "conlon-garland-1993": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "THE ROLE OF PROJECT COMPLETION INFORMATION IN RESOURCE ALLOCATION DECISIONS.",
+    "registeredYear": 1993,
+    "registeredContainer": "Academy of Management Journal",
     "similarity": 1
   },
   "conrad-et-al-2010": {
@@ -650,6 +807,22 @@
     "checkedAt": "2026-11-11",
     "httpStatus": 200
   },
+  "dahl-moreau-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Thinking inside the Box: Why Consumers Enjoy Constrained Creative Experiences",
+    "registeredYear": 2007,
+    "registeredContainer": "Journal of Marketing Research",
+    "similarity": 1
+  },
+  "danziger-levav-avnaim-pesso-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Extraneous factors in judicial decisions",
+    "registeredYear": 2011,
+    "registeredContainer": "Proceedings of the National Academy of Sciences",
+    "similarity": 1
+  },
   "davis-1989": {
     "status": "doi-verified",
     "checkedAt": "2026-11-19",
@@ -664,6 +837,14 @@
     "registeredTitle": "Cognitive load theory, educational research, and instructional design: some food for thought",
     "registeredYear": 2009,
     "registeredContainer": "Instructional Science",
+    "similarity": 1
+  },
+  "dechene-et-al-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The Truth About the Truth: A Meta-Analytic Review of the Truth Effect",
+    "registeredYear": 2009,
+    "registeredContainer": "Personality and Social Psychology Review",
     "similarity": 1
   },
   "defra-research-methods": {
@@ -723,6 +904,14 @@
     "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
+  "ditto-et-al-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "At Least Bias Is Bipartisan: A Meta-Analytic Comparison of Partisan Bias in Liberals and Conservatives",
+    "registeredYear": 2018,
+    "registeredContainer": "Perspectives on Psychological Science",
+    "similarity": 1
+  },
   "dixon-et-al-2024": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -740,6 +929,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-17",
     "httpStatus": 200
+  },
+  "domingos-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Role of Occam's Razor in Knowledge Discovery",
+    "registeredYear": 1999,
+    "registeredContainer": "Data Mining and Knowledge Discovery",
+    "similarity": 1
   },
   "dschool-bootleg": {
     "status": "url-reachable",
@@ -771,6 +968,14 @@
     "checkedAt": "2026-11-19",
     "httpStatus": 200
   },
+  "eidelman-crandall-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Bias in Favor of the Status Quo",
+    "registeredYear": 2012,
+    "registeredContainer": "Social and Personality Psychology Compass",
+    "similarity": 1
+  },
   "engelbart-1962": {
     "status": "url-reachable",
     "checkedAt": "2026-11-04",
@@ -787,6 +992,22 @@
     "registeredTitle": "A research center for augmenting human intellect",
     "registeredYear": 1968,
     "registeredContainer": "Proceedings of the December 9-11, 1968, fall joint computer conference, part I on - AFIPS '68 (Fall, part I)",
+    "similarity": 1
+  },
+  "epley-gilovich-2006": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Anchoring-and-Adjustment Heuristic: Why the Adjustments Are Insufficient",
+    "registeredYear": 2006,
+    "registeredContainer": "Psychological Science",
+    "similarity": 1
+  },
+  "ericson-fuster-2014": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Endowment Effect",
+    "registeredYear": 2014,
+    "registeredContainer": "Annual Review of Economics",
     "similarity": 1
   },
   "ericsson-simon-1980": {
@@ -832,6 +1053,14 @@
     "registeredTitle": "Beyond the five-user assumption: Benefits of increased sample sizes in usability testing",
     "registeredYear": 2003,
     "registeredContainer": "Behavior Research Methods, Instruments, &amp; Computers",
+    "similarity": 1
+  },
+  "fenton-ohlsson-2000": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Quantitative analysis of faults and failures in a complex software system",
+    "registeredYear": 2000,
+    "registeredContainer": "IEEE Transactions on Software Engineering",
     "similarity": 1
   },
   "figma-component-properties": {
@@ -914,6 +1143,14 @@
     "checkedAt": "2026-11-24",
     "httpStatus": 200
   },
+  "folkes-1988": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Availability Heuristic and Perceived Risk",
+    "registeredYear": 1988,
+    "registeredContainer": "Journal of Consumer Research",
+    "similarity": 1
+  },
   "forlizzi-battarbee-2004": {
     "status": "doi-verified",
     "checkedAt": "2026-11-19",
@@ -930,12 +1167,36 @@
     "registeredContainer": "Journal of Marketing",
     "similarity": 1
   },
+  "franke-schreier-kaiser-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The “I Designed It Myself” Effect in Mass Customization",
+    "registeredYear": 2010,
+    "registeredContainer": "Management Science",
+    "similarity": 1
+  },
+  "frederick-mochon-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A scale distortion theory of anchoring.",
+    "registeredYear": 2012,
+    "registeredContainer": "Journal of Experimental Psychology: General",
+    "similarity": 1
+  },
   "fredrickson-kahneman-1993": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
     "registeredTitle": "Duration neglect in retrospective evaluations of affective episodes.",
     "registeredYear": 1993,
     "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "friedman-et-al-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Searching for the sunk cost fallacy",
+    "registeredYear": 2007,
+    "registeredContainer": "Experimental Economics",
     "similarity": 1
   },
   "frohlich-1993": {
@@ -977,6 +1238,22 @@
     "registeredContainer": "Communications of the ACM",
     "similarity": 1
   },
+  "furnham-boo-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A literature review of the anchoring effect",
+    "registeredYear": 2011,
+    "registeredContainer": "The Journal of Socio-Economics",
+    "similarity": 1
+  },
+  "gal-rucker-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Loss of Loss Aversion: Will It Loom Larger Than Its Gain?",
+    "registeredYear": 2018,
+    "registeredContainer": "Journal of Consumer Psychology",
+    "similarity": 1
+  },
   "galitz-2007": {
     "status": "url-reachable",
     "checkedAt": "2026-11-04",
@@ -1004,6 +1281,22 @@
     "registeredTitle": "Two storage mechanisms in free recall",
     "registeredYear": 1966,
     "registeredContainer": "Journal of Verbal Learning and Verbal Behavior",
+    "similarity": 1
+  },
+  "glockner-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The irrational hungry judge effect revisited: Simulations reveal that the magnitude of the effect is overestimated",
+    "registeredYear": 2016,
+    "registeredContainer": "Judgment and Decision Making",
+    "similarity": 1
+  },
+  "godefroid-plattfaut-niehaves-2022": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "How to measure the status quo bias? A review of current literature",
+    "registeredYear": 2022,
+    "registeredContainer": "Management Review Quarterly",
     "similarity": 1
   },
   "goldstein-cialdini-griskevicius-2008": {
@@ -1035,6 +1328,14 @@
     "registeredTitle": "Designing for usability:  key principles and what designers think",
     "registeredYear": 1985,
     "registeredContainer": "Communications of the ACM",
+    "similarity": 1
+  },
+  "gourville-soman-1998": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Payment Depreciation: the Behavioral Effects of Temporally Separating Payments From Consumption",
+    "registeredYear": 1998,
+    "registeredContainer": "Journal of Consumer Research",
     "similarity": 1
   },
   "govuk-agile-phases": {
@@ -1178,6 +1479,14 @@
     "registeredContainer": "European Journal of Epidemiology",
     "similarity": 1
   },
+  "grosfeld-nir-ronen-kozlovsky-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Pareto managerial principle: when does it apply?",
+    "registeredYear": 2007,
+    "registeredContainer": "International Journal of Production Research",
+    "similarity": 1
+  },
   "grossman-2009-learnability": {
     "status": "doi-verified",
     "checkedAt": "2026-11-16",
@@ -1218,6 +1527,22 @@
     "registeredContainer": "Field Methods",
     "similarity": 1
   },
+  "gutierrez-kouvelis-1991": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Parkinson's Law and Its Implications for Project Management",
+    "registeredYear": 1991,
+    "registeredContainer": "Management Science",
+    "similarity": 1
+  },
+  "hagger-et-al-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "A Multilab Preregistered Replication of the Ego-Depletion Effect",
+    "registeredYear": 2016,
+    "registeredContainer": "Perspectives on Psychological Science",
+    "similarity": 1
+  },
   "haigh-apthorp-bizo-2021": {
     "status": "doi-verified",
     "checkedAt": "2026-11-24",
@@ -1232,6 +1557,14 @@
     "registeredTitle": "Mental models and problem solving in using a calculator",
     "registeredYear": 1983,
     "registeredContainer": "Proceedings of the SIGCHI conference on Human Factors in Computing Systems  - CHI '83",
+    "similarity": 1
+  },
+  "han-quadflieg-ludwig-2023": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Decision avoidance and post-decision regret: A systematic review and meta-analysis",
+    "registeredYear": 2023,
+    "registeredContainer": "PLOS ONE",
     "similarity": 1
   },
   "harel-1987": {
@@ -1272,6 +1605,14 @@
     "registeredTitle": "Nasa-Task Load Index (NASA-TLX); 20 Years Later",
     "registeredYear": 2006,
     "registeredContainer": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
+    "similarity": 1
+  },
+  "hart-et-al-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Feeling validated versus being correct: A meta-analysis of selective exposure to information.",
+    "registeredYear": 2009,
+    "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
   "hart-staveland-1988": {
@@ -1358,12 +1699,28 @@
     "registeredContainer": "Journal of Educational Statistics",
     "similarity": 1
   },
+  "hekkert-thurgood-whitfield-2013": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The mere exposure effect for consumer products as a consequence of existing familiarity and controlled exposure",
+    "registeredYear": 2013,
+    "registeredContainer": "Acta Psychologica",
+    "similarity": 1
+  },
   "hennink-kaiser-2022": {
     "status": "doi-verified",
     "checkedAt": "2026-11-16",
     "registeredTitle": "Sample sizes for saturation in qualitative research: A systematic review of empirical tests",
     "registeredYear": 2022,
     "registeredContainer": "Social Science &amp; Medicine",
+    "similarity": 1
+  },
+  "hertwig-pachur-kurzenhauser-2005": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Judgments of Risk Frequencies: Tests of Possible Cognitive Mechanisms.",
+    "registeredYear": 2005,
+    "registeredContainer": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
     "similarity": 1
   },
   "hertzum-2009-thinking-aloud": {
@@ -1395,6 +1752,14 @@
     "registeredTitle": "On the Rate of Gain of Information",
     "registeredYear": 1952,
     "registeredContainer": "Quarterly Journal of Experimental Psychology",
+    "similarity": 1
+  },
+  "ho-png-reza-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Sunk Cost Fallacy in Driving the World’s Costliest Cars",
+    "registeredYear": 2018,
+    "registeredContainer": "Management Science",
     "similarity": 1
   },
   "hoekstra-et-al-2014": {
@@ -1536,6 +1901,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 403
   },
+  "isoni-loomes-sugden-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Willingness to Pay—Willingness to Accept Gap, the “Endowment Effect,” Subject Misconceptions, and Experimental Procedures for Eliciting Valuations: Comment",
+    "registeredYear": 2011,
+    "registeredContainer": "American Economic Review",
+    "similarity": 1
+  },
   "itti-koch-2001": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -1607,9 +1980,25 @@
     "registeredContainer": "Psychological Science",
     "similarity": 1
   },
+  "kahneman-knetsch-thaler-1990": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Experimental Tests of the Endowment Effect and the Coase Theorem",
+    "registeredYear": 1990,
+    "registeredContainer": "Journal of Political Economy",
+    "similarity": 1
+  },
+  "kahneman-knetsch-thaler-1991": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Anomalies: The Endowment Effect, Loss Aversion, and Status Quo Bias",
+    "registeredYear": 1991,
+    "registeredContainer": "Journal of Economic Perspectives",
+    "similarity": 1
+  },
   "kahneman-tversky-1979": {
     "status": "doi-verified",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-12-14",
     "registeredTitle": "Prospect Theory: An Analysis of Decision under Risk",
     "registeredYear": 1979,
     "registeredContainer": "Econometrica",
@@ -1639,6 +2028,22 @@
     "registeredContainer": "Educational Psychologist",
     "similarity": 1
   },
+  "kc-terwiesch-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Impact of Workload on Service Time and Patient Safety: An Econometric Analysis of Hospital Operations",
+    "registeredYear": 2009,
+    "registeredContainer": "Management Science",
+    "similarity": 1
+  },
+  "keil-mann-rai-2000": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Why Software Projects Escalate: An Empirical Analysis and Test of Four Theoretical Models1, 2",
+    "registeredYear": 2000,
+    "registeredContainer": "MIS Quarterly",
+    "similarity": 0.91
+  },
   "keiningham-et-al-2007": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -1665,6 +2070,14 @@
     "registeredContainer": "Cognitive Science",
     "similarity": 1
   },
+  "kim-kankanhalli-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Investigating User Resistance to Information Systems Implementation: A Status Quo Bias Perspective1",
+    "registeredYear": 2009,
+    "registeredContainer": "MIS Quarterly",
+    "similarity": 0.9
+  },
   "kimbell-2011": {
     "status": "doi-verified",
     "checkedAt": "2026-11-19",
@@ -1679,6 +2092,14 @@
     "registeredTitle": "The Goal-Gradient Hypothesis Resurrected: Purchase Acceleration, Illusionary Goal Progress, and Customer Retention",
     "registeredYear": 2006,
     "registeredContainer": "Journal of Marketing Research",
+    "similarity": 1
+  },
+  "klayman-ha-1987": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Confirmation, disconfirmation, and information in hypothesis testing.",
+    "registeredYear": 1987,
+    "registeredContainer": "Psychological Review",
     "similarity": 1
   },
   "kohavi-et-al-2009": {
@@ -1710,6 +2131,30 @@
     "registeredTitle": "An Evaluation of a Cognitive Theory of Response-Order Effects in Survey Measurement",
     "registeredYear": 1987,
     "registeredContainer": "Public Opinion Quarterly",
+    "similarity": 1
+  },
+  "kuhberger-1998-framing": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Influence of Framing on Risky Decisions: A Meta-analysis",
+    "registeredYear": 1998,
+    "registeredContainer": "Organizational Behavior and Human Decision Processes",
+    "similarity": 1
+  },
+  "kuhberger-2023-framing-review": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A systematic review of risky-choice framing effects",
+    "registeredYear": 2023,
+    "registeredContainer": "EXCLI Journal",
+    "similarity": 1
+  },
+  "kunda-1990": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The case for motivated reasoning.",
+    "registeredYear": 1990,
+    "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
   "kurosu-kashimura-1995": {
@@ -1747,6 +2192,14 @@
     "registeredTitle": "Development of an instrument for measuring different types of cognitive load",
     "registeredYear": 2013,
     "registeredContainer": "Behavior Research Methods",
+    "similarity": 1
+  },
+  "levin-schneider-gaeth-1998": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "All Frames Are Not Created Equal: A Typology and Critical Analysis of Framing Effects",
+    "registeredYear": 1998,
+    "registeredContainer": "Organizational Behavior and Human Decision Processes",
     "similarity": 1
   },
   "lewis-1994": {
@@ -1805,6 +2258,22 @@
     "registeredContainer": "International Journal of Human-Computer Interaction",
     "similarity": 1
   },
+  "li-maniadis-sedikides-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Anchoring in Economics: A Meta-Analysis of Studies on Willingness-To-Pay and Willingness-To-Accept",
+    "registeredYear": 2021,
+    "registeredContainer": "Journal of Behavioral and Experimental Economics",
+    "similarity": 1
+  },
+  "lichtenstein-et-al-1978": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Judged frequency of lethal events.",
+    "registeredYear": 1978,
+    "registeredContainer": "Journal of Experimental Psychology: Human Learning and Memory",
+    "similarity": 1
+  },
   "licklider-1960": {
     "status": "doi-verified",
     "checkedAt": "2026-11-04",
@@ -1813,12 +2282,28 @@
     "registeredContainer": "IRE Transactions on Human Factors in Electronics",
     "similarity": 1
   },
+  "lieder-et-al-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The anchoring bias reflects rational use of cognitive resources",
+    "registeredYear": 2017,
+    "registeredContainer": "Psychonomic Bulletin &amp; Review",
+    "similarity": 1
+  },
   "liedtka-2015": {
     "status": "doi-verified",
     "checkedAt": "2026-11-19",
     "registeredTitle": "Perspective: Linking Design Thinking with Innovation Outcomes through Cognitive Bias Reduction",
     "registeredYear": 2014,
     "registeredContainer": "Journal of Product Innovation Management",
+    "similarity": 1
+  },
+  "lilienfeld-ammirati-landfield-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Giving Debiasing Away: Can Psychological Research on Correcting Cognitive Errors Promote Human Welfare?",
+    "registeredYear": 2009,
+    "registeredContainer": "Perspectives on Psychological Science",
     "similarity": 1
   },
   "loewenstein-prelec-1993": {
@@ -1835,6 +2320,30 @@
     "registeredTitle": "Toward an instance theory of automatization.",
     "registeredYear": 1988,
     "registeredContainer": "Psychological Review",
+    "similarity": 1
+  },
+  "lombrozo-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Simplicity and probability in causal explanation",
+    "registeredYear": 2007,
+    "registeredContainer": "Cognitive Psychology",
+    "similarity": 1
+  },
+  "lord-lepper-preston-1984": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Considering the opposite: A corrective strategy for social judgment.",
+    "registeredYear": 1984,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "lord-ross-lepper-1979": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Biased assimilation and attitude polarization: The effects of prior theories on subsequently considered evidence.",
+    "registeredYear": 1979,
+    "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
   "lovinger-2012-content-modelling": {
@@ -1875,6 +2384,14 @@
     "registeredContainer": "IEEE Transactions on Visualization and Computer Graphics",
     "similarity": 1
   },
+  "mackay-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Bayesian Interpolation",
+    "registeredYear": 1992,
+    "registeredContainer": "Neural Computation",
+    "similarity": 1
+  },
   "mackenzie-1992": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -1899,6 +2416,14 @@
     "registeredContainer": "Memory &amp; Cognition",
     "similarity": 1
   },
+  "macleod-campbell-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Memory accessibility and probability judgments: An experimental evaluation of the availability heuristic.",
+    "registeredYear": 1992,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
   "madrian-shea-2001": {
     "status": "doi-verified",
     "checkedAt": "2026-11-20",
@@ -1913,6 +2438,14 @@
     "registeredTitle": "State of the Art on the Cognitive Walkthrough Method, Its Variants and Evolutions",
     "registeredYear": 2010,
     "registeredContainer": "International Journal of Human–Computer Interaction",
+    "similarity": 1
+  },
+  "maier-et-al-2025": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Systematic review of the effects of decision fatigue in healthcare professionals on medical decision-making",
+    "registeredYear": 2025,
+    "registeredContainer": "Health Psychology Review",
     "similarity": 1
   },
   "mailchimp-voice-and-tone": {
@@ -1932,6 +2465,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
     "httpStatus": 200
+  },
+  "marsh-kanngiesser-hood-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "When and how does labour lead to love? The ontogeny and mechanisms of the IKEA effect",
+    "registeredYear": 2018,
+    "registeredContainer": "Cognition",
+    "similarity": 1
   },
   "masicampo-baumeister-2011-executive": {
     "status": "doi-verified",
@@ -1960,6 +2501,14 @@
     "registeredTitle": "Nine Ways to Reduce Cognitive Load in Multimedia Learning",
     "registeredYear": 2003,
     "registeredContainer": "Educational Psychologist",
+    "similarity": 1
+  },
+  "mcafee-mialon-mialon-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "DO SUNK COSTS MATTER?",
+    "registeredYear": 2010,
+    "registeredContainer": "Economic Inquiry",
     "similarity": 1
   },
   "mcdonald-2012-think-aloud-survey": {
@@ -2030,6 +2579,14 @@
     "checkedAt": "2026-11-24",
     "httpStatus": 200
   },
+  "mercier-sperber-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Why do humans reason? Arguments for an argumentative theory",
+    "registeredYear": 2011,
+    "registeredContainer": "Behavioral and Brain Sciences",
+    "similarity": 1
+  },
   "microsoft-style-top-10": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -2067,6 +2624,22 @@
     "registeredContainer": "Emotion",
     "similarity": 1
   },
+  "mochon-norton-ariely-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Bolstering and restoring feelings of competence via the IKEA effect",
+    "registeredYear": 2012,
+    "registeredContainer": "International Journal of Research in Marketing",
+    "similarity": 1
+  },
+  "mohanani-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Cognitive Biases in Software Engineering: A Systematic Mapping Study",
+    "registeredYear": 2020,
+    "registeredContainer": "IEEE Transactions on Software Engineering",
+    "similarity": 1
+  },
   "molich-et-al-2004": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -2081,6 +2654,22 @@
     "registeredTitle": "Improving a human-computer dialogue",
     "registeredYear": 1990,
     "registeredContainer": "Communications of the ACM",
+    "similarity": 1
+  },
+  "monahan-murphy-zajonc-2000": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Subliminal Mere Exposure: Specific, General, and Diffuse Effects",
+    "registeredYear": 2000,
+    "registeredContainer": "Psychological Science",
+    "similarity": 1
+  },
+  "montoya-et-al-2017": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "A re-examination of the mere exposure effect: The influence of repeated exposure on recognition, familiarity, and liking.",
+    "registeredYear": 2017,
+    "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
   "moran-2016-desirability-toolkit": {
@@ -2098,6 +2687,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "moreau-bonney-herd-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "It's the thought (and the Effort) That Counts: How Customizing for others Differs from Customizing for Oneself",
+    "registeredYear": 2011,
+    "registeredContainer": "Journal of Marketing",
+    "similarity": 1
+  },
   "ms-azure-monitor-heart": {
     "status": "url-reachable",
     "checkedAt": "2026-11-17",
@@ -2114,6 +2711,14 @@
     "registeredTitle": "Social Influence Bias: A Randomized Experiment",
     "registeredYear": 2013,
     "registeredContainer": "Science",
+    "similarity": 1
+  },
+  "muhmenthaler-meier-2026": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The disfluency effect revisited: processing demands moderate memory performance",
+    "registeredYear": 2026,
+    "registeredContainer": "Memory",
     "similarity": 1
   },
   "mui-overview": {
@@ -2135,6 +2740,14 @@
     "registeredTitle": "The serial position effect of free recall.",
     "registeredYear": 1962,
     "registeredContainer": "Journal of Experimental Psychology",
+    "similarity": 1
+  },
+  "mussweiler-strack-1999": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Hypothesis-Consistent Testing and Semantic Priming in the Anchoring Paradigm: A Selective Accessibility Model",
+    "registeredYear": 1999,
+    "registeredContainer": "Journal of Experimental Social Psychology",
     "similarity": 1
   },
   "myers-1985": {
@@ -2167,6 +2780,22 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-24",
     "httpStatus": 200
+  },
+  "newman-2005": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Power laws, Pareto distributions and Zipf's law",
+    "registeredYear": 2005,
+    "registeredContainer": "Contemporary Physics",
+    "similarity": 1
+  },
+  "nickerson-1998": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises",
+    "registeredYear": 1998,
+    "registeredContainer": "Review of General Psychology",
+    "similarity": 1
   },
   "nielsen-1992-heuristic": {
     "status": "doi-verified",
@@ -2493,6 +3122,14 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "norton-mochon-ariely-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The IKEA effect: When labor leads to love",
+    "registeredYear": 2011,
+    "registeredContainer": "Journal of Consumer Psychology",
+    "similarity": 1
+  },
   "nunes-dreze-2006": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -2530,6 +3167,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "oppenheimer-2008": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "The secret life of fluency",
+    "registeredYear": 2008,
+    "registeredContainer": "Trends in Cognitive Sciences",
+    "similarity": 1
   },
   "ovsiankina-1928": {
     "status": "doi-verified",
@@ -2581,6 +3226,14 @@
     "registeredContainer": "Proceedings of the Royal Society of London",
     "similarity": 1
   },
+  "peck-shu-2009": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Effect of Mere Touch on Perceived Ownership",
+    "registeredYear": 2009,
+    "registeredContainer": "Journal of Consumer Research",
+    "similarity": 1
+  },
   "penconek-2025": {
     "status": "doi-verified",
     "checkedAt": "2026-11-24",
@@ -2593,6 +3246,30 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
     "httpStatus": 200
+  },
+  "persky-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Retrospectives: Pareto's Law",
+    "registeredYear": 1992,
+    "registeredContainer": "Journal of Economic Perspectives",
+    "similarity": 1
+  },
+  "pierce-kostova-dirks-2003": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The State of Psychological Ownership: Integrating and Extending a Century of Research",
+    "registeredYear": 2003,
+    "registeredContainer": "Review of General Psychology",
+    "similarity": 1
+  },
+  "pignatiello-martin-hickman-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Decision fatigue: A conceptual analysis",
+    "registeredYear": 2018,
+    "registeredContainer": "Journal of Health Psychology",
+    "similarity": 1
   },
   "pirolli-2007": {
     "status": "doi-verified",
@@ -2609,6 +3286,14 @@
     "registeredContainer": "Psychological Review",
     "similarity": 1
   },
+  "pitt-myung-2002": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "When a good fit can be bad",
+    "registeredYear": 2002,
+    "registeredContainer": "Trends in Cognitive Sciences",
+    "similarity": 1
+  },
   "plain-what-is-plain-language": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -2623,6 +3308,30 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-12",
     "httpStatus": 200
+  },
+  "plott-zeiler-2005": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Willingness to Pay–Willingness to Accept Gap, the “Endowment Effect,” Subject Misconceptions, and Experimental Procedures for Eliciting Valuations",
+    "registeredYear": 2005,
+    "registeredContainer": "American Economic Review",
+    "similarity": 1
+  },
+  "plott-zeiler-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Exchange Asymmetries Incorrectly Interpreted as Evidence of Endowment Effect Theory and Prospect Theory?",
+    "registeredYear": 2007,
+    "registeredContainer": "American Economic Review",
+    "similarity": 1
+  },
+  "plott-zeiler-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Willingness to Pay—Willingness to Accept Gap, the “Endowment Effect,” Subject Misconceptions, and Experimental Procedures for Eliciting Valuations: Reply",
+    "registeredYear": 2011,
+    "registeredContainer": "American Economic Review",
+    "similarity": 1
   },
   "polson-et-al-1992": {
     "status": "doi-verified",
@@ -2715,6 +3424,22 @@
     "checkedAt": "2026-11-11",
     "registeredTitle": "Human Error",
     "registeredYear": 1990,
+    "similarity": 1
+  },
+  "reb-connolly-2007": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Possession, feelings of ownership and the endowment effect",
+    "registeredYear": 2007,
+    "registeredContainer": "Judgment and Decision Making",
+    "similarity": 1
+  },
+  "reber-schwarz-winkielman-2004": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Processing Fluency and Aesthetic Pleasure: Is Beauty in the Perceiver's Processing Experience?",
+    "registeredYear": 2004,
+    "registeredContainer": "Personality and Social Psychology Review",
     "similarity": 1
   },
   "redelmeier-kahneman-1996": {
@@ -2834,6 +3559,14 @@
     "registeredContainer": "Interacting with Computers",
     "similarity": 1
   },
+  "roth-robbert-straus-2015": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "On the sunk-cost effect in economic decision-making: a meta-analytic review",
+    "registeredYear": 2014,
+    "registeredContainer": "Business Research",
+    "similarity": 1
+  },
   "rugg-mcgeorge-1997": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -2864,6 +3597,22 @@
     "registeredTitle": "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market",
     "registeredYear": 2006,
     "registeredContainer": "Science",
+    "similarity": 1
+  },
+  "samuelson-zeckhauser-1988": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Status quo bias in decision making",
+    "registeredYear": 1988,
+    "registeredContainer": "Journal of Risk and Uncertainty",
+    "similarity": 1
+  },
+  "sarstedt-neubert-barth-2017": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The IKEA Effect. A Conceptual Replication",
+    "registeredYear": 2017,
+    "registeredContainer": "Journal of Marketing Behavior",
     "similarity": 1
   },
   "sauro-lewis-2005": {
@@ -2904,6 +3653,22 @@
     "registeredTitle": "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload",
     "registeredYear": 2010,
     "registeredContainer": "Journal of Consumer Research",
+    "similarity": 1
+  },
+  "schley-weingarten-2026": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Fifty Years of Anchoring Effects: A Theoretical Reintegration and Meta-Analysis",
+    "registeredYear": 2026,
+    "registeredContainer": "Management Science",
+    "similarity": 1
+  },
+  "schwarz-et-al-1991": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Ease of retrieval as information: Another look at the availability heuristic.",
+    "registeredYear": 1991,
+    "registeredContainer": "Journal of Personality and Social Psychology",
     "similarity": 1
   },
   "seckler-2014-web-forms": {
@@ -3029,6 +3794,22 @@
     "checkedAt": "2026-11-04",
     "httpStatus": 200
   },
+  "snyder-swann-1978": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Hypothesis-testing processes in social interaction.",
+    "registeredYear": 1978,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "soman-2001": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The mental accounting of sunk time costs: why time is not like money",
+    "registeredYear": 2001,
+    "registeredContainer": "Journal of Behavioral Decision Making",
+    "similarity": 1
+  },
   "sonderegger-sauer-2010": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -3073,6 +3854,14 @@
     "registeredYear": 1973,
     "registeredContainer": "Quarterly Journal of Experimental Psychology",
     "similarity": 0.67
+  },
+  "staw-1976": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Knee-deep in the big muddy: a study of escalating commitment to a chosen course of action",
+    "registeredYear": 1976,
+    "registeredContainer": "Organizational Behavior and Human Performance",
+    "similarity": 1
   },
   "storybook-interaction-tests": {
     "status": "url-reachable",
@@ -3139,15 +3928,47 @@
     "checkedAt": "2026-11-11",
     "httpStatus": 200
   },
+  "tan-netessine-2014": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "When Does the Devil Make Work? An Empirical Study of the Impact of Workload on Worker Productivity",
+    "registeredYear": 2014,
+    "registeredContainer": "Management Science",
+    "similarity": 1
+  },
   "tanstack-virtual": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
   },
+  "taylor-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Disfluent difficulties are not desirable difficulties: the (lack of) effect of Sans Forgetica on memory",
+    "registeredYear": 2020,
+    "registeredContainer": "Memory",
+    "similarity": 1
+  },
   "tesler-nomodes": {
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
     "httpStatus": 200
+  },
+  "thaler-1980": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Toward a positive theory of consumer choice",
+    "registeredYear": 1980,
+    "registeredContainer": "Journal of Economic Behavior &amp; Organization",
+    "similarity": 1
+  },
+  "thompson-hamilton-rust-2005": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Feature Fatigue: When Product Capabilities Become Too Much of a Good Thing",
+    "registeredYear": 2005,
+    "registeredContainer": "Journal of Marketing Research",
+    "similarity": 1
   },
   "tokens-studio-docs": {
     "status": "url-reachable",
@@ -3178,10 +3999,66 @@
     "registeredContainer": "Cognitive Psychology",
     "similarity": 1
   },
+  "troye-supphellen-2012": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Consumer Participation in Coproduction: “I Made it Myself” Effects on Consumers’ Sensory Perceptions and Evaluations of Outcome and Input Product",
+    "registeredYear": 2012,
+    "registeredContainer": "Journal of Marketing",
+    "similarity": 1
+  },
   "tufte-1983": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "tuncel-hammitt-2014": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A new meta-analysis on the WTP/WTA disparity",
+    "registeredYear": 2014,
+    "registeredContainer": "Journal of Environmental Economics and Management",
+    "similarity": 1
+  },
+  "tversky-kahneman-1973": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Availability: A heuristic for judging frequency and probability",
+    "registeredYear": 1973,
+    "registeredContainer": "Cognitive Psychology",
+    "similarity": 1
+  },
+  "tversky-kahneman-1974": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Judgment under Uncertainty: Heuristics and Biases: Biases in judgments reveal some heuristics of thinking under uncertainty.",
+    "registeredYear": 1974,
+    "registeredContainer": "Science",
+    "similarity": 1
+  },
+  "tversky-kahneman-1981": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The Framing of Decisions and the Psychology of Choice",
+    "registeredYear": 1981,
+    "registeredContainer": "Science",
+    "similarity": 1
+  },
+  "tversky-kahneman-1991": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Loss Aversion in Riskless Choice: A Reference-Dependent Model",
+    "registeredYear": 1991,
+    "registeredContainer": "The Quarterly Journal of Economics",
+    "similarity": 1
+  },
+  "tversky-kahneman-1992": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Advances in prospect theory: Cumulative representation of uncertainty",
+    "registeredYear": 1992,
+    "registeredContainer": "Journal of Risk and Uncertainty",
+    "similarity": 1
   },
   "typescript-narrowing": {
     "status": "url-reachable",
@@ -3457,6 +4334,22 @@
     "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
+  "walasek-mullett-stewart-2024": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "A meta-analysis of loss aversion in risky contexts",
+    "registeredYear": 2024,
+    "registeredContainer": "Journal of Economic Psychology",
+    "similarity": 1
+  },
+  "wason-1960": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "On the Failure to Eliminate Hypotheses in a Conceptual Task",
+    "registeredYear": 1960,
+    "registeredContainer": "Quarterly Journal of Experimental Psychology",
+    "similarity": 1
+  },
   "wdo-industrial-design-definition": {
     "status": "url-reachable",
     "checkedAt": "2026-11-19",
@@ -3498,6 +4391,14 @@
     "registeredTitle": "Post-power law of practice: Comparing static and dynamical models of skill acquisition.",
     "registeredYear": 2026,
     "registeredContainer": "Journal of Experimental Psychology: Human Perception and Performance",
+    "similarity": 1
+  },
+  "weingarten-hutchinson-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "Does ease mediate the ease-of-retrieval effect? A meta-analysis.",
+    "registeredYear": 2018,
+    "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
   "weiser-1991": {
@@ -3578,6 +4479,22 @@
     "registeredContainer": "Research in Engineering Design",
     "similarity": 1
   },
+  "xiao-et-al-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Revisiting status quo bias: Replication of Samuelson and Zeckhauser (1988)‎",
+    "registeredYear": 2021,
+    "registeredContainer": "Meta-Psychology",
+    "similarity": 1
+  },
+  "yagi-kasagi-inoue-2023": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "A review of the theoretical models of processing fluency",
+    "registeredYear": 2023,
+    "registeredContainer": "The Japanese journal of psychology",
+    "similarity": 1
+  },
   "yonelinas-2002": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -3586,12 +4503,36 @@
     "registeredContainer": "Journal of Memory and Language",
     "similarity": 1
   },
+  "yoon-fong-dimoka-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-14",
+    "registeredTitle": "The robustness of anchoring effects on preferential judgments",
+    "registeredYear": 2019,
+    "registeredContainer": "Judgment and Decision Making",
+    "similarity": 1
+  },
   "young-1981": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
     "registeredTitle": "The machine inside the machine: users' models of pocket calculators",
     "registeredYear": 1981,
     "registeredContainer": "International Journal of Man-Machine Studies",
+    "similarity": 1
+  },
+  "zajonc-1968": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Attitudinal effects of mere exposure.",
+    "registeredYear": 1968,
+    "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "zajonc-2001": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-04",
+    "registeredTitle": "Mere Exposure: A Gateway to the Subliminal",
+    "registeredYear": 2001,
+    "registeredContainer": "Current Directions in Psychological Science",
     "similarity": 1
   },
   "zeigarnik-1927": {

@@ -54,7 +54,7 @@ export default defineEntry({
       ],
       howItWorks: [
         "A description establishes a reference point and makes some aspects of the outcomes more accessible than others. In prospect theory, outcomes are evaluated as gains or losses relative to a reference point; this can help explain risky-choice framing, but it is not a complete account of every framing effect {{src:kahneman-tversky-1979}} {{src:tversky-kahneman-1992}}.",
-        "The wording and order of information can also affect which thoughts a person retrieves first. Query theory models preference construction as a sequence of memory queries; a 2025 meta-analysis found a small effect of decision frame on query order across its included studies {{src:composito-et-al-2025}}.",
+        "The wording and order of information can also affect which thoughts a person retrieves first. Query theory models preference construction as a sequence of memory queries; a 2025 meta-analysis found that the decision frame changed query order across its included studies, and that query order partly mediated the frame's effect on choice {{src:composito-et-al-2025}}.",
         "The same person may also interpret a frame through prior knowledge, trust, numeracy, goals, culture, emotional state and the interface context. These factors can moderate an effect, so a result in one task does not guarantee the same result in another."
       ],
       implementation: [
@@ -73,15 +73,15 @@ export default defineEntry({
     },
     advanced: {
       explanation: [
-        "Framing research is heterogeneous. A synthesis of risky-choice studies by Kühberger (1998) drew on 136 empirical papers, nearly 30,000 participants and 230 effect sizes. It found a framing effect overall, but the magnitude varied with study design, including the way the frame was manipulated and whether the outcome was a choice or a judgement {{src:kuhberger-1998-framing}}.",
+        "Framing research is heterogeneous. Kühberger's 1998 meta-analysis was probably the first comprehensive synthesis of risky-choice framing {{src:kuhberger-1998-framing}}. His 2023 review describes it as summarising over 100 studies with well over 200 effect sizes from about 30,000 participants, with a sample-weighted mean effect between framing conditions of d = .31 that was not corrected for possible publication bias. The same review lists the many ways studies vary: how the risk is manipulated, the nature of the framing manipulation, the response mode, and whether framing is varied between or within participants {{src:kuhberger-2023-framing-review}}.",
         "Levin, Schneider and Gaeth's typology is an important classification safeguard: risky-choice, attribute and goal framing differ in task structure and likely process. A meta-analysis of risky-choice frames should not be used as a universal estimate for attribute wording or persuasive goal messages {{src:levin-schneider-gaeth-1998}}.",
-        "Kühberger's 2023 systematic review places risky-choice framing within a broader family of designs and theories. It cautions against treating a framing effect as automatic proof of irrationality: description invariance is a useful benchmark, but context and cognitive processing help determine what a frame communicates {{src:kuhberger-2023-framing-review}}.",
-        "Composto and colleagues' 2025 meta-analysis examined query theory as a process account. Across 27 papers reviewed, its query-order analysis included 33 effect sizes from 29 studies and 25 papers (N = 11,202), finding a small frame effect on query order (d = 0.34, 95% CI [0.27, 0.41]). The authors report partial mediation through query order and content; this supports one process account in the tested domains, not a universal mechanism for all frames {{src:composito-et-al-2025}}."
+        "Kühberger's 2023 systematic review summarises the research designs, the size and robustness of the effects reported for them, and the theoretical accounts. Its central point is that framing effects point to the adaptiveness of the processes behind judgement and choice rather than simply showing irrationality: the choice of description carries information, so a failure of description invariance is weak evidence of irrationality on its own {{src:kuhberger-2023-framing-review}}.",
+        "Composto and colleagues' 2025 meta-analysis examined query theory as a process account, synthesising 27 papers on risky, intertemporal and multi-attribute choice. The decision frame affected the order in which people queried their reasons (d = 0.34, 95% CI [0.27, 0.41], n = 11,202); query order and content partially mediated the effect of frame on choice; and manipulating query order reduced the frame effect on choice from d = 0.92 to d = 0.39. This supports one process account in the tested domains, not a universal mechanism for all frames {{src:composito-et-al-2025}}."
       ],
       evidence: [
         "The original risky-choice demonstration showed different risk preferences under logically equivalent gain and loss descriptions, using separate participant groups {{src:tversky-kahneman-1981}}.",
-        "The 1998 meta-analysis found an overall framing effect in risky-choice studies, while documenting meaningful variation across study designs and outcome measures {{src:kuhberger-1998-framing}}.",
-        "The 2025 query-theory meta-analysis found a small frame effect on query order and evidence consistent with partial mediation in the included tasks; it does not establish query theory as the sole mechanism {{src:composito-et-al-2025}}."
+        "The 1998 meta-analysis found an overall framing effect in risky-choice studies (as reported in the 2023 review, d = .31 without a publication-bias correction), and later reviews describe wide variation in designs and procedures across this literature {{src:kuhberger-1998-framing}} {{src:kuhberger-2023-framing-review}}.",
+        "The 2025 query-theory meta-analysis found a frame effect on query order (d = 0.34) and partial mediation in the included tasks; it does not establish query theory as the sole mechanism {{src:composito-et-al-2025}}."
       ],
       debates: [
         "**Normative benchmark versus real communication.** Equivalent descriptions should not change preferences under description invariance, but many real messages are not equivalent: the frame can reveal a meaningful reference point or make a neglected consequence understandable. Researchers must distinguish a genuine preference reversal from a useful correction in attention.",
@@ -276,19 +276,19 @@ export default defineEntry({
   references: [
     { source: "tversky-kahneman-1981", role: "primary", note: "Original decision-frame definition and gain/loss risky-choice experiments; full text reviewed." },
     { source: "levin-schneider-gaeth-1998", role: "primary", note: "Typology separating risky-choice, attribute and goal framing; abstract and bibliographic record reviewed." },
-    { source: "kuhberger-1998-framing", role: "primary", note: "Meta-analysis of risky-choice framing; abstract and bibliographic record reviewed." },
-    { source: "kuhberger-2023-framing-review", role: "primary", note: "Systematic review of risky-choice framing effects; abstract and journal record reviewed." },
+    { source: "kuhberger-1998-framing", role: "primary", note: "Meta-analysis of risky-choice framing; DOI verified. Abstract and full text not reachable here 2026-12-14 (publisher 403, no abstract in Crossref or OpenAlex), so its counts and d = .31 are cited as reported in Kühberger 2023." },
+    { source: "kuhberger-2023-framing-review", role: "primary", note: "Open-access systematic review; abstract and HTML full text read 2026-12-14, including its account of the 1998 meta-analysis and its conclusion on adaptiveness versus irrationality." },
     { source: "kahneman-tversky-1979", role: "primary", note: "Prospect-theory foundation and reference-dependent value; full text reviewed; Crossref metadata matched." },
     { source: "tversky-kahneman-1992", role: "primary", note: "Cumulative prospect theory and formal treatment of gains, losses and probability weighting; publisher record and abstract reviewed." },
-    { source: "composito-et-al-2025", role: "primary", note: "Open-access query-theory meta-analysis; publisher HTML and reported results reviewed." }
+    { source: "composito-et-al-2025", role: "primary", note: "Query-theory meta-analysis (Composto et al.); abstract read 2026-12-14 (OpenAlex). Only abstract figures are cited: 27 papers, d = 0.34 [0.27, 0.41] (n = 11,202), partial mediation, d 0.92 → 0.39." }
   ],
   evidence: "peer-reviewed",
   evidenceNote:
     "Risky-choice framing is supported by classic experiments and meta-analytic evidence, but effects vary by operationalisation, sample and response measure. The 2025 query-theory synthesis supports a process account in the studied decision domains; it does not establish one mechanism for all risky-choice, attribute and goal frames. A framing claim is only an equivalence test when the underlying information is preserved.",
-  status: "drafted",
+  status: "published",
   quality: {
     classification: true, explanation: true, research: true, beginner: true, professional: true,
     examples: true, limitations: true, relationships: true, sources: true, activities: true
   },
-  lastVerifiedAt: "2026-11-23"
+  lastVerifiedAt: "2026-12-14"
 });

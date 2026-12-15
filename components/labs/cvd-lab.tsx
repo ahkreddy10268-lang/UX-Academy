@@ -85,7 +85,7 @@ export function CvdLab() {
             <button type="button" disabled={palette.length >= 6} onClick={() => setPalette((ps) => [...ps, { hex: "#6a1b9a", label: `Colour ${ps.length + 1}` }])} className="btn btn-secondary btn-sm">
               Add colour
             </button>
-            <button type="button" onClick={() => { setPalette(DEFAULT); setFg("#1f2532"); setBg("#ffffff"); }} className="h-9 rounded-sm px-3 text-sm text-ink-2 hover:bg-sunken">
+            <button type="button" onClick={() => { setPalette(DEFAULT); setFg("#1f2532"); setBg("#ffffff"); }} className="btn btn-ghost btn-sm">
               Reset
             </button>
           </div>

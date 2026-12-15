@@ -192,7 +192,7 @@ function Entry({ entry: e }: { entry: KnowledgeEntry }) {
             <div className="rise-in">
               <p className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <TypeMark type={e.primaryType} secondary={e.secondaryTypes} />
-                <span className="inline-flex items-center gap-1.5 rounded-xs border border-rule px-2 py-0.5 font-mono text-[11px] font-medium uppercase tracking-[0.06em] text-ink-2"><span aria-hidden className="h-2 w-2 rounded-full bg-c" />{domain.shortTitle}</span>
+                <span className="label inline-flex items-center gap-1.5 rounded-xs border border-rule px-2 py-0.5 !text-ink-2"><span aria-hidden className="h-2 w-2 rounded-full bg-c" />{domain.shortTitle}</span>
               </p>
               <h1 className="t-editorial mt-3 text-[2.4rem] sm:text-[3.4rem]">{e.title}</h1>
               {e.alternateNames.length > 0 && <p className="mt-3 text-sm text-ink-2">Also known as {e.alternateNames.join(" · ")}</p>}
@@ -505,7 +505,7 @@ function Entry({ entry: e }: { entry: KnowledgeEntry }) {
                 <ol className="mt-3 divide-y divide-rule rounded-md border border-rule bg-surface">
                   {e.application.steps.map((s, i) => (
                     <li key={i} className="flex gap-3 px-4 py-2.5 text-sm text-ink">
-                      <span aria-hidden className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-xs border border-line-control font-mono text-[11px] text-ink-3">
+                      <span aria-hidden className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-xs border border-line-control font-mono text-2xs text-ink-3">
                         {i + 1}
                       </span>
                       <span>
@@ -610,7 +610,7 @@ function Entry({ entry: e }: { entry: KnowledgeEntry }) {
                             <Link href={info.href} className={`after:absolute after:inset-0 ${info.planned ? "text-ink-2" : "t-sub text-ink hover:text-accent-ink"}`}>
                               {info.title}
                             </Link>
-                            <p className="text-[11px] uppercase tracking-[0.08em] text-ink-3">{info.planned ? "planned topic" : TYPE_LABEL[target!.primaryType]}</p>
+                            <p className="text-2xs uppercase tracking-[0.08em] text-ink-3">{info.planned ? "planned topic" : TYPE_LABEL[target!.primaryType]}</p>
                             <p className="mt-1 text-sm text-ink-2">{r.note}</p>
                           </div>
                         </li>
@@ -712,7 +712,7 @@ function Entry({ entry: e }: { entry: KnowledgeEntry }) {
                 <p className="label">Evidence ledger</p>
                 <ol className="mt-3 grid grid-cols-2 gap-1 sm:grid-cols-4" aria-label="Evidence scale, strongest to most contested">
                   {EVIDENCE_ORDER.map((ev) => (
-                    <li key={ev} aria-current={ev === e.evidence ? "true" : undefined} className={`rounded-sm border px-2 py-1.5 text-[11px] leading-tight ${ev === e.evidence ? "border-evidence bg-evidence-wash font-semibold text-evidence" : "border-rule bg-surface text-ink-3"}`}>
+                    <li key={ev} aria-current={ev === e.evidence ? "true" : undefined} className={`rounded-sm border px-2 py-1.5 text-2xs leading-tight ${ev === e.evidence ? "border-evidence bg-evidence-wash font-semibold text-evidence" : "border-rule bg-surface text-ink-3"}`}>
                       {EVIDENCE_LABEL[ev]}
                     </li>
                   ))}

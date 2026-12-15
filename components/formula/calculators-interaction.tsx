@@ -145,13 +145,13 @@ export function SteeringCalculator() {
                 <div key={i} className="grid grid-cols-[1fr_1fr_auto] items-end gap-3">
                   <NumberField label={`Segment ${i + 1} length`} value={s.length} onChange={(v) => setSegments((x) => x.map((y, j) => (j === i ? { ...y, length: v } : y)))} unit="px" />
                   <NumberField label="Width" value={s.width} onChange={(v) => setSegments((x) => x.map((y, j) => (j === i ? { ...y, width: v } : y)))} unit="px" />
-                  <button type="button" disabled={segments.length === 1} onClick={() => setSegments((x) => x.filter((_, j) => j !== i))} className="h-10 rounded-xs px-2 text-sm text-ink-3 hover:text-ink disabled:opacity-40" aria-label={`Remove segment ${i + 1}`}>
+                  <button type="button" disabled={segments.length === 1} onClick={() => setSegments((x) => x.filter((_, j) => j !== i))} className="btn btn-ghost !px-2" aria-label={`Remove segment ${i + 1}`}>
                     Remove
                   </button>
                 </div>
               ))}
             </div>
-            <button type="button" onClick={() => setSegments((x) => [...x, { length: "100", width: "24" }])} className="mt-3 text-sm font-medium text-accent-ink hover:underline">
+            <button type="button" onClick={() => setSegments((x) => [...x, { length: "100", width: "24" }])} className="btn btn-text mt-3">
               + Add segment
             </button>
           </fieldset>

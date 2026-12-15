@@ -59,7 +59,7 @@ export function DocSection({ id, kicker, title, children }: { id: string; kicker
 export function DoDont({ good, poor, goodLabel = "Do", poorLabel = "Don't" }: { good: ReactNode[]; poor: ReactNode[]; goodLabel?: string; poorLabel?: string }) {
   const col = (items: ReactNode[], ok: boolean, label: string) => (
     <div className={`rounded-md border p-4 ${ok ? "border-ok/40 bg-ok-wash" : "border-error/40 bg-error-wash"}`}>
-      <p className={`flex items-center gap-2 font-mono text-[11px] font-medium uppercase tracking-[0.08em] ${ok ? "text-ok" : "text-error"}`}>
+      <p className={`flex items-center gap-2 label ${ok ? "!text-ok" : "!text-error"}`}>
         <span aria-hidden>{ok ? "✓" : "✕"}</span>
         {label}
       </p>
@@ -112,7 +112,7 @@ export function Checklist({ items }: { items: string[] }) {
     <ol className="divide-y divide-rule rounded-md border border-rule bg-surface">
       {items.map((t, i) => (
         <li key={t} className="flex gap-3 px-4 py-2.5 text-sm text-ink">
-          <span aria-hidden className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-xs border border-line-control font-mono text-[11px] text-ink-3">
+          <span aria-hidden className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-xs border border-line-control font-mono text-2xs text-ink-3">
             {i + 1}
           </span>
           {t}

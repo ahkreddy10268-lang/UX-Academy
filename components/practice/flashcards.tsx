@@ -110,7 +110,7 @@ export function FlashcardReview({ cards }: { cards: Card[] }) {
           <ul className="mt-3 grid gap-2 sm:grid-cols-2">
             {entriesNotAdded.map(([slug, title]) => (
               <li key={slug}>
-                <button type="button" className="text-left text-sm text-accent-ink underline" onClick={() => actions.addCards(cards.filter((c) => c.entry === slug).map((c) => ({ id: c.id, entry: slug })))}>
+                <button type="button" className="btn btn-text" onClick={() => actions.addCards(cards.filter((c) => c.entry === slug).map((c) => ({ id: c.id, entry: slug })))}>
                   + {title}
                 </button>
               </li>

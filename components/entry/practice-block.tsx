@@ -13,7 +13,7 @@ const LANGUAGE_LABEL = { json: "JSON", css: "CSS", ts: "TypeScript", text: "Text
 export function PracticeBlock({ practice, ctx }: { practice: Practice; ctx: RichContext }) {
   const column = (items: Practice["dos"], ok: boolean): ReactNode => (
     <div className={`min-w-0 rounded-md border p-4 ${ok ? "border-ok/40 bg-ok-wash" : "border-error/40 bg-error-wash"}`}>
-      <h3 className={`flex items-center gap-2 font-mono text-[11px] font-medium uppercase tracking-[0.08em] ${ok ? "text-ok" : "text-error"}`}>
+      <h3 className={`flex items-center gap-2 label ${ok ? "!text-ok" : "!text-error"}`}>
         <span aria-hidden>{ok ? "✓" : "✕"}</span>
         {ok ? "Do" : "Don't"}
       </h3>
@@ -27,7 +27,7 @@ export function PracticeBlock({ practice, ctx }: { practice: Practice; ctx: Rich
               <span className="sr-only">Why: </span>
               <Rich text={item.why} ctx={ctx} />
             </p>
-            {item.kind && <p className="label mt-1.5 !text-ink-3">{RULE_KIND_LABEL[item.kind]}</p>}
+            {item.kind && <p className="label mt-1.5">{RULE_KIND_LABEL[item.kind]}</p>}
           </li>
         ))}
       </ul>

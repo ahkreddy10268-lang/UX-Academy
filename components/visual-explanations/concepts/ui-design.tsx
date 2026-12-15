@@ -49,7 +49,7 @@ function BookingScreen() {
           {slots.map((s) => (
             <span
               key={s.t}
-              className={`flex min-h-9 flex-col items-center justify-center rounded-sm border text-[11px] leading-tight ${
+              className={`flex min-h-9 flex-col items-center justify-center rounded-sm border text-2xs leading-tight ${
                 s.state === "selected"
                   ? "border-accent bg-accent text-surface outline-2 outline-offset-2 outline-accent"
                   : s.state === "booked"

@@ -75,19 +75,19 @@ export default defineEntry({
     advanced: {
       explanation: [
         "Anchoring is an empirical family of effects rather than a single, fully settled cognitive mechanism. The 1974 heuristic account emphasised insufficient adjustment from a starting point. Later work developed selective-accessibility models for externally supplied anchors and scale-distortion accounts that locate part of the effect in how judgments are mapped onto response scales {{src:tversky-kahneman-1974}} {{src:mussweiler-strack-1999}} {{src:frederick-mochon-2012}}. Furnham and Boo’s literature review surveys how proposed mechanisms, task domains and individual differences contribute to variation in anchoring research; it is a narrative review, not a pooled effect-size estimate {{src:furnham-boo-2011}}.",
-        "Schley and Weingarten's 2026 meta-analysis reintegrates fifty years of numeric-anchoring research. Its abstract reports 2,601 effect sizes (1,280 high-versus-low comparisons), with a large mean effect (Hedges' g = 0.825, 95% CI [0.765, 0.884]) and very high heterogeneity (I² = 93.73%). The authors report weaker or null effects in some conditions, including incidental numeric priming, anchors from different dimensions, and studies using incentives or debiasing interventions. The pooled effect therefore should not be used as a universal prediction for one interface or person {{src:schley-weingarten-2026}}.",
-        "Economic valuation is a more specific test. Li, Maniadis and Sedikides (2021) meta-analysed 53 willingness-to-pay and willingness-to-accept studies. They reported a moderate overall effect, smaller than early estimates; high relevance and compatibility, buying tasks and non-laboratory experiments were associated with stronger effects, while selling tasks and incompatible anchors were associated with weaker effects. Their abstract cautions that the pooled estimate should be treated carefully {{src:li-maniadis-sedikides-2021}}.",
-        "Yoon, Fong and Dimoka's work on willingness-to-pay found anchoring effects across several procedures and samples, while also showing that effect sizes differed between studies and were smaller than some early valuation findings. Their cross-study synthesis of 30 items across five studies reported a positive average correlation (r = .27) between the anchor and willingness-to-pay; it should be read as evidence for valuation anchoring in those tasks, not for every price display {{src:yoon-fong-dimoka-2019}}."
+        "Schley and Weingarten's 2026 meta-analysis reintegrates fifty years of numeric-anchoring research. Its abstract reports 2,601 effect sizes (1,280 comparing high with low anchors) and a large mean effect (Hedges' g, 95% CI [0.765, 0.884]) that remains large after accounting for extensive publication bias. It also reports reduced or null effects for incidental anchoring (numeric priming), anchors from a different dimension, random-number anchors, incentives, debiasing interventions, and anchors that give no directional information. The pooled effect therefore should not be used as a universal prediction for one interface or person {{src:schley-weingarten-2026}}.",
+        "Economic valuation is a more specific test. Li, Maniadis and Sedikides (2021) meta-analysed studies of anchoring on willingness-to-pay and willingness-to-accept. Valuation evidence concerns subjective prices and trade-offs, so it should be read separately from factual estimation; its counts and pooled estimate are not quoted here because the abstract could not be checked for this entry {{src:li-maniadis-sedikides-2021}}.",
+        "Yoon, Fong and Dimoka (2019) tested why earlier studies of anchoring on willingness-to-pay had given inconsistent results, combining data from previous studies with new replications. Differences in experimental procedure did not explain the divergent results, and anchoring on willingness-to-pay was generally robust across procedures, participant populations and settings. This is evidence for valuation anchoring in those tasks, not for every price display {{src:yoon-fong-dimoka-2019}}."
       ],
       evidence: [
         "The classic 1974 experiment demonstrated that an arbitrary wheel-generated number shifted group median estimates of the percentage of African countries in the UN (25 after a low anchor of 10; 45 after a high anchor of 65) {{src:tversky-kahneman-1974}}.",
-        "The 2026 Management Science meta-analysis reports a large mean effect across 2,601 effect sizes but very high heterogeneity, alongside moderators associated with weaker or null effects {{src:schley-weingarten-2026}}.",
-        "The 2021 economic meta-analysis found a moderate WTP/WTA effect that was smaller than estimates in early studies and varied with task and anchor compatibility {{src:li-maniadis-sedikides-2021}}.",
-        "A peer-reviewed cross-study evaluation of WTP found a positive average association between anchors and willingness-to-pay, while documenting differences between valuation studies {{src:yoon-fong-dimoka-2019}}."
+        "The 2026 Management Science meta-analysis reports a large mean effect across 2,601 effect sizes that survives a publication-bias correction, alongside conditions associated with reduced or null effects {{src:schley-weingarten-2026}}.",
+        "A 2021 economic meta-analysis synthesised anchoring studies of willingness-to-pay and willingness-to-accept, a valuation literature distinct from factual estimation {{src:li-maniadis-sedikides-2021}}.",
+        "A replication-and-aggregation study of willingness-to-pay found anchoring generally robust across procedures, populations and settings; procedural differences did not explain earlier inconsistent results {{src:yoon-fong-dimoka-2019}}."
       ],
       debates: [
         "**One mechanism or several?** Insufficient adjustment is plausible for self-generated starting values; selective accessibility has evidence for externally supplied comparison anchors; scale distortion proposes that the response scale itself may be altered. No single account should be presented as a complete explanation for every task {{src:epley-gilovich-2006}} {{src:mussweiler-strack-1999}} {{src:frederick-mochon-2012}}.",
-        "**Robustness versus heterogeneity.** The broad 2026 meta-analysis supports the robustness of numeric anchoring overall, but its very high I² shows that study effects differ substantially. Anchor relevance, dimensional compatibility, task, incentives and debiasing procedures matter {{src:schley-weingarten-2026}}.",
+        "**Robustness versus heterogeneity.** The broad 2026 meta-analysis supports the robustness of numeric anchoring overall, yet it also identifies conditions with reduced or null effects: incidental priming, anchors on a different dimension, random numbers, incentives, debiasing and anchors without directional information {{src:schley-weingarten-2026}}.",
         "**Valuation is not general estimation.** WTP and WTA involve subjective preferences and real or hypothetical trade-offs. Their evidence should not be conflated with factual estimates or negotiation anchors {{src:li-maniadis-sedikides-2021}} {{src:yoon-fong-dimoka-2019}}.",
         "**Bias versus bounded-resource strategy.** A judgment pulled by an anchor can be described as biased against a normative benchmark, but some models argue that using salient information may be a resource-efficient strategy under limited time and cognitive capacity. Whether a judgment is maladaptive depends on its task, stakes and available information {{src:lieder-et-al-2018}}."
       ],
@@ -171,11 +171,11 @@ export default defineEntry({
     },
     {
       myth: "A high crossed-out price is always an effective and legitimate anchor.",
-      reality: "Price anchors operate in a specific valuation context and effect sizes vary. A reference price must be accurate and comparable; otherwise the design is misleading rather than informative {{src:li-maniadis-sedikides-2021}}."
+      reality: "Price anchors operate in a specific valuation context, where earlier willingness-to-pay studies gave inconsistent results. A reference price must be accurate and comparable; otherwise the design is misleading rather than informative {{src:yoon-fong-dimoka-2019}}."
     },
     {
       myth: "The 1974 wheel experiment proves that any random number changes every kind of judgment.",
-      reality: "The classic result was a particular numerical-estimation task. Later meta-analytic work finds substantial heterogeneity and weaker or null results under some conditions; do not generalise the classic example to every domain {{src:tversky-kahneman-1974}} {{src:schley-weingarten-2026}}."
+      reality: "The classic result was a particular numerical-estimation task. Later meta-analytic work associates random-number anchors, like the original wheel, with reduced or null effects, alongside other weakening conditions; do not generalise the classic example to every domain {{src:tversky-kahneman-1974}} {{src:schley-weingarten-2026}}."
     }
   ],
   relations: [
@@ -285,19 +285,19 @@ export default defineEntry({
   ],
   references: [
     { source: "tversky-kahneman-1974", role: "primary", note: "Classic numeric-anchoring heuristic and wheel experiment; Science publisher abstract and metadata reviewed." },
-    { source: "epley-gilovich-2006", role: "primary", note: "Two sets of experiments on insufficient adjustment from self-generated anchors; PubMed abstract and publisher record reviewed." },
-    { source: "mussweiler-strack-1999", role: "primary", note: "Four studies supporting hypothesis-consistent testing and semantic priming in the Selective Accessibility Model; publisher abstract reviewed." },
-    { source: "frederick-mochon-2012", role: "primary", note: "Scale-distortion account and experimental results; PubMed abstract and open manuscript identified." },
+    { source: "epley-gilovich-2006", role: "primary", note: "Two sets of experiments on insufficient adjustment from self-generated anchors; abstract re-read 2026-12-14 (OpenAlex)." },
+    { source: "mussweiler-strack-1999", role: "primary", note: "Selective Accessibility Model (hypothesis-consistent testing and semantic priming); DOI verified. Abstract not reachable 2026-12-14 (publisher 403; none in Crossref or OpenAlex), so only the model's stated thesis is cited." },
+    { source: "frederick-mochon-2012", role: "primary", note: "Scale-distortion account and experimental results; abstract re-read 2026-12-14 (OpenAlex)." },
     { source: "furnham-boo-2011", role: "explanatory", note: "Literature review of anchoring mechanisms, individual differences, domains and applications; publisher abstract and open manuscript metadata reviewed." },
-    { source: "li-maniadis-sedikides-2021", role: "primary", note: "Meta-analysis of 53 WTP/WTA studies; publisher abstract and author repository record reviewed." },
-    { source: "yoon-fong-dimoka-2019", role: "primary", note: "Open-access multi-study investigation and cross-study analysis of valuation anchoring; full article sections reviewed." },
-    { source: "schley-weingarten-2026", role: "primary", note: "Management Science meta-analysis of 2,601 effect sizes; publisher abstract and bibliographic record reviewed, published online 19 May 2026." },
-    { source: "lieder-et-al-2018", role: "explanatory", note: "Theoretical review proposing that some anchoring patterns reflect rational use of bounded cognitive resources; publisher abstract reviewed." }
+    { source: "li-maniadis-sedikides-2021", role: "primary", note: "Meta-analysis of WTP/WTA anchoring studies; DOI verified. Abstract not reachable 2026-12-14 (publisher redirect, repository 403), so no counts or effect sizes are cited." },
+    { source: "yoon-fong-dimoka-2019", role: "primary", note: "Open-access replication and aggregation study of anchoring on WTP; abstract read 2026-12-14 (OpenAlex). Only abstract-level conclusions are cited." },
+    { source: "schley-weingarten-2026", role: "primary", note: "Management Science meta-analysis of 2,601 effect sizes; abstract read 2026-12-14 (Crossref, OpenAlex). The point estimate of g and the heterogeneity statistic are rendered as unreadable formulas in the abstract record, so only the 95% CI and the stated moderators are cited." },
+    { source: "lieder-et-al-2018", role: "explanatory", note: "Proposes that anchoring reflects rational use of bounded cognitive resources; DOI verified. Abstract behind a login 2026-12-14, so only the stated thesis is cited." }
   ],
   evidence: "peer-reviewed",
   evidenceNote:
-    "Numeric anchoring is supported by decades of experiments and a 2026 meta-analysis of 2,601 effect sizes, but the pooled effect has very high heterogeneity and several moderators. Valuation-specific meta-analysis finds a moderate effect smaller than early estimates. Mechanisms differ across self-generated and externally provided anchors; insufficient adjustment, selective accessibility, scale distortion and bounded-resource accounts should be presented as competing or complementary explanations rather than one settled process.",
-  status: "drafted",
+    "Numeric anchoring is supported by decades of experiments and a 2026 meta-analysis of 2,601 effect sizes, with a large pooled effect that survives a publication-bias correction and several conditions that reduce or remove it (including random-number anchors). Valuation-specific evidence (willingness-to-pay and willingness-to-accept) is a separate literature. Three sources (Mussweiler and Strack 1999, Li et al. 2021, Lieder et al. 2018) are cited only for their stated thesis because their abstracts could not be re-read in the 2026-12-14 check. Mechanisms differ across self-generated and externally provided anchors; insufficient adjustment, selective accessibility, scale distortion and bounded-resource accounts should be presented as competing or complementary explanations rather than one settled process.",
+  status: "published",
   quality: {
     classification: true,
     explanation: true,
@@ -310,5 +310,5 @@ export default defineEntry({
     sources: true,
     activities: true
   },
-  lastVerifiedAt: "2026-11-23"
+  lastVerifiedAt: "2026-12-14"
 });

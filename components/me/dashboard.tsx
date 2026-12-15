@@ -251,7 +251,7 @@ export function Dashboard({ meta, paths, questionEntry }: { meta: Record<string,
                     <p className="formula text-xs text-ink-2">{c.summary}</p>
                     <p className="text-xs text-ink-3">{day(c.at)}</p>
                   </div>
-                  <button type="button" onClick={() => actions.deleteCalculation(c.id)} className="text-xs text-ink-3 underline hover:text-ink">
+                  <button type="button" onClick={() => actions.deleteCalculation(c.id)} className="btn btn-text !text-xs">
                     Remove
                   </button>
                 </li>
@@ -271,7 +271,7 @@ export function Dashboard({ meta, paths, questionEntry }: { meta: Record<string,
                 <li key={id}>
                   <div className="flex justify-between">
                     <p className="font-medium">{c.name}</p>
-                    <button type="button" onClick={() => actions.deleteCollection(id)} className="text-xs text-ink-3 underline">
+                    <button type="button" onClick={() => actions.deleteCollection(id)} className="btn btn-text !text-xs">
                       Delete
                     </button>
                   </div>
@@ -357,7 +357,7 @@ export function Dashboard({ meta, paths, questionEntry }: { meta: Record<string,
             onClick={() => {
               if (confirm("Delete all notes, progress and saved items from this browser? Export a backup first if you might want them.")) actions.reset();
             }}
-            className="h-10 rounded-sm px-4 text-sm font-medium text-accent-ink hover:bg-accent-wash"
+            className="btn btn-secondary"
           >
             Delete all my data
           </button>

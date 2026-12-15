@@ -8,7 +8,7 @@ import { useLocalJson, writeLocal } from "@/lib/store/local";
 import { Bars } from "./charts";
 
 const box = "rounded-sm border border-rule bg-surface";
-const ctl = "mt-1 h-10 w-full rounded-sm border border-line-control bg-surface px-2 text-sm";
+const ctl = "field mt-1";
 
 function Slider({ label, value, min, max, step = 1, onChange, unit = "" }: { label: string; value: number; min: number; max: number; step?: number; onChange: (v: number) => void; unit?: string }) {
   const id = `s-${label.replace(/\W+/g, "-")}`;
@@ -103,10 +103,10 @@ export function ContrastLab() {
         </div>
         {!valid && <p role="alert" className="text-sm text-accent-ink">Enter colours as #rgb or #rrggbb.</p>}
         <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
-          <button type="button" className="text-accent-ink underline" onClick={() => (setFg("#8a8a8a"), setBg("#ffffff"))}>
+          <button type="button" className="btn btn-text" onClick={() => (setFg("#8a8a8a"), setBg("#ffffff"))}>
             Show a failing example
           </button>
-          <button type="button" className="text-accent-ink underline" onClick={() => (setFg("#ffffff"), setBg("#d9534f"))}>
+          <button type="button" className="btn btn-text" onClick={() => (setFg("#ffffff"), setBg("#d9534f"))}>
             Try white on a mid red
           </button>
         </div>
@@ -139,7 +139,7 @@ export function ContrastLab() {
                   <span className="inline-block h-5 w-5 rounded-xs border border-rule" style={{ background: toHex(suggestion) }} />
                   <span className="formula">{toHex(suggestion)}</span>
                   <span className="text-ink-3">({contrastRatio(suggestion, parseHex(bg)).toFixed(2)}:1)</span>
-                  <button type="button" className="text-accent-ink underline" onClick={() => setFg(toHex(suggestion))}>
+                  <button type="button" className="btn btn-text" onClick={() => setFg(toHex(suggestion))}>
                     Apply
                   </button>
                 </p>
@@ -366,7 +366,7 @@ export function HierarchyLab() {
         <Slider label="Weight" value={cur.weight} min={300} max={700} step={100} onChange={set("weight")} />
         <Slider label="Contrast (ink strength)" value={cur.contrast} min={40} max={100} step={5} onChange={set("contrast")} unit="%" />
         <Slider label="Space after" value={cur.space} min={0} max={40} onChange={set("space")} unit="px" />
-        <button type="button" className="text-sm text-accent-ink underline" onClick={() => setEls(initial)}>
+        <button type="button" className="btn btn-text" onClick={() => setEls(initial)}>
           Reset
         </button>
       </div>
@@ -457,7 +457,7 @@ export function DisclosureLab() {
           </fieldset>
         ))}
         {mode === "advanced" && (
-          <button type="button" aria-expanded={open} onClick={() => setOpen((o) => !o)} className="text-sm font-medium text-accent-ink underline">
+          <button type="button" aria-expanded={open} onClick={() => setOpen((o) => !o)} className="btn btn-text">
             {open ? "Hide advanced settings" : "Show advanced settings (7)"}
           </button>
         )}
@@ -687,7 +687,7 @@ export function SerialPositionLab() {
             <p className="mt-2 text-ink-3">With fewer than about five runs the curve is mostly noise.</p>
             <button
               type="button"
-              className="mt-3 text-accent-ink underline"
+              className="btn btn-text mt-3"
               onClick={() => writeLocal(STORE, null)}
             >
               Clear my data

@@ -26,14 +26,14 @@ export function QuizBuilder({ questions, links, domains }: { questions: Q[]; lin
   if (session)
     return (
       <div>
-        <button type="button" onClick={() => setSession(null)} className="mb-4 text-sm text-ink-2 underline">
+        <button type="button" onClick={() => setSession(null)} className="btn btn-text mb-4">
           ← Change quiz settings
         </button>
         <Quiz key={session.map((q) => q.id).join()} questions={session} links={links} showSource />
       </div>
     );
 
-  const select = "mt-1 h-10 w-full rounded-sm border border-line-control bg-surface px-2";
+  const select = "field mt-1";
   return (
     <form
       className="space-y-5 rounded-sm border border-rule bg-surface p-6"

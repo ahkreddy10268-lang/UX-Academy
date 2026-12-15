@@ -47,7 +47,7 @@ export default defineEntry({
     intermediate: {
       explanation: [
         "In practice the Doherty threshold is best used as a **performance budget aspiration**: aim for perceptibly immediate responses to direct manipulation and frequent actions, and design feedback for everything slower.",
-        "A more widely cited framework is the set of three limits Nielsen (1993) drew from Miller (1968) and Card, Robertson & Mackinlay (1991): about **0.1 s** for a response to feel instantaneous, about **1 s** for the user's flow of thought to stay uninterrupted, and about **10 s** before attention wanders and users need progress information {{src:nielsen-1993-response-times}}.",
+        "A more widely cited framework is the set of three limits Nielsen (1993) drew from Miller (1968) and Card, Robertson & Mackinlay (1991): about **0.1 s** for a response to feel instantaneous, about **1 s** for the user's flow of thought to stay uninterrupted, and about **10 s** before attention wanders and users need progress information {{src:nielsen-1993-response-times}} {{src:nielsen-1993}}.",
         "Designers manage perceived latency as well as real latency: immediate acknowledgement of the input, skeleton screens, optimistic updates and progress indicators. Myers (1985) found that users strongly preferred percent-done progress indicators during long waits {{src:myers-1985}}.",
       ],
       howItWorks: [
@@ -172,6 +172,7 @@ export default defineEntry({
     { target: "skeleton-screens", type: "applied-in", note: "Skeleton screens manage perceived latency for content that takes around a second or more to load." },
     { target: "keystroke-level-model", type: "related-to", note: "The KLM's R(t) operator accounts for system response time only when users must wait for it." },
     { target: "feedback-principle", type: "related-to", note: "Response-time targets decide how quickly feedback must arrive for it to read as part of the action." },
+    { target: "parkinsons-law", type: "contrasts-with", note: "The Doherty threshold concerns how fast the system responds; Parkinson's law concerns how long people take on a task given the time allowed." },
   ],
 
   lab: "feedback-lab",

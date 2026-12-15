@@ -22,7 +22,7 @@ export function PathCard({ path, stats, writtenSteps }: { path: LearningPath; st
         </div>
       </div>
       <div className="flex flex-1 flex-col p-5">
-        <p className="flex flex-wrap gap-1.5 text-[11px] font-semibold">
+        <p className="flex flex-wrap gap-1.5 text-2xs font-semibold">
           {levels.map((l) => (
             <span key={l} className="subject-tag">
               {DIFFICULTY_LABEL[l]}

@@ -2556,6 +2556,123 @@ export const webersLawPlate: IllustrationEntry = {
 };
 
 /* ------------------------------------------------------------------ */
+/* Cognitive ease: sources of fluency, the feeling, possible judgements */
+/* ------------------------------------------------------------------ */
+export const cognitiveEasePlate: IllustrationEntry = {
+  slug: "cognitive-ease",
+  title: "Cognitive ease plate",
+  canvas: "sheet",
+  description:
+    "A conceptual sheet in four panels, not data. Top left, 'Sources of ease': perceptual (clear type), conceptual (primed meaning), linguistic (simple words), repetition (seen before) and retrieval (comes to mind). An arrow leads to the top right panel, 'Felt ease', showing a chip 'Feels smooth' and the line 'a feeling, not a fact'. An arrow leads down to the bottom right panel, 'Can influence': familiar, true, liked, confident, each a possible judgement. Bottom left, 'Attribution check': the question 'Why does it feel easy?', then 'Knowledge and source' and 'can qualify or override it', linked by a dashed line to the judgements.",
+  key: [
+    { n: "1", label: "Five sources of ease", detail: "clarity, primed meaning, simple wording, repetition and easy recall can all make processing feel smooth (Alter & Oppenheimer, 2009)" },
+    { n: "2", label: "A feeling, not a fact", detail: "cognitive ease is the experience of processing, studied as processing fluency; it is not the same as objective simplicity or low cognitive load" },
+    { n: "3", label: "Possible judgements", detail: "fluency can make statements seem more true (Dechêne et al., 2010) and objects more pleasing (Reber et al., 2004), and influences a wide array of other judgements (Oppenheimer, 2008); these are tendencies, not guaranteed outcomes" },
+    { n: "4", label: "Attribution check", detail: "ease from repetition or neat presentation can be mistaken for truth; knowledge and source information can qualify or override the feeling (Brashier & Marsh, 2020)" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={188} h={146} title="Sources of ease">
+        <UiText x={20} y={58}>Perceptual · clear type</UiText>
+        <UiText x={20} y={79}>Conceptual · primed</UiText>
+        <UiText x={20} y={100}>Linguistic · simple words</UiText>
+        <UiText x={20} y={121}>Repetition · seen before</UiText>
+        <UiText x={20} y={142}>Retrieval · comes to mind</UiText>
+      </Card>
+      <Link from={[196, 81]} to={[210, 81]} />
+      <Card x={212} y={8} w={180} h={146} title="Felt ease">
+        <UiChip x={224} y={52} w={132} label="Feels smooth" selected />
+        <UiText x={224} y={110} tone="ink2">a feeling,</UiText>
+        <UiText x={224} y={130} tone="ink2">not a fact</UiText>
+      </Card>
+      <Link from={[302, 154]} to={[302, 168]} />
+      <Card x={212} y={170} w={180} h={122} title="Can influence">
+        <UiText x={224} y={218}>seems familiar</UiText>
+        <UiText x={224} y={238}>seems true</UiText>
+        <UiText x={224} y={258}>seems likeable</UiText>
+        <UiText x={224} y={278}>feels certain</UiText>
+      </Card>
+      <Card x={8} y={170} w={188} h={122} title="Attribution check">
+        <UiText x={20} y={220} weight={700}>Why does it feel easy?</UiText>
+        <UiText x={20} y={246}>Knowledge and source</UiText>
+        <UiText x={20} y={265} tone="ink2">can qualify or</UiText>
+        <UiText x={20} y={284} tone="ink2">override it</UiText>
+      </Card>
+      <Link from={[196, 231]} to={[210, 231]} dashed />
+      {detail && (
+        <>
+          <Marker x={184} y={20} n={1} />
+          <Marker x={380} y={20} n={2} />
+          <Marker x={380} y={182} n={3} />
+          <Marker x={184} y={182} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+/* ------------------------------------------------------------------ */
+/* Mere exposure: repeated exposure, later evaluation, boundaries       */
+/* ------------------------------------------------------------------ */
+const MEE_TICKS = Array.from({ length: 10 }, (_, i) => i);
+
+export const mereExposurePlate: IllustrationEntry = {
+  slug: "mere-exposure-effect",
+  title: "Mere exposure effect plate",
+  canvas: "sheet",
+  description:
+    "A conceptual sheet in four panels, not data. Top left, 'Repeated exposure': shape A is seen once (one tick) and shape B ten times (ten ticks), with nothing else added. An arrow leads to the top right panel, 'Later evaluation': the question 'Which do you like?' with shape B selected and the note 'often rated higher, not always'. Bottom left, 'Boundary conditions': stimulus type, duration and timing, already very familiar, too many exposures. Bottom right, 'Not the same as': recognised is not liked, liked is not trusted, familiar is not usable.",
+  key: [
+    { n: "1", label: "Mere exposure", detail: "the stimulus is only made perceivable, repeatedly, with no reward or new information (Zajonc, 1968)" },
+    { n: "2", label: "A change in liking", detail: "more often seen stimuli tend to be rated more favourably; the effect is a tendency, not a guarantee" },
+    { n: "3", label: "Boundary conditions", detail: "stimulus type, exposure duration, sequence and rating timing change the curve, which can rise then fall; effects may be absent for very familiar stimuli (Montoya et al., 2017; Zajonc, 1968)" },
+    { n: "4", label: "Separate judgements", detail: "liking is not recognition, trust or usability; each needs its own evidence" },
+  ],
+  Art: ({ detail }) => (
+    <g>
+      <Card x={8} y={8} w={188} h={146} title="Repeated exposure">
+        <rect x={20} y={42} width={22} height={22} rx={3} fill="none" stroke={S.ink} strokeWidth="1.4" {...hair} />
+        <UiText x={52} y={57}>A · seen once</UiText>
+        <line x1={52} y1={66} x2={52} y2={76} stroke={S.ink} strokeWidth="2" />
+        <circle cx={31} cy={100} r={11} fill="none" stroke={S.ink} strokeWidth="1.4" {...hair} />
+        <UiText x={52} y={104}>B · seen 10 times</UiText>
+        {MEE_TICKS.map((i) => (
+          <line key={i} x1={52 + i * 8} y1={113} x2={52 + i * 8} y2={123} stroke={S.ink} strokeWidth="2" />
+        ))}
+        <UiText x={20} y={145} tone="ink2">nothing else added</UiText>
+      </Card>
+      <Link from={[196, 81]} to={[210, 81]} />
+      <Card x={212} y={8} w={180} h={146} title="Later evaluation">
+        <UiText x={224} y={56}>Which do you like?</UiText>
+        <UiChip x={224} y={66} w={60} label="A" />
+        <UiChip x={292} y={66} w={60} label="B" selected />
+        <UiText x={224} y={122} tone="ink2">often rated higher,</UiText>
+        <UiText x={224} y={142} tone="ink2">not always</UiText>
+      </Card>
+      <Card x={8} y={170} w={188} h={122} title="Boundary conditions">
+        <UiText x={20} y={214}>stimulus type</UiText>
+        <UiText x={20} y={234}>duration and timing</UiText>
+        <UiText x={20} y={254}>already very familiar</UiText>
+        <UiText x={20} y={274}>too many exposures</UiText>
+      </Card>
+      <Card x={212} y={170} w={180} h={122} title="Not the same as">
+        <UiText x={224} y={214}>recognised ≠ liked</UiText>
+        <UiText x={224} y={234}>liked ≠ trusted</UiText>
+        <UiText x={224} y={254}>familiar ≠ usable</UiText>
+      </Card>
+      {detail && (
+        <>
+          <Marker x={184} y={20} n={1} />
+          <Marker x={380} y={20} n={2} />
+          <Marker x={184} y={182} n={3} />
+          <Marker x={380} y={182} n={4} />
+        </>
+      )}
+    </g>
+  ),
+};
+
+/* ------------------------------------------------------------------ */
 /* Postel's Law: tolerant input, strict checks, consistent output       */
 /* ------------------------------------------------------------------ */
 export const postelsLawPlate: IllustrationEntry = {

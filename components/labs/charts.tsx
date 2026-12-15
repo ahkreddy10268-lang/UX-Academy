@@ -39,13 +39,13 @@ export function ScatterFit({
       {ticks(yMax).map((t) => (
         <g key={`y${t}`}>
           <line x1={m.l} x2={W - m.r} y1={sy(t)} y2={sy(t)} className="stroke-rule" />
-          <text x={m.l - 8} y={sy(t) + 4} textAnchor="end" className="fill-ink-3 font-mono text-[11px]">
+          <text x={m.l - 8} y={sy(t) + 4} textAnchor="end" className="fill-ink-3 font-mono text-2xs">
             {Number(t.toPrecision(3))}
           </text>
         </g>
       ))}
       {ticks(xMax).map((t) => (
-        <text key={`x${t}`} x={sx(t)} y={H - m.b + 18} textAnchor="middle" className="fill-ink-3 font-mono text-[11px]">
+        <text key={`x${t}`} x={sx(t)} y={H - m.b + 18} textAnchor="middle" className="fill-ink-3 font-mono text-2xs">
           {Number(t.toPrecision(3))}
         </text>
       ))}
@@ -77,7 +77,7 @@ export function Bars({ values, labels, title, yLabel, max }: { values: number[];
       {[0, 0.5, 1].map((t) => (
         <g key={t}>
           <line x1={m.l} x2={W - m.r} y1={H - m.b - t * (H - m.t - m.b)} y2={H - m.b - t * (H - m.t - m.b)} className="stroke-rule" />
-          <text x={m.l - 6} y={H - m.b - t * (H - m.t - m.b) + 4} textAnchor="end" className="fill-ink-3 font-mono text-[11px]">
+          <text x={m.l - 6} y={H - m.b - t * (H - m.t - m.b) + 4} textAnchor="end" className="fill-ink-3 font-mono text-2xs">
             {Number((t * top).toPrecision(2))}
           </text>
         </g>
@@ -87,7 +87,7 @@ export function Bars({ values, labels, title, yLabel, max }: { values: number[];
         return (
           <g key={i}>
             <rect x={m.l + i * bw + 3} y={H - m.b - h} width={bw - 6} height={h} className="fill-ink-2" />
-            <text x={m.l + i * bw + bw / 2} y={H - m.b + 16} textAnchor="middle" className="fill-ink-3 font-mono text-[11px]">
+            <text x={m.l + i * bw + bw / 2} y={H - m.b + 16} textAnchor="middle" className="fill-ink-3 font-mono text-2xs">
               {labels[i]}
             </text>
           </g>

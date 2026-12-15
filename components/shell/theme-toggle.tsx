@@ -24,7 +24,7 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={cycle}
-      className="inline-flex h-10 items-center gap-2 rounded-sm px-2.5 text-sm font-medium text-ink-2 hover:bg-sunken hover:text-ink"
+      className="btn btn-ghost !px-2.5"
       aria-label={`Theme: ${LABEL[theme]}. Activate to change.`}
       title="Change theme (Auto → Light → Dark)"
     >

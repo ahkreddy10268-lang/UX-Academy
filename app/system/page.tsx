@@ -68,7 +68,7 @@ export default function SystemPage() {
                     <Link href={`/system/${s}/${d.id}`} className="card flex h-full flex-col p-4">
                       <span className="t-sub text-ink">{d.title}</span>
                       <span className="mt-1 line-clamp-3 text-sm text-ink-2">{d.summary}</span>
-                      {d.example && <span className="mt-auto pt-3 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">Live example</span>}
+                      {d.example && <span className="label mt-auto pt-3">Live example</span>}
                     </Link>
                   </li>
                 ))}

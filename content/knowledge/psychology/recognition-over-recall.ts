@@ -227,6 +227,7 @@ function ReviewStep({ draft }: { draft: Draft }) {
   },
 
   relations: [
+    { target: "cognitive-ease", type: "related-to", note: "Recognising visible options is easier than recalling them; that ease can also make options feel more familiar or trustworthy than they are." },
     { target: "nielsen-usability-heuristics", type: "derived-from", note: "Recognition rather than recall is the sixth of Nielsen's ten usability heuristics." },
     { target: "working-memory-model", type: "related-to", note: "Recognition support reduces the information that must be held in working memory." },
     { target: "cognitive-load-theory", type: "complementary-to", note: "Removing recall demands removes a source of extraneous load." },

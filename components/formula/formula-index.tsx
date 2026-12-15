@@ -75,7 +75,7 @@ export function FormulaIndex({ rows, groups, plates }: { rows: FormulaRow[]; gro
         {shown.length === 0 && (
           <div className="rounded-lg border border-dashed border-rule-strong bg-soft p-10 text-center">
             <p className="t-sub">No formula matches “{q}”.</p>
-            <button type="button" onClick={() => setQ("")} className="mt-3 text-sm text-accent-ink underline">
+            <button type="button" onClick={() => setQ("")} className="btn btn-text mt-3">
               Clear search
             </button>
           </div>

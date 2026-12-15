@@ -78,7 +78,7 @@ export default function SourcesPage() {
             <ul className="mt-4 divide-y divide-rule border-y border-rule">
               {items.map((s) => (
                 <li key={s.id} id={s.id} className="scroll-mt-24 py-4">
-                  <p className="mb-1 font-mono text-[11px] uppercase tracking-[0.06em] text-ink-3">{TIER_LABEL[s.tier]}</p>
+                  <p className="label mb-1">{TIER_LABEL[s.tier]}</p>
                   <SourceCitation source={s} record={verification[s.id]} />
                   {citedBy.get(s.id) && <p className="mt-1 text-xs text-ink-3">Cited by: {citedBy.get(s.id)!.join(", ")}</p>}
                   {s.notes && <p className="mt-1 max-w-read text-xs text-ink-3">Note: {s.notes}</p>}

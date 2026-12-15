@@ -457,3 +457,54 @@ describe("Weber's law", () => {
     expect(() => psychometricNormal(1, { mu: 0, sigma: 0 })).toThrow();
   });
 });
+
+import { TK1992, prospectCurve, prospectValue } from "./decision";
+
+describe("prospect-theory value function (Tversky & Kahneman 1992)", () => {
+  it("is zero at the reference point and concave for gains, convex for losses", () => {
+    expect(prospectValue(0)).toBe(0);
+    expect(prospectValue(100)).toBeCloseTo(Math.pow(100, 0.88), 10);
+    // diminishing sensitivity: the second 50 adds less than the first
+    expect(prospectValue(100) - prospectValue(50)).toBeLessThan(prospectValue(50));
+    expect(prospectValue(-50) - prospectValue(-100)).toBeLessThan(-prospectValue(-50));
+  });
+  it("weights a loss λ times a gain of the same size when α = β", () => {
+    expect(-prospectValue(-100) / prospectValue(100)).toBeCloseTo(TK1992.lambda, 10);
+    expect(-prospectValue(-10, { alpha: 0.88, beta: 0.88, lambda: 1.31 }) / prospectValue(10)).toBeCloseTo(1.31, 10);
+  });
+  it("samples a symmetric range including the reference point", () => {
+    const pts = prospectCurve(100, 4);
+    expect(pts.map(([x]) => x)).toEqual([-100, -50, 0, 50, 100]);
+    expect(pts[2][1]).toBe(0);
+  });
+  it("rejects invalid parameters", () => {
+    expect(() => prospectValue(1, { alpha: 1.2, beta: 0.88, lambda: 2 })).toThrow();
+    expect(() => prospectValue(1, { alpha: 0.88, beta: 0.88, lambda: 0 })).toThrow();
+    expect(() => prospectCurve(100, 1)).toThrow();
+  });
+});
+
+import { paretoAlphaFor, paretoShareCurve, paretoTopShare } from "./distribution";
+
+describe("power-law concentration (Newman 2005, Eq. 28)", () => {
+  it("reproduces Newman's example: α = 2.1 puts about 86% with the top 20%", () => {
+    expect(paretoTopShare(0.2, 2.1)).toBeCloseTo(0.864, 3);
+  });
+  it("finds the exponent behind an 80/20 split and inverts exactly", () => {
+    const a = paretoAlphaFor(0.2, 0.8);
+    expect(a).toBeCloseTo(2.161, 3);
+    expect(paretoTopShare(0.2, a)).toBeCloseTo(0.8, 10);
+  });
+  it("gives a concave curve from (0,0) to (1,1) that is more top-heavy as α falls toward 2", () => {
+    const pts = paretoShareCurve(2.5, 10);
+    expect(pts[0]).toEqual([0, 0]);
+    expect(pts[10][1]).toBeCloseTo(1, 10);
+    for (let i = 1; i < pts.length; i++) expect(pts[i][1]).toBeGreaterThanOrEqual(pts[i][0]);
+    expect(paretoTopShare(0.2, 2.1)).toBeGreaterThan(paretoTopShare(0.2, 3));
+  });
+  it("rejects exponents at or below 2 and impossible splits", () => {
+    expect(() => paretoTopShare(0.2, 2)).toThrow();
+    expect(() => paretoTopShare(0, 2.5)).toThrow();
+    expect(() => paretoAlphaFor(0.5, 0.4)).toThrow();
+  });
+});
