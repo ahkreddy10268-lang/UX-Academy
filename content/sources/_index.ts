@@ -23,13 +23,14 @@ import m19 from "./human-ai";
 import m20 from "./inclusive";
 import m21 from "./interaction-models";
 import m22 from "./interaction-principles";
-import m23 from "./measurement";
-import m24 from "./prototyping";
-import m25 from "./research-methods";
-import m26 from "./resources";
-import m27 from "./semantic";
-import m28 from "./service-design";
-import m29 from "./ux-writing";
+import m23 from "./keyboard";
+import m24 from "./measurement";
+import m25 from "./prototyping";
+import m26 from "./research-methods";
+import m27 from "./resources";
+import m28 from "./semantic";
+import m29 from "./service-design";
+import m30 from "./ux-writing";
 
 export const rawSources: Source[] = [
   ...m0,
@@ -61,5 +62,6 @@ export const rawSources: Source[] = [
   ...m26,
   ...m27,
   ...m28,
-  ...m29
+  ...m29,
+  ...m30
 ];

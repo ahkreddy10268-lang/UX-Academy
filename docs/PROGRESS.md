@@ -768,3 +768,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - New source file `content/sources/semantic.ts` (13 records); second plate in `accessibility-sheets.tsx` (one card, div build versus element build).
 - All gates and suites PASS; build 1008/1008.
 - **Next:** `keyboard-accessibility` (Block C), starting with source research.
+
+## Session 78 (cont.) — Block C: Keyboard Accessibility published (2026-12-15)
+
+- New `technique` entry `keyboard-accessibility` (Accessibility & Inclusive Design › Techniques & assistive technology). The keyboard interface as a shared channel for keyboard emulators (WCAG 2.1.1); traps, order, visible and unobscured focus (2.1.2, 2.4.3, 2.4.7, 2.4.11); bypass blocks (2.4.1); character-key shortcuts and speech input (2.1.4); tabindex (HTML standard); Tab-between, arrows-within and roving tabindex (ARIA Authoring Practices); WebAIM's keyboard guidance; automated barrier detection (Chiou et al. 2023, abstract).
+- New source file `content/sources/keyboard.ts` (10 records); third plate in `accessibility-sheets.tsx` (product page and its tab order).
+- All gates and suites PASS; build 1009/1009. One overstatement about speech input corrected during fact-checking (QA ledger).
+- **Next:** `focus-management` (Block C), starting with source research.

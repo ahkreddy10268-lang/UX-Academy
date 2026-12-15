@@ -787,6 +787,14 @@
     "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
+  "chiou-alotaibi-halfond-2023": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "BAGEL: An Approach to Automatically Detect Navigation-Based Web Accessibility Barriers for Keyboard Users",
+    "registeredYear": 2023,
+    "registeredContainer": "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "chivukula-et-al-2020": {
     "status": "doi-verified",
     "checkedAt": "2026-12-15",
@@ -4995,6 +5003,16 @@
     "checkedAt": "2026-11-16",
     "httpStatus": 200
   },
+  "w3c-understanding-bypass-blocks": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "w3c-understanding-character-key-shortcuts": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "w3c-understanding-dragging-movements": {
     "status": "url-reachable",
     "checkedAt": "2026-11-13",
@@ -5010,7 +5028,27 @@
     "checkedAt": "2026-11-16",
     "httpStatus": 200
   },
+  "w3c-understanding-focus-not-obscured-minimum": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "w3c-understanding-focus-order": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "w3c-understanding-focus-visible": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "w3c-understanding-info-relationships": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "w3c-understanding-keyboard": {
     "status": "url-reachable",
     "checkedAt": "2026-12-15",
     "httpStatus": 200
@@ -5021,6 +5059,11 @@
     "httpStatus": 200
   },
   "w3c-understanding-name-role-value": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "w3c-understanding-no-keyboard-trap": {
     "status": "url-reachable",
     "checkedAt": "2026-12-15",
     "httpStatus": 200
@@ -5168,6 +5211,11 @@
     "checkedAt": "2026-11-03",
     "httpStatus": 200
   },
+  "webaim-keyboard-accessibility": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "webaim-million-2026": {
     "status": "url-reachable",
     "checkedAt": "2026-12-15",
@@ -5262,6 +5310,11 @@
     "httpStatus": 200
   },
   "whatwg-html-semantics": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "whatwg-html-tabindex": {
     "status": "url-reachable",
     "checkedAt": "2026-12-15",
     "httpStatus": 200

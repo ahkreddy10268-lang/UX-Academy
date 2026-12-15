@@ -3,7 +3,7 @@
  * Sheet canvas; colour only through S.* tokens; text at or above T.min.
  */
 import type { IllustrationEntry } from "../illustration-types";
-import { Marker, S, T, UiButton, UiFrame, UiText, Verdict } from "../system/sheet";
+import { Marker, S, T, TextBar, UiButton, UiField, UiFrame, UiText, Verdict } from "../system/sheet";
 
 const hair = { vectorEffect: "non-scaling-stroke" as const, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
 
@@ -185,5 +185,80 @@ export const semanticHtmlPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [inclusiveDesignPlate, semanticHtmlPlate];
+/* Keyboard accessibility: one product page and its tab order, with a skip link, a single tab stop for a tab list (arrows inside) and a visible focus indicator. */
+const KB_ORDER = ["Skip link", "Nav links", "Search", "Tabs (1 stop)", "Add to basket"] as const;
+const KB_Y = [66, 104, 142, 180, 222] as const;
+
+export const keyboardAccessibilityPlate: IllustrationEntry = {
+  slug: "keyboard-accessibility",
+  title: "Keyboard accessibility plate",
+  canvas: "sheet",
+  description:
+    "An illustrative product page with, from top to bottom, a 'Skip to content' link, navigation links Home, Orders and Help, a Search field, a tab list with Details (selected), Delivery and Returns, a note 'arrows between tabs', two lines of panel text and an 'Add to basket' button outlined by a focus ring. Beside the page, a column headed 'Tab order' lists the stops in sequence, joined by downward arrows: Skip link, Nav links, Search, Tabs (1 stop), Add to basket, the last outlined as the current focus.",
+  key: [
+    { n: "1", label: "Skip link", detail: "the first Tab stop lets keyboard users bypass repeated navigation and go straight to the content" },
+    { n: "2", label: "Order follows the page", detail: "Tab moves through controls in the order they appear in the source, which matches the visual reading order" },
+    { n: "3", label: "One stop per widget", detail: "the tab list takes one Tab stop; arrow keys move between its tabs, as in desktop interfaces" },
+    { n: "4", label: "Visible focus", detail: "a clear focus indicator shows where the next key press will act" },
+  ],
+  Art: () => (
+    <g>
+      <UiFrame x={8} y={8} w={244} h={284}>
+        <rect x={10} y={8} width={120} height={24} rx={4} fill={S.surface} stroke={S.ruleStrong} strokeWidth="0.8" {...hair} />
+        <UiText x={18} y={25} tone="accent">
+          Skip to content
+        </UiText>
+        <UiText x={12} y={52} tone="accent">
+          Home
+        </UiText>
+        <UiText x={60} y={52} tone="accent">
+          Orders
+        </UiText>
+        <UiText x={122} y={52} tone="accent">
+          Help
+        </UiText>
+        <UiField x={12} y={76} w={150} label="Search" />
+        {[
+          { x: 12, w: 72, label: "Details", sel: true },
+          { x: 84, w: 74, label: "Delivery", sel: false },
+          { x: 158, w: 74, label: "Returns", sel: false },
+        ].map((t) => (
+          <g key={t.label}>
+            <rect x={t.x} y={128} width={t.w} height={28} fill={t.sel ? S.soft : S.surface} stroke={S.rule} strokeWidth="0.8" {...hair} />
+            {t.sel && <path d={`M${t.x} 156 H${t.x + t.w}`} stroke={S.ink} strokeWidth="2" {...hair} />}
+            <UiText x={t.x + t.w / 2} y={147} anchor="middle" weight={t.sel ? 600 : 400}>
+              {t.label}
+            </UiText>
+          </g>
+        ))}
+        <UiText x={12} y={178} tone="ink2">
+          arrows between tabs
+        </UiText>
+        <TextBar x={12} y={188} w={200} />
+        <TextBar x={12} y={200} w={150} />
+        <UiButton x={12} y={218} w={130} label="Add to basket" focus />
+      </UiFrame>
+
+      <UiText x={268} y={40} tone="ink3" mono>
+        TAB ORDER
+      </UiText>
+      {KB_ORDER.map((label, i) => (
+        <g key={label}>
+          {i === KB_ORDER.length - 1 && <rect x={262} y={KB_Y[i] - 17} width={124} height={26} rx={6} fill="none" stroke={S.accent} strokeWidth="1.4" {...hair} />}
+          <UiText x={270} y={KB_Y[i]} weight={i === KB_ORDER.length - 1 ? 600 : 400}>
+            {label}
+          </UiText>
+          {i < KB_ORDER.length - 1 && <path d={`M282 ${KB_Y[i] + 8} V${KB_Y[i + 1] - 20} M278 ${KB_Y[i + 1] - 24} L282 ${KB_Y[i + 1] - 20} L286 ${KB_Y[i + 1] - 24}`} fill="none" stroke={S.ink2} strokeWidth="1" {...hair} />}
+        </g>
+      ))}
+
+      <Marker x={152} y={50} n={1} />
+      <Marker x={372} y={123} n={2} />
+      <Marker x={170} y={204} n={3} />
+      <Marker x={166} y={261} n={4} />
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [inclusiveDesignPlate, semanticHtmlPlate, keyboardAccessibilityPlate];
 export default plates;

@@ -1,0 +1,165 @@
+/**
+ * Sources for Block C (D-138): Keyboard Accessibility. Each note says what was
+ * read. Trewin & Pain (1999), "Keyboard and mouse errors due to motor
+ * disabilities", was located (doi 10.1006/ijhc.1998.0238) but its abstract is
+ * withheld by the publisher in OpenAlex and Semantic Scholar and no open copy
+ * was found, so it is not registered. The ACM open-access PDF of Chiou et al.
+ * (2023) returned 403 on 2026-12-15 and was not bypassed; its abstract was read.
+ */
+import { defineSources } from "../../lib/content/define";
+
+export default defineSources([
+  {
+    id: "w3c-understanding-keyboard",
+    title: "Understanding Success Criterion 2.1.1: Keyboard",
+    authors: [],
+    organisation: "World Wide Web Consortium (W3C)",
+    url: "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html",
+    type: "website",
+    tier: 1,
+    topics: ["WCAG", "keyboard", "keyboard emulators"],
+    access: "open",
+    verification: "url-checked",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Read 2026-12-15 (informative). Level A. All functionality operable through a keyboard interface without specific timings for individual keystrokes, except where the underlying function needs path-dependent input (the exception is about the function, not the input technique: handwriting input of text is not exempt, because text input is not path-dependent). Does not discourage mouse or other input in addition. Keyboard operation serves people with no vision, who cannot use devices needing eye-hand coordination, and people using alternate keyboards or keyboard emulators: speech input, sip-and-puff, on-screen keyboards, scanning software. People with low vision may find pointer tracking hard.",
+  },
+  {
+    id: "w3c-understanding-no-keyboard-trap",
+    title: "Understanding Success Criterion 2.1.2: No Keyboard Trap",
+    authors: [],
+    organisation: "World Wide Web Consortium (W3C)",
+    url: "https://www.w3.org/WAI/WCAG22/Understanding/no-keyboard-trap.html",
+    type: "website",
+    tier: 1,
+    topics: ["WCAG", "keyboard trap", "modal dialogs"],
+    access: "open",
+    verification: "url-checked",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Read 2026-12-15 (informative). Level A. If focus can be moved to a component by keyboard, it can be moved away by keyboard, and if that needs more than unmodified arrow or Tab keys or other standard exit methods, the user is told how. Applies to all content on the page (non-interference). Common in plug-ins, embedded applications and custom widgets. Restricting focus inside a modal dialog is not a failure as long as users know how to leave it.",
+  },
+  {
+    id: "w3c-understanding-character-key-shortcuts",
+    title: "Understanding Success Criterion 2.1.4: Character Key Shortcuts",
+    authors: [],
+    organisation: "World Wide Web Consortium (W3C)",
+    url: "https://www.w3.org/WAI/WCAG22/Understanding/character-key-shortcuts.html",
+    type: "website",
+    tier: 1,
+    topics: ["WCAG", "keyboard shortcuts", "speech input"],
+    access: "open",
+    verification: "url-checked",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Read 2026-12-15 (informative). Level A. If a shortcut uses only printable characters (letters, punctuation, numbers, symbols), users can turn it off, remap it to include a non-printable key such as Ctrl or Alt, or it is active only when its component has focus. Such shortcuts are easy to trigger by accident, especially by keyboard users and some speech-input users. Background section: most speech software is context-aware (dictation goes straight into fields; key presses only on explicit commands), but programs that are not context-aware can turn keywords or dictation into single key presses.",
+  },
+  {
+    id: "w3c-understanding-focus-order",
+    title: "Understanding Success Criterion 2.4.3: Focus Order",
+    authors: [],
+    organisation: "World Wide Web Consortium (W3C)",
+    url: "https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html",
+    type: "website",
+    tier: 1,
+    topics: ["WCAG", "focus order", "tab order"],
+    access: "open",
+    verification: "url-checked",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Read 2026-12-15 (informative). Level A. If a page can be navigated sequentially and the sequence affects meaning or operation, focusable components receive focus in an order that preserves meaning and operability, so users can form a consistent mental model. More than one order can be logical (row by row or column by column in a table).",
+  },
+  {
+    id: "w3c-understanding-focus-visible",
+    title: "Understanding Success Criterion 2.4.7: Focus Visible",
+    authors: [],
+    organisation: "World Wide Web Consortium (W3C)",
+    url: "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html",
+    type: "website",
+    tier: 1,
+    topics: ["WCAG", "focus indicator"],
+    access: "open",
+    verification: "url-checked",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Read 2026-12-15 (informative). Level AA. Any keyboard-operable interface has a mode where the keyboard focus indicator is visible; without it, sighted keyboard users cannot operate the page. Browsers may show focus only when the keyboard is used; authors remain responsible. Focus indicators are non-text content and so also fall under 1.4.11 Non-text Contrast; 2.4.13 Focus Appearance (AAA) gives size and shape guidance.",
+  },
+  {
+    id: "w3c-understanding-focus-not-obscured-minimum",
+    title: "Understanding Success Criterion 2.4.11: Focus Not Obscured (Minimum)",
+    authors: [],
+    organisation: "World Wide Web Consortium (W3C)",
+    url: "https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html",
+    type: "website",
+    tier: 1,
+    topics: ["WCAG", "focus", "sticky content"],
+    access: "open",
+    verification: "url-checked",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Read 2026-12-15 (informative). Level AA. When a component receives keyboard focus it is not entirely hidden by author-created content. Typical culprits are sticky headers and footers and non-modal dialogs; a cookie banner that entirely covers the focused item fails. Passing approaches include making the banner modal or placing it so it does not overlap content. Being fully unobscured is the AAA criterion 2.4.12.",
+  },
+  {
+    id: "w3c-understanding-bypass-blocks",
+    title: "Understanding Success Criterion 2.4.1: Bypass Blocks",
+    authors: [],
+    organisation: "World Wide Web Consortium (W3C)",
+    url: "https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html",
+    type: "website",
+    tier: 1,
+    topics: ["WCAG", "skip links", "landmarks"],
+    access: "open",
+    verification: "url-checked",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Read 2026-12-15 (informative). Level A. A mechanism to bypass blocks of content repeated across pages, such as navigation and headers. People who navigate sequentially must otherwise move through the repeated content on every page, unlike a mouse user who clicks directly on the target. The criterion does not require mechanisms that duplicate browser features.",
+  },
+  {
+    id: "webaim-keyboard-accessibility",
+    title: "Keyboard Accessibility",
+    authors: [],
+    organisation: "WebAIM",
+    url: "https://webaim.org/techniques/keyboard/",
+    type: "website",
+    tier: 2,
+    topics: ["keyboard", "focus indicator", "tab order", "testing"],
+    access: "open",
+    verification: "url-checked",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Read 2026-12-15. Many people with motor disabilities rely on a keyboard (tremor, little or no use of hands). Common problems: removed or faint focus indicators, illogical navigation order, positive tabindex values, non-interactive elements made focusable, links without href, custom widgets without keyboard support, keyboard traps, and long lists of links that are tiring to tab through. Advises structuring source order correctly and then styling, using native links, buttons and form controls, and testing with the keyboard; tabulates standard keystrokes (Tab, Shift+Tab, Enter, Space, arrow keys, Esc) for common controls.",
+  },
+  {
+    id: "whatwg-html-tabindex",
+    title: "HTML Living Standard: 6.6.3 The tabindex attribute",
+    authors: [],
+    organisation: "WHATWG",
+    url: "https://html.spec.whatwg.org/multipage/interaction.html#attr-tabindex",
+    type: "standard",
+    tier: 1,
+    topics: ["HTML", "tabindex", "focus"],
+    access: "open",
+    verification: "url-checked",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Read 2026-12-15. tabindex expresses an author's preference about focusability: 0 makes an element click-focusable and sequentially focusable in document order; a negative value makes it focusable by script or click but not by sequential navigation; positive integers create a separate ordering in which higher values come later. tabindex cannot make an element non-focusable; only disabling it or making it inert can.",
+  },
+  {
+    id: "chiou-alotaibi-halfond-2023",
+    title: "BAGEL: An Approach to Automatically Detect Navigation-Based Web Accessibility Barriers for Keyboard Users",
+    authors: ["Chiou, P. T.", "Alotaibi, A. S.", "Halfond, W. G. J."],
+    container: "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (CHI '23)",
+    publisher: "ACM",
+    year: 2023,
+    pages: "1-17",
+    doi: "10.1145/3544548.3580749",
+    type: "conference-paper",
+    tier: 1,
+    topics: ["keyboard", "automated testing", "web accessibility"],
+    access: "open",
+    verification: "bibliographic",
+    lastVerifiedAt: "2026-12-15",
+    notes:
+      "Abstract read (Semantic Scholar/OpenAlex); the ACM open-access PDF returned 403 and was not bypassed. States that keyboard navigation is critical to people with various disabilities and that modern websites often violate keyboard navigability guidelines; presents an automated technique for detecting navigation-based keyboard barriers, reported to have high precision and recall on real-world subjects. No figures are cited from it.",
+  },
+]);

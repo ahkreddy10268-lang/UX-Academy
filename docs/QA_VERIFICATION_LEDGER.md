@@ -1427,3 +1427,20 @@ Change impact: one new entry, a new source file `content/sources/semantic.ts` (1
 | Build | `npm run build` | exit 0; 1008/1008; `/library/semantic-html` prerendered | PASS |
 | Entry review | `entry-review.cjs semantic-html` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block C: keyboard-accessibility published, on `1210f82` + tree
+
+Change impact: one new entry, a new source file `content/sources/keyboard.ts` (10 records; `w3c-apg-keyboard`, `mdn-html-accessibility` and `webaim-screen-reader-survey-10` reused), a third plate in `accessibility-sheets.tsx`, one register record, generated docs. Full gate sequence and all site-wide suites run.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <10 ids>` | 1 doi-verified, 9 url-reachable | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts keyboard-accessibility` | no integrity problems; 13 references all verified | PASS |
+| Fact check | speech-input claims re-read against Understanding 2.1.4 | first draft overstated the risk (said dictation becomes key presses); corrected to the source: only speech programs that are not context-aware do so | FIXED |
+| Check | `npm run check` | exit 0; 699/699 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | written | PASS |
+| Plate | `render-plates.tsx keyboard-accessibility`, light + dark | first render crowded the Search label against the nav links; spacing fixed and re-rendered; markers clear of text | PASS |
+| Build | `npm run build` | exit 0; 1009/1009; `/library/keyboard-accessibility` prerendered | PASS |
+| Entry review | `entry-review.cjs keyboard-accessibility` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

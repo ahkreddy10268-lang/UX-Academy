@@ -5,10 +5,10 @@
 
 | Measure | Count |
 |---|---|
-| Registered Level-1 plates | 169 |
-| Published entries with a plate | 148 / 148 |
+| Registered Level-1 plates | 170 |
+| Published entries with a plate | 149 / 149 |
 | Subject plates | 20 / 20 |
-| Plates in the current system (dark technical or instructional sheet) | 167 |
+| Plates in the current system (dark technical or instructional sheet) | 168 |
 | Plates still in the earlier pastel style | 2 |
 | Level-2 figures | 47 |
 | Level-3 explorers (on plates) | 9 |
@@ -30,7 +30,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | 7 | Wireframe & Prototyping Illustrations | 1 | 1 | 0 | 0 | 1 / 0 / 0 | developing | — |
 | 8 | Visual Design & Composition Illustrations | 8 | 8 | 2 | 6 | 8 / 0 / 0 | developing | `gestalt-principles`, `colour-contrast-ratio`, `visual-hierarchy`, `modular-type-scale`, `aesthetic-and-minimalist-design` |
 | 9 | Design Systems Illustrations | 29 | 29 | 3 | 7 | 29 / 0 / 0 | developing | `atomic-design`, `design-system`, `design-tokens`, `primitive-tokens`, `semantic-tokens`, `theme-architecture`, `design-language`, `spacing-scales`, `typography-scales`, `colour-systems`, `elevation-systems`, `icon-systems`, `component-libraries`, `component-architecture`, `variants`, `component-properties`, `component-state-management`, `empty-states`, `loading-states`, `skeleton-screens`, `progressive-loading`, `error-states`, `data-tables`, `design-governance`, `design-system-versioning`, `design-qa`, `design-system-audits`, `multi-brand-systems` |
-| 10 | Usability & Accessibility Illustrations | 6 | 6 | 1 | 0 | 6 / 0 / 0 | developing | `usability`, `accessibility-concept`, `wcag`, `inclusive-design`, `semantic-html` |
+| 10 | Usability & Accessibility Illustrations | 7 | 7 | 1 | 0 | 7 / 0 / 0 | developing | `usability`, `accessibility-concept`, `wcag`, `inclusive-design`, `semantic-html`, `keyboard-accessibility` |
 | 11 | Responsive & Adaptive Design Illustrations | 1 | 1 | 0 | 0 | 1 / 0 / 0 | developing | `responsive-systems` |
 | 12 | UX Evaluation & Optimization Illustrations | 16 | 15 | 7 | 2 | 16 / 0 / 0 | developing | `nielsen-usability-heuristics`, `keystroke-level-model`, `shneiderman-golden-rules`, `heuristic-evaluation`, `cognitive-walkthrough`, `usability-testing`, `system-usability-scale`, `nasa-tlx`, `net-promoter-score`, `task-success-rate`, `ab-testing`, `confidence-intervals`, `sample-size-estimation`, `heart-framework` |
 
@@ -39,7 +39,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | Method | L1 plates (primary) | L2 figures |
 |---|---:|---:|
 | Conceptual & Metaphorical | 25 | 8 |
-| Process & Sequential | 36 | 15 |
+| Process & Sequential | 37 | 15 |
 | Relationship & Systems | 24 | 12 |
 | Comparison & Contrast | 61 | 10 |
 | Hierarchy & Classification | 23 | 2 |
@@ -189,6 +189,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | `prototyping` | entry | ux-concept | relationship | current · instructional sheet | retain | Sheet (D-138 Block B): a triangle after Houde and Hill (1997) with corners Role, Look and feel and Implementation, each with its question, and four numbered markers placing illustrative prototypes for a meal-planning app by what they explore, the fourth an integration prototype in the centre. | 0 | — |
 | `inclusive-design` | entry | usability-accessibility | comparison | current · instructional sheet | retain | Sheet (D-138 Block C): one illustrative video player shown sound-only and with captions, checked against three rows of people excluded permanently (deaf viewer), temporarily (ear infection) and situationally (loud train), crosses and ticks per version, and a last row asking who is still missing (a sign-language user, a question mark under captions). | 0 | — |
 | `semantic-html` | entry | usability-accessibility | comparison | current · instructional sheet | retain | Sheet (D-138 Block C): one illustrative checkout card that looks identical built two ways: div markup (announced as plain text, skipped by Tab, cross) and HTML elements h2 and button (announced as heading 2 and button, reachable and operable by keyboard, tick), with numbered markers on look, element, announcement and keyboard. | 0 | — |
+| `keyboard-accessibility` | entry | usability-accessibility | process | current · instructional sheet | retain | Sheet (D-138 Block C): an illustrative product page (skip link, nav links, search field, a three-tab list, an Add to basket button with a focus ring) beside its tab order as a sequence of five stops, with markers on the skip link, the order, the single tab stop for the tab list (arrows inside) and the visible focus. | 0 | — |
 | `usefulness` | entry | ux-concept | comparison | current · instructional sheet | retain | Sheet (D-132): a utility-by-usability grid — right or wrong functions against hard or easy to use — with only the right-and-easy cell ticked as useful. | 0 | — |
 | `desirability` | entry | ux-concept | process | current · instructional sheet | retain | Sheet (D-132): an illustrative product-reaction-word study — a balanced word list with one participant's five picks, and the share of 20 people choosing each top word, including an unwanted one. | 0 | — |
 | `design-processes` | entry | ux-process | comparison | current · instructional sheet | retain | Sheet (D-132): three process models — Double Diamond, design thinking, ISO human-centred design — aligned row by row on the shared activities understand, frame, create and test, with an iterate arrow back up. | 0 | — |
@@ -417,6 +418,7 @@ A figure has one primary category (and may list secondaries). Level 2 and Level 
 | `prototyping` | A triangle after Houde and Hill's model of what prototypes prototype. Its top corner is labelled Role, 'What is it for?'; its bottom-left corner Implementation, 'How will it work?'; its bottom-right corner Look and feel, 'What is it like?'. Four numbered markers place illustrative prototypes for a meal-planning app by the question each explores: 1 near Role, 2 near Look and feel, 3 near Implementation, and 4 in the centre, where all three are combined. |
 | `inclusive-design` | Two versions of the same illustrative video player sit side by side: the first plays with sound only; the second shows a caption bar reading 'Due 2pm'. Below them, rows list three people who meet the same barrier for different reasons: Permanent, a deaf viewer; Temporary, a viewer with an ear infection; Situational, a viewer on a loud train. Each row has a cross under the sound-only player and a tick under the captioned one. A last row, 'Still missing?', names a sign-language user, with a cross under sound only and a question mark under captions, because captions are not sign language. |
 | `semantic-html` | An illustrative checkout card with the heading 'Checkout' and a 'Pay now' button, labelled 'Same look, two builds'. Below it, two columns. The left, 'DIV MARKUP', shows the card built as '<div> Checkout' and '<div> Pay now'; a screen reader announces only 'Checkout' and 'Pay now', and a cross marks 'Tab skips it'. The right, 'HTML ELEMENTS', shows '<h2> Checkout' and '<button> Pay now'; a screen reader announces 'Checkout, heading 2' and 'Pay now, button', and a tick marks 'Tab, Enter, Space'. Numbered markers point to the card, the element names, the announcements and the keyboard row. |
+| `keyboard-accessibility` | An illustrative product page with, from top to bottom, a 'Skip to content' link, navigation links Home, Orders and Help, a Search field, a tab list with Details (selected), Delivery and Returns, a note 'arrows between tabs', two lines of panel text and an 'Add to basket' button outlined by a focus ring. Beside the page, a column headed 'Tab order' lists the stops in sequence, joined by downward arrows: Skip link, Nav links, Search, Tabs (1 stop), Add to basket, the last outlined as the current focus. |
 | `usefulness` | A two-by-two grid. Rows are utility: 'Right functions' on top, 'Wrong functions' below. Columns are usability: 'Hard to use' on the left, 'Easy to use' on the right. Top right, the only cell with a tick: 'Useful' — does the job, easily. Top left, with a cross: 'Buried' — everything needed is there, but people cannot reach it. Bottom right, with a cross: 'Easy, wrong job' — smooth to use, but not what people need. Bottom left, with a cross: 'Neither'. |
 | `desirability` | An illustrative product-reaction-word study. Left, 'Pick five words': ten word cards in two columns — Calm, Busy, Clean, Cheap, Fresh, Dated, Clear, Boring, Friendly, Confusing — of which one participant's five choices (Calm, Clean, Fresh, Clear, Friendly) are bold and ticked. Right, 'Chosen by (of 20)': bars for the most-chosen words — Calm 70 %, Clear 55 %, Fresh 40 %, Friendly 35 %, Cheap 30 % — with Cheap, a word the team had listed as a risk, among them. |
 | `design-processes` | A table comparing three process models row by row. Columns: Double Diamond, Design thinking (IDEO's phases) and ISO human-centred design. Rows are the shared activities. Understand: Discover / Gather / Context of use. Frame: Define / Frame, synthesise / Requirements. Create: Develop / Generate, make / Design solutions. Test: Deliver / Test / Evaluate. On the left, a dashed arrow runs from the Test row back up to the Understand row, labelled iterate. |

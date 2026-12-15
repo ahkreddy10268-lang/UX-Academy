@@ -529,7 +529,7 @@ Standards, techniques and the lived experience of disability in digital products
 
 ### Techniques & assistive technology (`techniques`)
 
-- ◻️ Keyboard Accessibility — *Technique* · `keyboard-accessibility`
+- ✅ Keyboard Accessibility — *Technique* · `keyboard-accessibility`
 - ◻️ Focus Management — *Technique* · `focus-management`
 - ◻️ Focus Order — *Technique* · `focus-order`
 - ✅ Semantic HTML — *Technique* · `semantic-html`
