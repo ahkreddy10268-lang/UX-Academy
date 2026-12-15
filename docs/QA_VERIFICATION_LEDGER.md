@@ -1444,3 +1444,21 @@ Change impact: one new entry, a new source file `content/sources/keyboard.ts` (1
 | Build | `npm run build` | exit 0; 1009/1009; `/library/keyboard-accessibility` prerendered | PASS |
 | Entry review | `entry-review.cjs keyboard-accessibility` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block C: focus-management published, on `6b9c21f` + tree
+
+Change impact: one new entry, a new source file `content/sources/focus.ts` (7 records; `govuk-error-summary`, `w3c-understanding-no-keyboard-trap`, `-focus-order`, `-focus-visible`, `-focus-not-obscured-minimum`, `-status-messages` and `webaim-screen-reader-survey-10` reused; the focus-order note extended), a fourth plate in `accessibility-sheets.tsx`, one register record, generated docs. Full gate sequence and all site-wide suites run.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <7 ids>` | 1 doi-verified, 6 url-reachable | PASS |
+| Duplicate id | first draft re-registered `govuk-error-summary`, already in `ux-writing.ts` | duplicate removed; existing record reused | FIXED |
+| Integrity | `npx tsx scripts/entry-integrity.ts focus-management` | no integrity problems; 14 references all verified | PASS |
+| Fact check | claims re-read against sources | a labelled illustrative outcome removed; the route-change heading finding scoped to screen-reader testers; an unsourced mobile claim replaced with the HTML standard's close-request examples | FIXED |
+| Check | `npm run check` | exit 0; 701/701 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | written | PASS |
+| Plate | `render-plates.tsx focus-management`, light + dark | first scrim (ink at 10%) lightened the page in dark; switched to the sunken token; return outline drawn above the scrim; markers clear of text | PASS |
+| Build | `npm run build` | exit 0; 1010/1010; `/library/focus-management` prerendered | PASS |
+| Entry review | `entry-review.cjs focus-management` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

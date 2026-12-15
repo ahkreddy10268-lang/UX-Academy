@@ -260,5 +260,71 @@ export const keyboardAccessibilityPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [inclusiveDesignPlate, semanticHtmlPlate, keyboardAccessibilityPlate];
+/* Focus management: one modal dialog's life — focus moves in, the page behind is inert, Tab wraps, and focus returns to the trigger. */
+const FM_FILES = [
+  { y: 10, name: "budget.xlsx" },
+  { y: 44, name: "report.pdf" },
+  { y: 78, name: "notes.txt" },
+] as const;
+const FM_PATH = ["Delete (trigger)", "Cancel, in dialog", "Tab wraps inside", "Esc or Cancel", "Back to Delete"] as const;
+const FM_Y = [74, 112, 150, 188, 226] as const;
+
+export const focusManagementPlate: IllustrationEntry = {
+  slug: "focus-management",
+  title: "Focus management plate",
+  canvas: "sheet",
+  description:
+    "An illustrative file list with three rows, budget.xlsx, report.pdf and notes.txt, each with a Delete button. The page is dimmed because a modal dialog sits over it, titled 'Delete report.pdf?', with two lines of text and two buttons, Cancel and Delete. Cancel has the focus ring. A looped arrow under the buttons runs from Delete back to Cancel. The Delete button in the report.pdf row has a dashed outline marking where focus will return. Beside the page, a column headed 'Focus path' lists the sequence joined by downward arrows: Delete (trigger); Cancel, in dialog; Tab wraps inside; Esc or Cancel; Back to Delete, the last outlined as the final focus.",
+  key: [
+    { n: "1", label: "Focus moves in", detail: "opening the dialog puts focus inside it; for a destructive step, on the least destructive choice" },
+    { n: "2", label: "The page behind is inert", detail: "content outside a modal dialog cannot be reached by keyboard, pointer or screen reader until it closes" },
+    { n: "3", label: "Tab stays inside", detail: "Tab and Shift+Tab wrap within the dialog, and Escape closes it" },
+    { n: "4", label: "Focus comes back", detail: "on close, focus returns to the control that opened the dialog, so the user continues where they were" },
+  ],
+  Art: () => (
+    <g>
+      <UiFrame x={8} y={8} w={248} h={284}>
+        {FM_FILES.map((f) => (
+          <g key={f.name}>
+            <UiText x={12} y={f.y + 18}>
+              {f.name}
+            </UiText>
+            <UiButton x={166} y={f.y + 2} w={70} h={24} label="Delete" variant="secondary" />
+          </g>
+        ))}
+        <rect x={0} y={0} width={248} height={262} fill={S.sunken} fillOpacity={0.7} />
+        <rect x={161} y={41} width={80} height={34} rx={9} fill="none" stroke={S.accent} strokeWidth="1.2" strokeDasharray="3 3" {...hair} />
+        <rect x={14} y={112} width={220} height={136} rx={8} fill={S.surface} stroke={S.ruleStrong} strokeWidth="0.9" {...hair} />
+        <UiText x={28} y={138} size={T.strong} weight={600}>
+          Delete report.pdf?
+        </UiText>
+        <TextBar x={28} y={152} w={176} />
+        <TextBar x={28} y={164} w={120} />
+        <UiButton x={46} y={184} w={84} label="Cancel" variant="secondary" focus />
+        <UiButton x={142} y={184} w={80} label="Delete" />
+        <path d="M182 214 C182 236, 88 236, 88 217 M84 222 L88 216 L92 222" fill="none" stroke={S.ink2} strokeWidth="1" {...hair} />
+      </UiFrame>
+
+      <UiText x={268} y={46} tone="ink3" mono>
+        FOCUS PATH
+      </UiText>
+      {FM_PATH.map((label, i) => (
+        <g key={label}>
+          {i === FM_PATH.length - 1 && <rect x={262} y={FM_Y[i] - 17} width={128} height={26} rx={6} fill="none" stroke={S.accent} strokeWidth="1.4" {...hair} />}
+          <UiText x={270} y={FM_Y[i]} weight={i === FM_PATH.length - 1 ? 600 : 400}>
+            {label}
+          </UiText>
+          {i < FM_PATH.length - 1 && <path d={`M282 ${FM_Y[i] + 8} V${FM_Y[i + 1] - 20} M278 ${FM_Y[i + 1] - 24} L282 ${FM_Y[i + 1] - 20} L286 ${FM_Y[i + 1] - 24}`} fill="none" stroke={S.ink2} strokeWidth="1" {...hair} />}
+        </g>
+      ))}
+
+      <Marker x={36} y={219} n={1} />
+      <Marker x={124} y={54} n={2} />
+      <Marker x={222} y={252} n={3} />
+      <Marker x={150} y={88} n={4} />
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [inclusiveDesignPlate, semanticHtmlPlate, keyboardAccessibilityPlate, focusManagementPlate];
 export default plates;

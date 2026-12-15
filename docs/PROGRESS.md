@@ -775,3 +775,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - New source file `content/sources/keyboard.ts` (10 records); third plate in `accessibility-sheets.tsx` (product page and its tab order).
 - All gates and suites PASS; build 1009/1009. One overstatement about speech input corrected during fact-checking (QA ledger).
 - **Next:** `focus-management` (Block C), starting with source research.
+
+## Session 78 (cont.) — Block C: Focus Management published (2026-12-15)
+
+- New `technique` entry `focus-management` (Accessibility & Inclusive Design › Techniques & assistive technology). Focus moves as changes of context and their triggers (WCAG 3.2.1, 3.2.2); the modal dialog lifecycle — move in, contain, exit, return (ARIA Authoring Practices); the native `dialog` element, close requests and the `inert` attribute (HTML Living Standard); focus order for non-modal content (2.4.3); error summaries (GOV.UK); move versus announce (4.1.3); route changes in single-page apps (Sutton 2019, a five-session practitioner study); conformance versus behaviour (Carvalho et al. 2016, abstract).
+- New source file `content/sources/focus.ts` (7 records); fourth plate in `accessibility-sheets.tsx` (a delete dialog's focus path, from trigger into the dialog and back).
+- All gates and suites PASS; build 1010/1010.
+- **Next:** `aria` (Block C), starting with source research.

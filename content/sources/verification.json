@@ -721,6 +721,14 @@
     "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
+  "carvalho-ferreira-freire-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Accessibility evaluation of rich internet applications interface components for mobile screen readers",
+    "registeredYear": 2016,
+    "registeredContainer": "Proceedings of the 31st Annual ACM Symposium on Applied Computing",
+    "similarity": 1
+  },
   "chakra-ui-installation": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
@@ -1634,7 +1642,7 @@
   },
   "govuk-error-summary": {
     "status": "url-reachable",
-    "checkedAt": "2026-11-16",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "govuk-frontend-repo": {
@@ -4602,6 +4610,11 @@
     "registeredContainer": "Internet Policy Review",
     "similarity": 1
   },
+  "sutton-2019-client-routing": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "sweller-1988": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -4938,6 +4951,11 @@
     "checkedAt": "2026-11-16",
     "httpStatus": 200
   },
+  "w3c-apg-dialog-modal": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "w3c-apg-grid": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
@@ -5071,6 +5089,16 @@
   "w3c-understanding-non-text-contrast": {
     "status": "url-reachable",
     "checkedAt": "2026-11-24",
+    "httpStatus": 200
+  },
+  "w3c-understanding-on-focus": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "w3c-understanding-on-input": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "w3c-understanding-pause-stop-hide": {
@@ -5304,7 +5332,17 @@
     "checkedAt": "2026-11-16",
     "httpStatus": 200
   },
+  "whatwg-html-dialog": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "whatwg-html-div": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "whatwg-html-inert": {
     "status": "url-reachable",
     "checkedAt": "2026-12-15",
     "httpStatus": 200

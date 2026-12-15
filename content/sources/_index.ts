@@ -15,22 +15,23 @@ import m11 from "./ethics";
 import m12 from "./evaluation";
 import m13 from "./findability";
 import m14 from "./fitts";
-import m15 from "./formula-library";
-import m16 from "./foundations-frameworks";
-import m17 from "./fundamentals";
-import m18 from "./hci-history";
-import m19 from "./human-ai";
-import m20 from "./inclusive";
-import m21 from "./interaction-models";
-import m22 from "./interaction-principles";
-import m23 from "./keyboard";
-import m24 from "./measurement";
-import m25 from "./prototyping";
-import m26 from "./research-methods";
-import m27 from "./resources";
-import m28 from "./semantic";
-import m29 from "./service-design";
-import m30 from "./ux-writing";
+import m15 from "./focus";
+import m16 from "./formula-library";
+import m17 from "./foundations-frameworks";
+import m18 from "./fundamentals";
+import m19 from "./hci-history";
+import m20 from "./human-ai";
+import m21 from "./inclusive";
+import m22 from "./interaction-models";
+import m23 from "./interaction-principles";
+import m24 from "./keyboard";
+import m25 from "./measurement";
+import m26 from "./prototyping";
+import m27 from "./research-methods";
+import m28 from "./resources";
+import m29 from "./semantic";
+import m30 from "./service-design";
+import m31 from "./ux-writing";
 
 export const rawSources: Source[] = [
   ...m0,
@@ -63,5 +64,6 @@ export const rawSources: Source[] = [
   ...m27,
   ...m28,
   ...m29,
-  ...m30
+  ...m30,
+  ...m31
 ];

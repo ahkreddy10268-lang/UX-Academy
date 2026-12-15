@@ -67,7 +67,7 @@ export default defineSources([
     verification: "url-checked",
     lastVerifiedAt: "2026-12-15",
     notes:
-      "Read 2026-12-15 (informative). Level A. If a page can be navigated sequentially and the sequence affects meaning or operation, focusable components receive focus in an order that preserves meaning and operability, so users can form a consistent mental model. More than one order can be logical (row by row or column by column in a table).",
+      "Read 2026-12-15 (informative). Level A. If a page can be navigated sequentially and the sequence affects meaning or operation, focusable components receive focus in an order that preserves meaning and operability, so users can form a consistent mental model. More than one order can be logical (row by row or column by column in a table). Re-read 2026-12-15 for focus management: in a non-modal dialog example the dialog's interactive elements are inserted in the focus order right after the trigger button; in a modal dialog example focus is set within the dialog, content outside becomes inert, and on dismissal focus returns to the button or the element after it. Techniques SCR26 (insert dynamic content immediately after its trigger) and H102 (modal dialogs with the HTML dialog element); failure F85 (dialogs or menus not adjacent to their trigger in the sequential order).",
   },
   {
     id: "w3c-understanding-focus-visible",
