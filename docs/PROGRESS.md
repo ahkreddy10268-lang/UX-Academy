@@ -671,3 +671,8 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - Back-link from `teslers-law`. All gates and suites PASS.
 - **Block A complete:** Domain 2 has 35 published, 11 addressed within, 0 planned.
 - **Next:** ask the owner to approve the merge to `main` (go-live, D-138); then Block B.
+
+## Session 78 (cont.) — Block A released (2026-12-15)
+
+- Owner approved the merge. ahkreddy10268-lang/UX-Academy#12 (21 commits) merged into `main` as `f85b6b0`; Vercel preview and production deployments succeeded; live pages checked (200). D-141.
+- **Next:** Block B (empty subjects), per D-138 and `docs/V1_CONTENT_SCOPE.md`.

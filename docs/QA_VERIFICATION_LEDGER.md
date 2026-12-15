@@ -1209,3 +1209,15 @@ Change impact: one new entry, 7 new source records, one plate, one register reco
 | Build | `npm run build` | exit 0; 1000/1000 | PASS |
 | Entry review | `entry-review.cjs occams-razor` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block A release: PR #12 merged to `main` (`f85b6b0`)
+
+Release check only; no code changed after `c276543`, whose full QA run is recorded above.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Mergeability | GitHub API, PR #12 | mergeable, state clean; 21 ahead, 0 behind | PASS |
+| Preview deploy | commit status on `c276543` | Vercel success | PASS |
+| Merge | GitHub API merge (merge commit) | `f85b6b0` on `main` | PASS |
+| Production deploy | commit status on `f85b6b0` | Vercel success | PASS |
+| Live pages | `curl` production `/`, `/library/{occams-razor,parkinsons-law,pareto-principle,loss-aversion}`, `/coverage` | all 200 with correct titles | PASS |
