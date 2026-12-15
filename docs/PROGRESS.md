@@ -782,3 +782,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - New source file `content/sources/focus.ts` (7 records); fourth plate in `accessibility-sheets.tsx` (a delete dialog's focus path, from trigger into the dialog and back).
 - All gates and suites PASS; build 1010/1010.
 - **Next:** `aria` (Block C), starting with source research.
+
+## Session 78 (cont.) — Block C: WAI-ARIA published (2026-12-15)
+
+- New `standard` entry `aria` (Accessibility & Inclusive Design › Standards & conformance), WAI-ARIA 1.2 (W3C Recommendation, 6 June 2023; 1.3 a Working Draft). Roles, states and properties and the role categories; native first and the ARIA in HTML rules; the accessible name computation order; aria-hidden, live regions and landmarks; WCAG 4.1.2, 2.5.3 and 4.1.3; 'a role is a promise' and cloak versus enhance (Authoring Practices); the WebAIM Million 2026 association between ARIA and detected errors (not causal); conformant components failing with mobile screen readers (Carvalho et al. 2016); inconsistent landmark use (Aydin et al. 2020).
+- New source file `content/sources/aria.ts` (6 records); fifth plate in `accessibility-sheets.tsx` (a Mute toggle traced from markup to announcement, beside a div that claims the button role).
+- All gates and suites PASS; build 1011/1011.
+- **Next:** `screen-readers` (Block C), starting with source research.

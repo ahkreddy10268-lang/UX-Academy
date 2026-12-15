@@ -145,7 +145,7 @@ export default defineSources([
     verification: "url-checked",
     lastVerifiedAt: "2026-12-15",
     notes:
-      "Read 2026-12-15 (2026 edition; the URL shows the latest report). Automated WAVE evaluation of the top million home pages, so it counts only detectable errors. Home pages with ARIA averaged 59.1 detected errors against 42 without; WebAIM says this does not necessarily mean ARIA caused them, as those pages were also more complex. 33.1% of form inputs were not properly labelled; skipped heading levels appeared on 41.8% of pages and 7.5% had no headings; a main element or landmark was present on 46.1% of home pages; 22% of ARIA menus lacked necessary markup and interactions.",
+      "Read 2026-12-15 (2026 edition; the URL shows the latest report). Automated WAVE evaluation of the top million home pages, so it counts only detectable errors. Home pages with ARIA averaged 59.1 detected errors against 42 without; WebAIM says this does not necessarily mean ARIA caused them, as those pages were also more complex. 33.1% of form inputs were not properly labelled; skipped heading levels appeared on 41.8% of pages and 7.5% had no headings; a main element or landmark was present on 46.1% of home pages; 22% of ARIA menus lacked necessary markup and interactions. Re-read 2026-12-15 (ARIA section): 82.7% of home pages used ARIA excluding landmark roles (79.4% in 2025); over 133 ARIA attributes per page on average, up 27% in a year and more than six times 2019; 5.7% of home pages had an ARIA menu. More ARIA attributes were associated with more detected errors. The report links the rise to more complex pages, third-party frameworks and AI-assisted coding.",
   },
   {
     id: "mdn-html-accessibility",

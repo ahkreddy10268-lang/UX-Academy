@@ -256,6 +256,14 @@
     "checkedAt": "2026-11-12",
     "httpStatus": 200
   },
+  "aydin-et-al-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "SaIL: saliency-driven injection of ARIA landmarks",
+    "registeredYear": 2020,
+    "registeredContainer": "Proceedings of the 25th International Conference on Intelligent User Interfaces",
+    "similarity": 1
+  },
   "baddeley-1994": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -4946,6 +4954,11 @@
     "registeredContainer": "Psychologische Forschung",
     "similarity": 1
   },
+  "w3c-accname-12": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "w3c-apg-button": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -4964,6 +4977,11 @@
   "w3c-apg-keyboard": {
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
+    "httpStatus": 200
+  },
+  "w3c-apg-read-me-first": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "w3c-apg-table": {
@@ -5071,6 +5089,11 @@
     "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
+  "w3c-understanding-label-in-name": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "w3c-understanding-labels-instructions": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -5133,7 +5156,17 @@
   },
   "w3c-wai-aria-12": {
     "status": "url-reachable",
-    "checkedAt": "2026-11-16",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "w3c-wai-aria-13-wd": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
+  "w3c-wai-aria-overview": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "w3c-wai-page-structure-tutorial": {

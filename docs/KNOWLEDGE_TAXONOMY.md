@@ -520,7 +520,7 @@ Standards, techniques and the lived experience of disability in digital products
 - ✅ WCAG — *Standard* · `wcag`
 - ◻️ EN 301 549 — *Standard* · `en-301-549`
 - ↪️ ISO/IEC 40500 — *Standard* · `iso-iec-40500` · addressed within `wcag`
-- ◻️ WAI-ARIA — *Standard* · `aria`
+- ✅ WAI-ARIA — *Standard* · `aria`
 - ◻️ Section 508 — *Standard* · `section-508`
 - ◻️ European Accessibility Act — *Standard* · `european-accessibility-act`
 - ↪️ POUR Principles — *Principle* · `pour` · addressed within `wcag`

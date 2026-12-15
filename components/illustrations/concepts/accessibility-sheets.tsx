@@ -326,5 +326,110 @@ export const focusManagementPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [inclusiveDesignPlate, semanticHtmlPlate, keyboardAccessibilityPlate, focusManagementPlate];
+/* ARIA: one toggle button traced from markup to announcement (role, name, state), beside a div that claims the role without its behaviour. */
+const AR_PARTS = [
+  { x1: 21, x2: 49, label: "NAME" },
+  { x1: 60, x2: 156, label: "ROLE" },
+  { x1: 167, x2: 200, label: "STATE" },
+] as const;
+const AR_ROWS = [
+  { y: 186, label: "Announced", ok: true },
+  { y: 218, label: "Tab reaches it", ok: false },
+  { y: 250, label: "Space presses", ok: false },
+] as const;
+
+export const ariaPlate: IllustrationEntry = {
+  slug: "aria",
+  title: "WAI-ARIA plate",
+  canvas: "sheet",
+  description:
+    "Left: an illustrative Mute button, drawn pressed, with a speaker icon. Below it, its markup over four lines: a button element with aria-pressed set to true, containing the text Mute. Below that, what a screen reader says: 'Mute, toggle button, pressed', with brackets marking 'Mute' as the name, 'toggle button' as the role and 'pressed' as the state. Right, in a panel headed 'A role is a promise': a div with role button containing Mute, and three rows: Announced, with a tick; Tab reaches it, with a cross; Space presses, with a cross.",
+  key: [
+    { n: "1", label: "Role", detail: "comes from the element (button); aria-pressed refines it into a toggle button" },
+    { n: "2", label: "State", detail: "aria-pressed adds what HTML cannot express on a button: whether it is on; script must keep it current" },
+    { n: "3", label: "Name", detail: "computed from the button's text content, so what users hear matches what they see" },
+    { n: "4", label: "A role is a promise", detail: "role=\"button\" changes only what is announced; the focus and keys a button needs must still be scripted" },
+  ],
+  Art: () => (
+    <g>
+      <UiText x={12} y={26} tone="ink3" mono>
+        RENDERED
+      </UiText>
+      <rect x={12} y={36} width={98} height={30} rx={6} fill={S.ink} stroke={S.ink} strokeWidth="0.9" {...hair} />
+      <path d="M24 47 H29 L35 42 V60 L29 55 H24 Z" fill={S.surface} />
+      <path d="M40 46 L48 56 M48 46 L40 56" stroke={S.surface} strokeWidth="1.6" {...hair} />
+      <UiText x={58} y={56} tone="surface" weight={600}>
+        Mute
+      </UiText>
+
+      <UiText x={12} y={94} tone="ink3" mono>
+        MARKUP
+      </UiText>
+      <UiText x={12} y={114} mono>
+        {"<button"}
+      </UiText>
+      <UiText x={28} y={132} mono weight={600}>
+        {'aria-pressed="true">'}
+      </UiText>
+      <UiText x={28} y={150} mono>
+        Mute
+      </UiText>
+      <UiText x={12} y={168} mono>
+        {"</button>"}
+      </UiText>
+
+      <UiText x={12} y={196} tone="ink3" mono>
+        SCREEN READER SAYS
+      </UiText>
+      <rect x={12} y={204} width={226} height={32} rx={6} fill={S.soft} stroke={S.rule} strokeWidth="0.8" {...hair} />
+      <UiText x={22} y={225}>
+        Mute, toggle button, pressed
+      </UiText>
+      {AR_PARTS.map((p) => (
+        <g key={p.label}>
+          <path d={`M${p.x1} 242 V248 H${p.x2} V242`} fill="none" stroke={S.ink2} strokeWidth="0.9" {...hair} />
+          <UiText x={(p.x1 + p.x2) / 2} y={266} tone="ink2" mono anchor="middle">
+            {p.label}
+          </UiText>
+        </g>
+      ))}
+
+      <rect x={250} y={14} width={142} height={272} rx={8} fill={S.surface} stroke={S.rule} strokeWidth="0.8" {...hair} />
+      <UiText x={262} y={38} tone="ink3" mono>
+        A ROLE IS
+      </UiText>
+      <UiText x={262} y={56} tone="ink3" mono>
+        A PROMISE
+      </UiText>
+      <UiText x={262} y={86} mono>
+        {"<div"}
+      </UiText>
+      <UiText x={270} y={104} mono weight={600}>
+        {'role="button">'}
+      </UiText>
+      <UiText x={270} y={122} mono>
+        Mute
+      </UiText>
+      <UiText x={262} y={140} mono>
+        {"</div>"}
+      </UiText>
+      {AR_ROWS.map((r) => (
+        <g key={r.label}>
+          <path d={`M258 ${r.y - 22} H386`} stroke={S.rule} strokeWidth="0.8" {...hair} />
+          <UiText x={262} y={r.y}>
+            {r.label}
+          </UiText>
+          <Verdict x={376} y={r.y - 5} ok={r.ok} />
+        </g>
+      ))}
+
+      <Marker x={96} y={109} n={1} />
+      <Marker x={226} y={127} n={2} />
+      <Marker x={76} y={145} n={3} />
+      <Marker x={366} y={50} n={4} />
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [inclusiveDesignPlate, semanticHtmlPlate, keyboardAccessibilityPlate, focusManagementPlate, ariaPlate];
 export default plates;

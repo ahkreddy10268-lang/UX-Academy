@@ -2,36 +2,37 @@
 import type { Source } from "../../lib/content/schema";
 import m0 from "./accessibility-visual";
 import m1 from "./ai-ux";
-import m2 from "./cognition-hci";
-import m3 from "./cognitive-effects";
-import m4 from "./comparisons-workshops";
-import m5 from "./conversational";
-import m6 from "./core";
-import m7 from "./critique";
-import m8 from "./dataviz";
-import m9 from "./design-systems";
-import m10 from "./disability";
-import m11 from "./ethics";
-import m12 from "./evaluation";
-import m13 from "./findability";
-import m14 from "./fitts";
-import m15 from "./focus";
-import m16 from "./formula-library";
-import m17 from "./foundations-frameworks";
-import m18 from "./fundamentals";
-import m19 from "./hci-history";
-import m20 from "./human-ai";
-import m21 from "./inclusive";
-import m22 from "./interaction-models";
-import m23 from "./interaction-principles";
-import m24 from "./keyboard";
-import m25 from "./measurement";
-import m26 from "./prototyping";
-import m27 from "./research-methods";
-import m28 from "./resources";
-import m29 from "./semantic";
-import m30 from "./service-design";
-import m31 from "./ux-writing";
+import m2 from "./aria";
+import m3 from "./cognition-hci";
+import m4 from "./cognitive-effects";
+import m5 from "./comparisons-workshops";
+import m6 from "./conversational";
+import m7 from "./core";
+import m8 from "./critique";
+import m9 from "./dataviz";
+import m10 from "./design-systems";
+import m11 from "./disability";
+import m12 from "./ethics";
+import m13 from "./evaluation";
+import m14 from "./findability";
+import m15 from "./fitts";
+import m16 from "./focus";
+import m17 from "./formula-library";
+import m18 from "./foundations-frameworks";
+import m19 from "./fundamentals";
+import m20 from "./hci-history";
+import m21 from "./human-ai";
+import m22 from "./inclusive";
+import m23 from "./interaction-models";
+import m24 from "./interaction-principles";
+import m25 from "./keyboard";
+import m26 from "./measurement";
+import m27 from "./prototyping";
+import m28 from "./research-methods";
+import m29 from "./resources";
+import m30 from "./semantic";
+import m31 from "./service-design";
+import m32 from "./ux-writing";
 
 export const rawSources: Source[] = [
   ...m0,
@@ -65,5 +66,6 @@ export const rawSources: Source[] = [
   ...m28,
   ...m29,
   ...m30,
-  ...m31
+  ...m31,
+  ...m32
 ];

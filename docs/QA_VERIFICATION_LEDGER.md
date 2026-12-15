@@ -1462,3 +1462,21 @@ Change impact: one new entry, a new source file `content/sources/focus.ts` (7 re
 | Build | `npm run build` | exit 0; 1010/1010; `/library/focus-management` prerendered | PASS |
 | Entry review | `entry-review.cjs focus-management` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block C: aria published, on `d4b6d37` + tree
+
+Change impact: one new `standard` entry, a new source file `content/sources/aria.ts` (6 records; ten existing records reused, two notes extended), a fifth plate in `accessibility-sheets.tsx`, one register record, generated docs. Full gate sequence and all site-wide suites run.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <6 ids + 2 extended>` | 1 doi-verified, 7 url-reachable; no duplicate ids (868 records) | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts aria` | no integrity problems; 15 references all verified | PASS |
+| Fact check | claims re-read against sources | removed an unsourced live-region implementation tip; softened an unsourced claim about native-element support; replaced an emoji in exercise markup | FIXED |
+| Register | `npm run check` (first run) | the new register line ended in a literal `\n`, joining it to the next record (TS1127); fixed | FIXED |
+| Check | `npm run check` | exit 0; 703/703 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | written | PASS |
+| Plate | `render-plates.tsx aria`, light + dark | first render's NAME/ROLE/STATE brackets misaligned with the announcement; positions fixed and re-rendered; markers clear of text | PASS |
+| Build | `npm run build` | exit 0; 1011/1011; `/library/aria` prerendered | PASS |
+| Entry review | `entry-review.cjs aria` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

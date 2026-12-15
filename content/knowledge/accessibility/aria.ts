@@ -1,0 +1,378 @@
+import { defineEntry } from "../../../lib/content/define";
+
+export default defineEntry({
+  id: "aria",
+  slug: "aria",
+  title: "WAI-ARIA",
+  alternateNames: ["ARIA", "Accessible Rich Internet Applications", "WAI-ARIA 1.2", "ARIA roles, states and properties"],
+  summary:
+    "The W3C standard of roles, states and properties that tell assistive technologies what a custom control is, what it is called and what condition it is in. It changes only what is exposed to the accessibility API — never how anything looks or behaves — so it supplements native HTML rather than replacing it.",
+  definition:
+    "**WAI-ARIA** (Accessible Rich Internet Applications) is a W3C specification that provides an ontology of **roles** (what an element is, such as `tab` or `dialog`), **states** (conditions that change with use, such as `aria-expanded`) and **properties** (more stable characteristics, such as `aria-labelledby`) {{src:w3c-wai-aria-12}}. Browsers map them into the accessibility tree that screen readers and other assistive technologies read {{src:w3c-wai-aria-overview}}. The current Recommendation is ARIA 1.2, published on 6 June 2023; 1.3 is a Working Draft {{src:w3c-wai-aria-overview}} {{src:w3c-wai-aria-13-wd}}. The specification itself says ARIA is meant to *supplement* native language semantics, not replace them: where HTML already has an element or attribute with equivalent accessibility, use that {{src:w3c-wai-aria-12}}.",
+  primaryType: "standard",
+  secondaryTypes: [],
+  domain: "accessibility",
+  subcategory: "standards",
+  tags: ["ARIA", "roles", "states", "properties", "accessible name", "accessibility tree", "aria-label", "aria-hidden", "live regions", "landmarks", "Authoring Practices"],
+  difficulty: "intermediate",
+  disciplines: ["Front-end development", "Accessibility engineering", "Interaction design", "Design systems"],
+  learningObjectives: [
+    "Explain what ARIA changes (the accessibility tree) and what it does not change (behaviour, focus, appearance).",
+    "Distinguish roles, states and properties, and name the main role categories.",
+    "Apply the native-first rule and the ARIA in HTML restrictions to real markup.",
+    "Predict an element's accessible name from aria-labelledby, aria-label, native labels, content and title.",
+    "Use aria-hidden, live regions and landmarks for their intended purposes, and recognise their misuse.",
+    "Evaluate ARIA by testing with assistive technologies, and state the limits of automated evidence about ARIA quality.",
+  ],
+  prerequisites: ["semantic-html", "accessibility-concept"],
+
+  levels: {
+    beginner: {
+      explanation: [
+        "A screen reader cannot see a page. It reads a parallel structure the browser builds, the **accessibility tree**, in which each element has a role (button, link, heading), a name ('Search', 'Mute') and sometimes a state (pressed, expanded, checked) {{src:w3c-accname-12}}. Native HTML elements fill this in automatically: a `<button>` is announced as a button, an `<h2>` as a heading. A `div` styled to look like a tab, a toggle or a menu tells the tree nothing.",
+        "**ARIA** is the set of attributes that fills those gaps. `role=\"tab\"` says what an element is; `aria-expanded=\"true\"` says a menu is open; `aria-pressed=\"true\"` says a toggle is on; `aria-live` asks screen readers to announce changes in a region {{src:w3c-wai-aria-overview}}. It was created for exactly what plain HTML could not express in dynamic web applications: custom widgets, changing states and content that updates without a page load.",
+        "ARIA has one property that surprises most people: **it changes only what is announced**. It adds no keyboard support, no focus and no styling. The ARIA Authoring Practices put it as *a role is a promise*: writing `role=\"button\"` on a `div` promises screen-reader users a button, and the author must then script everything a button does — Tab to reach it, Enter and Space to press it {{src:w3c-apg-read-me-first}}. A broken promise is worse than none, which is why the guide opens with 'No ARIA is better than bad ARIA' {{src:w3c-apg-read-me-first}}.",
+        "So the first move is almost always to reach for real HTML ([[semantic-html|semantic HTML]]). The ARIA specification says so itself: where HTML has an equivalent feature, use it, and use ARIA only where HTML lacks the role, state or property you need {{src:w3c-wai-aria-12}}. A typical good use is adding what HTML cannot say — a `<button>` with `aria-pressed` for a toggle, or `aria-expanded` on a button that opens a menu.",
+      ],
+      analogy:
+        "ARIA works like the labels and signs in a building rather than its doors and lifts. A sign saying 'Lift' helps a visitor find one; a sign saying 'Lift' on a broom cupboard sends them somewhere useless. Signs never move anyone between floors, and a building is not made accessible by putting up more of them.",
+      everydayExamples: [
+        "A 'Mute' button built as a real button with aria-pressed is announced as 'Mute, toggle button, pressed' and works with Space.",
+        "A menu button with aria-expanded tells a screen-reader user whether the menu is currently open.",
+        "An icon-only search button with aria-label=\"Search\" has a name, so it is announced as 'Search, button' instead of just 'button'.",
+        "A 'Saved' message in a role=\"status\" region is read out without moving the user's focus.",
+        "A decorative icon next to the word 'Delete' is hidden with aria-hidden=\"true\" so the button is not announced as 'trash can Delete'.",
+      ],
+      vocabulary: [
+        { term: "Accessibility tree", meaning: "The structure browsers build from the page, with a role, name and states for each object, which assistive technologies read." },
+        { term: "Role", meaning: "What an element is, such as button, tab, dialog or navigation." },
+        { term: "State", meaning: "A condition that usually changes with interaction, such as pressed, expanded, checked or selected." },
+        { term: "Property", meaning: "A characteristic that changes less often, such as a label reference or whether a field is required." },
+        { term: "Accessible name", meaning: "The short label assistive technologies announce for an element, such as 'Search' for a search button." },
+        { term: "Live region", meaning: "A part of the page whose updates assistive technologies announce without the user moving to it." },
+        { term: "Landmark", meaning: "A role that marks a major page region, such as navigation, main or search, so screen-reader users can jump between regions." },
+      ],
+    },
+    intermediate: {
+      explanation: [
+        "**What the standard contains.** ARIA 1.2 defines a taxonomy of roles grouped into abstract roles (for the specification's own structure, never for authors), widget roles (button, checkbox, tab, slider, combobox…), document structure roles (heading, list, table, img…), landmark roles (banner, navigation, main, search…), live region roles (status, alert, log…) and window roles (dialog, alertdialog) {{src:w3c-wai-aria-12}}. Each role lists the states and properties it requires or supports. States usually change with interaction (`aria-checked`, `aria-expanded`); properties change less often (`aria-labelledby`, `aria-required`) {{src:w3c-wai-aria-12}}. The suite around it includes Core-AAM (how browsers map ARIA to each platform's accessibility API), HTML-AAM (the same for HTML elements), the Accessible Name and Description Computation, and the Authoring Practices Guide, which turns the specification — written mainly for browser and assistive-technology developers — into patterns for authors {{src:w3c-wai-aria-overview}} {{src:w3c-html-aam}}.",
+        "**Native first, and the rules for mixing.** ARIA's own guidance is to start from the closest host-language feature and refine it — for example, a `table` refined into an interactive grid — rather than building from `div`s {{src:w3c-wai-aria-12}}. The W3C Recommendation *ARIA in HTML* sets the rules per element: authors must not use ARIA that conflicts with an element's semantics; restating an element's implicit role (`role=\"button\"` on a `button`) is unnecessary and not recommended; and when a native attribute and its ARIA equivalent are both present, browsers must ignore the ARIA one, so authors should not use both (for example `disabled` with `aria-disabled`) {{src:w3c-html-aria}}. Turning an interactive element into a non-interactive role, such as a button with `role=\"heading\"`, is not allowed at all {{src:w3c-html-aria}}.",
+        "**How the name is chosen.** Most ARIA bugs are naming bugs. The Accessible Name and Description Computation sets an order: `aria-labelledby` first, then `aria-label`, then the host language's own label (an HTML `label`, an image's `alt`), then the element's content for roles that take their name from content, and the `title` tooltip only if nothing else produced a name {{src:w3c-accname-12}}. Hidden text is skipped unless it is referenced by `aria-labelledby` {{src:w3c-accname-12}}. Two consequences follow. `aria-label` on a link or button silently replaces its visible text, and the specification says that when label text is already in the page, authors should use `aria-labelledby` instead of `aria-label` {{src:w3c-wai-aria-12}}. And WCAG 2.5.3 Label in Name (Level A) requires the accessible name to contain the visible label text, because speech-input users say what they see — 'click Search' fails if the button's name is 'Find' {{src:w3c-understanding-label-in-name}}.",
+        "**Hiding and announcing.** `aria-hidden=\"true\"` removes content from the accessibility tree while leaving it on screen. The specification allows it only, with caution, to remove redundant or decorative content, and requires that equivalent meaning and function stay exposed {{src:w3c-wai-aria-12}}. Live regions do the opposite job: `aria-live=\"polite\"` asks assistive technologies to announce updates without interrupting, and `assertive` to announce at once, possibly clearing what was being read; both are strong suggestions that assistive technologies and users can override {{src:w3c-wai-aria-12}}. WCAG 4.1.3 Status Messages relies on these roles to make updates such as '5 results returned' perceivable without moving focus {{src:w3c-understanding-status-messages}}.",
+        "**What WCAG measures.** WCAG 4.1.2 Name, Role, Value (Level A) requires that every user interface component exposes its name and role, that states and values can be set by assistive technologies, and that changes are notified. Standard HTML controls meet it by default; custom controls need extra work, which is where ARIA comes in {{src:w3c-understanding-name-role-value}}. ARIA is therefore a means to a WCAG outcome, not a requirement in itself.",
+      ],
+      howItWorks: [
+        "**Start native.** Choose the HTML element closest to the control; most needs end here.",
+        "**Pick the pattern.** For a genuinely custom widget, follow the Authoring Practices pattern (tabs, menu button, combobox, dialog) for roles, states and keys.",
+        "**Set the role.** Add the role the pattern specifies, on the right element, with any required child roles.",
+        "**Name it.** Prefer visible text via native labels or aria-labelledby; use aria-label only when no visible text exists, and keep visible words inside the name.",
+        "**Wire the states.** Script every state change (aria-expanded, aria-selected, aria-pressed) so the tree always matches the screen.",
+        "**Deliver the behaviour.** Add focusability and every key the pattern expects; ARIA supplies none of it.",
+        "**Test.** Inspect the accessibility tree in browser tools, then test with the screen readers and speech input your users rely on.",
+      ],
+      implementation: [
+        "Never use ARIA where an HTML element exists: `<button>`, not `<div role=\"button\">`; `<nav>`, not `<div role=\"navigation\">`.",
+        "Use ARIA for what HTML cannot say: aria-pressed on toggle buttons, aria-expanded and aria-controls on disclosure and menu buttons, aria-current for the current page or step, aria-describedby for hints and errors.",
+        "Do not set both a native attribute and its ARIA twin (disabled and aria-disabled, required and aria-required); the native one wins and the pair invites drift.",
+        "Give icon-only controls a name; make sure buttons with visible text keep that text at the start of their name.",
+        "Use aria-hidden only on decorative or duplicated content, never on anything focusable or on content with no equivalent.",
+        "In design handoff, annotate custom components with role, name source, states and keyboard pattern.",
+      ],
+      scenarios: [
+        "Illustrative scenario. A design system's dropdown is a styled `div` list with role=\"listbox\" and options, but focus never moves into it and arrow keys do nothing. Screen-reader users hear 'listbox' and then cannot choose. The team replaces it with a native `select` for simple cases, and for the searchable variant implements the Authoring Practices combobox pattern in full, testing it with the screen readers its users report using.",
+        "Illustrative scenario. A product card's 'Add' button has aria-label=\"Add Blue Cotton Shirt to basket\". Screen-reader users hear a clear name, but a speech-input user who says 'click Add' gets nothing, because 'Add' is not at the start of the name. The team changes the name to 'Add to basket, Blue Cotton Shirt', which satisfies Label in Name and keeps the context.",
+      ],
+    },
+    advanced: {
+      explanation: [
+        "ARIA is a powerful override, and the Authoring Practices describe both sides: some ARIA *cloaks*, replacing an element's semantics or content (a link given role=\"menuitem\" is no longer perceived as a link; aria-label hides the link text), and some *enhances*, adding meaning the element lacks (a button with aria-pressed) {{src:w3c-apg-read-me-first}}. Because screen-reader users perceive the tree and not the screen, incorrect ARIA misrepresents the interface to them without any visible sign {{src:w3c-apg-read-me-first}}. This is the deeper reason for native-first: native elements bring their semantics and behaviour together, and they are mapped by browser vendors, not re-implemented by every team {{src:w3c-html-aam}}.",
+        "Large-scale data is consistent with the warning but cannot prove it. The 2026 WebAIM Million, an automated scan of the top million home pages, found ARIA (excluding landmark roles) on 82.7% of them, over 133 ARIA attributes per page on average, and more than six times the 2019 level {{src:webaim-million-2026}}. Pages with ARIA averaged 59.1 detected errors against 42 without, and more ARIA was associated with more errors; WebAIM itself notes this does not mean ARIA caused the errors, since those pages were also more complex {{src:webaim-million-2026}}. Of home pages with an ARIA menu, 22% had menus that introduced barriers because of missing ARIA menu markup and interactions {{src:webaim-million-2026}} — the role was promised, the behaviour was not delivered. Automated scans also see only detectable errors, so the real quality of ARIA on these pages is unknown.",
+        "Conformance does not guarantee behaviour either. An expert evaluation of 25 Bootstrap components found them conformant with ARIA's techniques, yet 10 showed problems with TalkBack and 4 with VoiceOver that could seriously affect visually impaired users {{src:carvalho-ferreira-freire-2016}}. The Authoring Practices give the reason from the other side: their examples deliberately do not work around gaps in browser and assistive-technology support, some ARIA features are supported in no mobile browser, and there is no standard approach yet for touch {{src:w3c-apg-read-me-first}}. ARIA describes intent; whether a user hears it depends on the browser, the platform mapping and the assistive technology.",
+        "Some ARIA features serve users only when authors apply them consistently. Landmarks let screen-reader users jump between regions, but a 2020 study observed that developers use them sporadically and inconsistently, and proposed injecting them automatically from a visual-saliency model, with a pilot study suggesting reduced navigation time and effort (abstract read) {{src:aydin-et-al-2020}}. Screen-reader users' own habits point the same way: in WebAIM's 2024 survey (an uncontrolled sample), 31.8% said they use landmarks whenever available or often, and only 3.7% go to landmarks first when looking for information on a long page, against 71.6% for headings {{src:webaim-screen-reader-survey-10}}.",
+        "Naming affects more than screen readers. The Label in Name criterion exists because speech-input users act on visible words, and a name that differs from the label is both a failed command and a possible hidden one {{src:w3c-understanding-label-in-name}}. The ARIA specification's note on aria-hidden makes the same point about voice control: hiding visible text from the tree can break commands for a sighted user who says what they see {{src:w3c-wai-aria-12}}. ARIA decisions that look screen-reader-specific usually reach every user of the accessibility tree.",
+      ],
+      evidence: [
+        "Normative: WAI-ARIA 1.2 (W3C Recommendation, 6 June 2023) {{src:w3c-wai-aria-12}}; ARIA in HTML (W3C Recommendation) {{src:w3c-html-aria}}; WCAG 2.2 criteria 4.1.2 Name, Role, Value and 2.5.3 Label in Name (Level A) and 4.1.3 Status Messages (Level AA) {{src:w3c-understanding-name-role-value}} {{src:w3c-understanding-label-in-name}} {{src:w3c-understanding-status-messages}}.",
+        "Drafts, cited for their mechanism and status: Accessible Name and Description Computation 1.2 and HTML-AAM (Working Drafts) and ARIA 1.3 (Working Draft) {{src:w3c-accname-12}} {{src:w3c-html-aam}} {{src:w3c-wai-aria-13-wd}}.",
+        "Professional guidance: the Authoring Practices Guide (informative), including Read Me First and the dialog pattern {{src:w3c-apg-read-me-first}} {{src:w3c-apg-dialog-modal}}; the WAI overview of the suite {{src:w3c-wai-aria-overview}}.",
+        "Data: the WebAIM Million 2026 (automated, associational) and WebAIM's 2024 screen-reader survey (uncontrolled sample) {{src:webaim-million-2026}} {{src:webaim-screen-reader-survey-10}}.",
+        "Research: expert evaluation of ARIA-conformant components with mobile screen readers, and automated landmark injection with a pilot study (both abstract read) {{src:carvalho-ferreira-freire-2016}} {{src:aydin-et-al-2020}}.",
+      ],
+      debates: [
+        "**aria-label or visible text?** aria-label is quick and invisible to designers; visible labels serve everyone and satisfy Label in Name by default. The specification prefers referencing visible text with aria-labelledby when it exists.",
+        "**Polyfill with ARIA or wait for native?** ARIA can describe widgets HTML lacks today; native elements (dialog, details, newer form controls) bring behaviour built in, so teams weigh browser support against the cost of maintaining scripted widgets.",
+        "**Does more ARIA mean less accessibility?** Large scans associate heavy ARIA with more detected errors, but the pages are also more complex; the data supports caution, not a ban.",
+      ],
+      alternativeModels: [
+        "Native HTML only, accepting simpler widgets so that semantics and behaviour come from the browser ([[semantic-html|semantic HTML]]).",
+        "Accessible component libraries that encapsulate ARIA patterns once, tested across assistive technologies, rather than per-team implementations ([[component-libraries|component libraries]]).",
+        "Platform accessibility APIs in native apps, where controls expose roles and states directly without an ARIA layer.",
+      ],
+    },
+  },
+
+  application: {
+    summary: [
+      "ARIA applies wherever HTML has no element for a control or cannot express its state: custom widgets, toggles and disclosures, dynamic updates and page regions.",
+    ],
+    web: [
+      "Toggle and disclosure states (aria-pressed, aria-expanded), current item (aria-current), descriptions and errors (aria-describedby), status messages and alerts.",
+      "Full Authoring Practices patterns for tabs, menus, comboboxes, trees, grids and dialogs, with keyboard support scripted to match.",
+    ],
+    mobile: [
+      "Mobile web uses the same ARIA, but the Authoring Practices warn that some ARIA features are unsupported in every mobile browser, so mobile screen readers must be tested directly.",
+    ],
+    enterprise: [
+      "Data grids, tree views and complex editors are where ARIA is unavoidable and where errors concentrate; a shared, tested component library limits the risk.",
+    ],
+    services: [
+      "In public services, plain native forms and pages often meet needs with little or no ARIA, which keeps behaviour predictable across assistive technologies.",
+    ],
+    steps: [
+      "Audit each custom component: could a native element replace it? Replace where possible. Mistake: adding ARIA to a div that should be a button.",
+      "For the rest, choose the Authoring Practices pattern and list its roles, states, properties and keys.",
+      "Check names: every control has one; visible labels are contained in it; aria-label is used only without visible text.",
+      "Script every state change so the accessibility tree matches the screen at all times.",
+      "Remove redundant ARIA (implicit roles, duplicated native attributes) and misused aria-hidden.",
+      "Inspect the accessibility tree, then test with the screen readers and speech input on the platforms your users use.",
+      "Record the pattern, names and states in the design system so each component is built and documented once.",
+    ],
+  },
+
+  whenToUse: [
+    "When HTML has no element or attribute for the role, state or property a control needs.",
+    "To expose state on native elements that HTML cannot express, such as pressed or expanded.",
+    "To announce status updates and mark regions that HTML elements do not already provide.",
+  ],
+  whenNotToUse: [
+    "Do not use ARIA where a native element exists; native elements bring behaviour, focus and mappings ARIA cannot add.",
+    "Do not add a role you cannot fully deliver in keyboard behaviour and state updates.",
+    "Do not restate implicit roles or duplicate native attributes, and do not hide visible, meaningful content with aria-hidden.",
+  ],
+  advantages: [
+    "Lets authors describe custom widgets, states and dynamic updates that HTML cannot express.",
+    "Gives screen-reader users meaningful roles, names and states for complex applications.",
+    "Landmarks and live regions support faster navigation and awareness of updates.",
+    "Standardised and mapped to every major platform accessibility API.",
+  ],
+  limitations: [
+    "Adds no behaviour: every role must be matched by scripted focus and keyboard handling.",
+    "Support varies across browsers, platforms and assistive technologies, especially on mobile, so ARIA must be tested, not assumed.",
+    "Misuse is invisible to sighted developers and easily makes pages worse for the people it is meant to help.",
+    "Large-scale evidence on ARIA quality is automated and associational, and user studies of ARIA itself are scarce.",
+  ],
+  misconceptions: [
+    { myth: "Adding ARIA makes a page more accessible.", reality: "ARIA only changes what assistive technologies are told; incorrect or unsupported ARIA can make things worse, hence 'no ARIA is better than bad ARIA'." },
+    { myth: "role=\"button\" makes a div work like a button.", reality: "Roles add no keyboard behaviour, focus or styling; the author must script all of them, or use a real button." },
+    { myth: "aria-label is the best way to name everything.", reality: "It overrides visible text, can break speech commands (Label in Name) and is meant for elements without visible label text." },
+    { myth: "aria-hidden is a safe way to tidy up what screen readers hear.", reality: "It removes content from the tree for every assistive technology; it is only for redundant content, and equivalent meaning must remain." },
+    { myth: "Passing an automated ARIA check means the component works.", reality: "Conformant components still fail with real screen readers; behaviour has to be tested with assistive technologies." },
+    { myth: "ARIA 1.3 is the current standard.", reality: "ARIA 1.2 (June 2023) is the latest Recommendation; 1.3 is a Working Draft." },
+  ],
+
+  relations: [
+    { target: "semantic-html", type: "complementary-to", note: "ARIA supplements native semantics where HTML lacks a role, state or property; native elements come first." },
+    { target: "screen-readers", type: "applied-in", note: "Screen readers announce the roles, names and states ARIA exposes." },
+    { target: "keyboard-accessibility", type: "related-to", note: "Every ARIA widget role promises keyboard behaviour that must be scripted." },
+    { target: "focus-management", type: "related-to", note: "Dialog, alertdialog and aria-modal describe focus behaviour that script must implement." },
+    { target: "assistive-technologies", type: "applied-in", note: "Speech input and other technologies also act on accessible names and roles." },
+    { target: "voice-user-interfaces", type: "related-to", note: "Speech-input users say visible labels, so accessible names must contain them (WCAG 2.5.3)." },
+    { target: "accessible-forms", type: "applied-in", note: "aria-describedby, aria-invalid and aria-required supplement native form semantics for hints and errors." },
+    { target: "wcag", type: "measured-by", note: "WCAG 4.1.2, 2.5.3 and 4.1.3 test the outcomes ARIA helps achieve." },
+    { target: "accessibility-audits", type: "measured-by", note: "Audits check ARIA against the accessibility tree and real assistive-technology output." },
+    { target: "component-libraries", type: "applied-in", note: "ARIA patterns are best built once in tested shared components." },
+    { target: "design-to-development-handoff", type: "applied-in", note: "Specs for custom components should state role, name, states and keyboard pattern." },
+    { target: "frontend-accessibility", type: "related-to", note: "ARIA is one of the main tools of front-end accessibility work, after semantic HTML." },
+  ],
+
+  standard: {
+    issuer: "World Wide Web Consortium (W3C)",
+    version: "1.2",
+    published: "2023-06-06",
+    status: "W3C Recommendation",
+    url: "https://www.w3.org/TR/wai-aria-1.2/",
+  },
+
+  exercises: [
+    {
+      id: "aria-ex-tree",
+      kind: "assignment",
+      level: "beginner",
+      title: "Read the accessibility tree",
+      prompt: [
+        "Open a site you use in a desktop browser and use the developer tools' accessibility panel to inspect five controls: a link, a button, a form field, an icon-only button and one custom widget such as a menu or tabs.",
+        "For each, record its role, accessible name and any states. Note where the name comes from (content, label, aria-label, aria-labelledby, title) and whether it matches the visible label.",
+      ],
+      deliverable: "A five-row table of role, name, name source, states and a match-or-mismatch note.",
+      criteria: ["Records role, name and state for each control", "Identifies the name source correctly", "Flags missing names and label mismatches", "Notes whether ARIA was used where native HTML would have served"],
+    },
+    {
+      id: "aria-ex-fix",
+      kind: "critique",
+      level: "intermediate",
+      title: "Fix the markup",
+      prompt: [
+        "Illustrative brief. Review these snippets and rewrite each: (a) `<div role=\"button\" onclick=\"save()\">Save</div>`; (b) `<button role=\"button\" aria-disabled=\"true\" disabled>Pay</button>`; (c) `<a href=\"/cart\" aria-label=\"Go to checkout\">Basket (3)</a>`; (d) a search button whose only content is `<svg class=\"icon\" aria-hidden=\"true\">…</svg>`; (e) a 'Show filters' button that opens a panel with no state exposed.",
+      ],
+      deliverable: "Corrected markup for each snippet, with the rule or criterion that justifies the change.",
+      criteria: ["Replaces (a) with a native button", "Removes the redundant role and duplicated disabled state in (b)", "Aligns the name with the visible label in (c) (Label in Name)", "Gives the button in (d) a name", "Adds aria-expanded (and optionally aria-controls) in (e)"],
+      exampleSolution: [
+        "(a) `<button type=\"button\" onclick=\"save()\">Save</button>` — native element brings focus and keys; ARIA should supplement, not replace.",
+        "(b) `<button disabled>Pay</button>` — the implicit role is redundant and, when native disabled is present, browsers ignore aria-disabled (ARIA in HTML).",
+        "(c) Remove aria-label so the name is 'Basket (3)', or make it start with the visible words; otherwise 'click Basket' fails for speech-input users (WCAG 2.5.3).",
+        "(d) Add `aria-label=\"Search\"` to the button (the icon stays hidden), or, better, visible text.",
+        "(e) `<button aria-expanded=\"false\" aria-controls=\"filters\">Show filters</button>`, with script toggling aria-expanded as the panel opens and closes.",
+      ],
+    },
+    {
+      id: "aria-ex-widget",
+      kind: "scenario",
+      level: "advanced",
+      title: "Specify a custom widget",
+      prompt: [
+        "Your team needs a searchable country picker that a native select cannot provide. Using the ARIA Authoring Practices combobox pattern, write the specification a developer would build from: roles, name source, states that change, keyboard interaction, announcements, and the browser and assistive-technology combinations you will test.",
+      ],
+      deliverable: "A one-page component specification with a test matrix.",
+      criteria: ["Justifies why native HTML is insufficient", "Lists roles, states and keys consistent with the pattern", "Keeps the visible label in the accessible name", "Includes mobile screen readers in the test matrix and states known support risks"],
+    },
+  ],
+
+  quiz: [
+    {
+      id: "aria-q-changes",
+      kind: "multiple-choice",
+      level: "beginner",
+      prompt: "What does adding role=\"button\" to a div change?",
+      options: [
+        { text: "Only how assistive technologies describe it; keyboard behaviour, focus and styling must still be added by the author.", correct: true, explanation: "A role is a promise: ARIA does not make browsers provide behaviour." },
+        { text: "It makes the div focusable and operable with Enter and Space.", correct: false, explanation: "ARIA roles add no keyboard behaviour." },
+        { text: "It styles the div as a button.", correct: false, explanation: "ARIA has no effect on appearance." },
+        { text: "Nothing at all.", correct: false, explanation: "It changes the role exposed in the accessibility tree." },
+      ],
+      explanation: "ARIA changes semantics, not behaviour.",
+    },
+    {
+      id: "aria-q-native",
+      kind: "true-false",
+      level: "beginner",
+      prompt: "True or false: the ARIA specification says to use a native HTML feature instead of ARIA when one provides equivalent accessibility.",
+      options: [
+        { text: "True", correct: true, explanation: "ARIA is intended to supplement native semantics, not replace them." },
+        { text: "False", correct: false, explanation: "The specification states the native-first rule directly." },
+      ],
+      explanation: "Native first; ARIA where HTML falls short.",
+      revise: "semantic-html",
+    },
+    {
+      id: "aria-q-name",
+      kind: "scenario",
+      level: "intermediate",
+      prompt: "A button contains the visible text 'Download' and has aria-label=\"Get the annual report\". What does a screen reader announce, and what problem does this create?",
+      options: [
+        { text: "'Get the annual report, button'; aria-label overrides the content, so a speech-input user saying 'click Download' fails (WCAG 2.5.3).", correct: true, explanation: "aria-label comes before name from content in the computation." },
+        { text: "'Download, button'; aria-label is ignored when there is visible text.", correct: false, explanation: "aria-label takes precedence over content." },
+        { text: "Both strings, so there is no problem.", correct: false, explanation: "Only one name is computed." },
+        { text: "Nothing; the button has no name.", correct: false, explanation: "aria-label supplies a name." },
+      ],
+      explanation: "Keep visible words in the accessible name, ideally at the start.",
+    },
+    {
+      id: "aria-q-hidden",
+      kind: "scenario",
+      level: "intermediate",
+      prompt: "A developer adds aria-hidden=\"true\" to a whole modal's background page and also to a visible 'Help' link inside the dialog 'to reduce noise'. Which use is wrong?",
+      options: [
+        { text: "Hiding the visible, meaningful 'Help' link; aria-hidden is only for redundant or decorative content, and must never hide something users need or can focus.", correct: true, explanation: "The specification requires equivalent meaning and function to remain exposed." },
+        { text: "Hiding the background page; aria-hidden can never be used on large regions.", correct: false, explanation: "Hiding inert content behind a modal is a legacy technique the Authoring Practices describe; inert or showModal() is now preferred." },
+        { text: "Both are fine.", correct: false, explanation: "The Help link becomes unusable for assistive-technology users." },
+        { text: "Neither matters because screen readers ignore aria-hidden.", correct: false, explanation: "aria-hidden removes content from the accessibility tree." },
+      ],
+      explanation: "aria-hidden is a cloak; use it only on what nobody needs to perceive.",
+    },
+    {
+      id: "aria-q-duplicate",
+      kind: "multiple-choice",
+      level: "intermediate",
+      prompt: "An input has both required and aria-required=\"false\". What happens according to ARIA in HTML?",
+      options: [
+        { text: "Browsers ignore the ARIA attribute and the native required wins; authors should not set both.", correct: true, explanation: "Native attributes with the same semantics take precedence." },
+        { text: "aria-required wins because ARIA overrides HTML.", correct: false, explanation: "For equivalent attributes, the native one takes priority." },
+        { text: "The field becomes optional for screen readers only.", correct: false, explanation: "The ARIA value is ignored." },
+        { text: "The page fails to render.", correct: false, explanation: "It renders; the conflict only confuses maintenance." },
+      ],
+      explanation: "Do not duplicate native attributes with ARIA.",
+    },
+    {
+      id: "aria-q-million",
+      kind: "critique",
+      level: "advanced",
+      prompt: "A colleague cites the WebAIM Million (pages with ARIA averaged 59.1 detected errors versus 42 without) as proof that ARIA causes accessibility errors and proposes banning it. What is the strongest response?",
+      options: [
+        { text: "The data is associational from an automated scan; WebAIM notes ARIA pages are also more complex. It supports native-first and testing, not a ban, since some widgets need ARIA.", correct: true, explanation: "Correlation from automated detection cannot establish cause." },
+        { text: "Agree; the numbers prove causation.", correct: false, explanation: "The report itself warns against that reading." },
+        { text: "Reject the data because automated tools are useless.", correct: false, explanation: "They are informative within their limits." },
+        { text: "Respond that ARIA pages have fewer errors.", correct: false, explanation: "The report found the opposite association." },
+      ],
+      explanation: "Read large-scale data for what it can and cannot show.",
+    },
+    {
+      id: "aria-q-conformant",
+      kind: "critique",
+      level: "advanced",
+      prompt: "A component library claims its components are 'fully ARIA-compliant', so no assistive-technology testing is needed. Why is this weak?",
+      options: [
+        { text: "Conformant components have been found to fail with TalkBack and VoiceOver, and support for some ARIA features is missing on mobile; only testing with real assistive technologies shows what users get.", correct: true, explanation: "ARIA describes intent; browsers and assistive technologies decide what is delivered." },
+        { text: "It is fine; compliance guarantees behaviour.", correct: false, explanation: "Evaluations show the gap." },
+        { text: "ARIA compliance is irrelevant to accessibility.", correct: false, explanation: "Correct ARIA matters; it is just not sufficient." },
+        { text: "Only desktop screen readers matter.", correct: false, explanation: "Mobile screen readers are where support gaps are most noted." },
+      ],
+      explanation: "Test behaviour, not just markup.",
+      revise: "accessibility-audits",
+    },
+  ],
+
+  flashcards: [
+    { id: "aria-fc-1", front: "What ARIA changes", back: "Only the accessibility tree (role, name, states, properties) — not behaviour, focus or appearance." },
+    { id: "aria-fc-2", front: "Native-first rule", back: "If HTML has a feature with equivalent accessibility, use it; ARIA supplements, it does not replace." },
+    { id: "aria-fc-3", front: "Name computation order", back: "aria-labelledby → aria-label → native label/alt → content → title (last resort)." },
+    { id: "aria-fc-4", front: "A role is a promise", back: "role=\"button\" promises the keyboard behaviour of a button; the author must script it." },
+    { id: "aria-fc-5", front: "aria-live polite vs assertive", back: "Polite: announce without interrupting. Assertive: announce immediately, possibly clearing the speech queue." },
+    { id: "aria-fc-6", front: "Current ARIA versions", back: "1.2 is the W3C Recommendation (6 June 2023); 1.3 is a Working Draft." },
+  ],
+
+  references: [
+    { source: "w3c-wai-aria-12", role: "standard", note: "Roles, states and properties; native-first; aria-label, aria-hidden, aria-live; read." },
+    { source: "w3c-html-aria", role: "standard", note: "Per-element rules for ARIA in HTML; read." },
+    { source: "w3c-accname-12", role: "standard", note: "Accessible name computation order (Working Draft); read." },
+    { source: "w3c-html-aam", role: "standard", note: "HTML mappings to accessibility APIs (Working Draft); abstract and status read." },
+    { source: "w3c-wai-aria-13-wd", role: "further", note: "ARIA 1.3 status only (Working Draft)." },
+    { source: "w3c-understanding-name-role-value", role: "standard", note: "WCAG 4.1.2; read." },
+    { source: "w3c-understanding-label-in-name", role: "standard", note: "WCAG 2.5.3; read." },
+    { source: "w3c-understanding-status-messages", role: "standard", note: "WCAG 4.1.3; read." },
+    { source: "w3c-wai-aria-overview", role: "primary", note: "The ARIA suite and version status; read." },
+    { source: "w3c-apg-read-me-first", role: "primary", note: "A role is a promise; cloak and enhance; support caveats; read." },
+    { source: "w3c-apg-dialog-modal", role: "explanatory", note: "Example pattern with roles and aria-modal; read." },
+    { source: "webaim-million-2026", role: "further", note: "ARIA prevalence and its association with detected errors; read." },
+    { source: "webaim-screen-reader-survey-10", role: "further", note: "Landmark and heading navigation habits (uncontrolled sample); read." },
+    { source: "carvalho-ferreira-freire-2016", role: "further", note: "Conformant components failing with mobile screen readers; abstract read." },
+    { source: "aydin-et-al-2020", role: "further", note: "Inconsistent landmark use and automated injection; abstract read." },
+  ],
+  evidence: "official-standard",
+  evidenceNote:
+    "WAI-ARIA 1.2 and ARIA in HTML are W3C Recommendations; the accessible name computation, HTML-AAM and ARIA 1.3 are Working Drafts and are cited for mechanism and status only. Authoring advice comes from the informative Authoring Practices Guide. Evidence about ARIA in practice is mostly automated and associational (WebAIM Million) or from small evaluations read at abstract level; controlled user studies of ARIA itself were not found. Claims about benefit therefore rest on the standards and on the need to test with assistive technologies.",
+
+  status: "published",
+  quality: {
+    classification: true,
+    explanation: true,
+    research: true,
+    beginner: true,
+    professional: true,
+    examples: true,
+    limitations: true,
+    relationships: true,
+    sources: true,
+    activities: true,
+  },
+  lastVerifiedAt: "2026-12-15",
+});
