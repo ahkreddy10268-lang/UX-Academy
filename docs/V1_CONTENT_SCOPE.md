@@ -54,7 +54,7 @@ The first entry in each pair is that subject's foundation; the second is its mos
 | Service Design & Systems Thinking | `service-design` (published 2026-12-15) | `service-blueprints` (published 2026-12-15) |
 | Data Visualisation | `graphical-perception` (published 2026-12-15) | `chart-selection` (published 2026-12-15) |
 | Ethical & Responsible Design | `ethical-design` (published 2026-12-15) | `deceptive-patterns` (published 2026-12-15) |
-| Emerging & Specialised Disciplines | `human-ai-interaction` (published 2026-12-15) | `conversational-ux` |
+| Emerging & Specialised Disciplines | `human-ai-interaction` (published 2026-12-15) | `conversational-ux` (published 2026-12-15) |
 | Design Practice & Technical Literacy | `design-critique` | `prototyping` |
 
 ### Block C — Accessibility & Inclusive Design core (9) → 11 published

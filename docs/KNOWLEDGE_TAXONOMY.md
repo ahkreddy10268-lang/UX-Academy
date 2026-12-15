@@ -799,7 +799,7 @@ AI, spatial, conversational and domain-specific design practice.
 
 ### New modalities (`modalities`)
 
-- ◻️ Conversational UX — *Discipline* · `conversational-ux` · also: Conversation Design, Dialogue Design
+- ✅ Conversational UX — *Discipline* · `conversational-ux` · also: Conversation Design, Dialogue Design
 - ◻️ Voice User Interfaces — *Discipline* · `voice-user-interfaces` · also: Voice Interactions, VUI Design
 - ◻️ Chatbot Design — *Emerging concept* · `chatbot-design`
 - ◻️ Multimodal Interaction — *Emerging concept* · `multimodal-interaction`

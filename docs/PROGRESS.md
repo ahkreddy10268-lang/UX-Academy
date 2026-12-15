@@ -726,3 +726,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - New source file `content/sources/human-ai.ts` (9 records); notes on `amershi-et-al-2019` and `shneiderman-2020` updated to record what was read. New plate file `emerging-sheets.tsx`.
 - All gates and suites PASS; build 1004/1004.
 - **Next:** `conversational-ux` (Emerging), starting with source research.
+
+## Session 78 (cont.) — Block B: Conversational UX published (2026-12-15)
+
+- New `discipline` entry `conversational-ux` (Emerging › New modalities). Turn-taking and repair from conversation analysis (Sacks, Schegloff & Jefferson 1974; Schegloff, Jefferson & Sacks 1977), early chatbots (Weizenbaum 1966), social responses to computers (Nass & Moon 2000), the gap between expectation and experience in voice assistants (Luger & Sellen 2016; Cowan et al. 2017; Porcheron et al. 2018; Clark et al. 2019, read in full), chatbot social characteristics and repair (Chaves & Gerosa 2020; Ashktorab et al. 2019; Rapp, Curti & Boldi 2021), voice design guidance (Murad & Munteanu 2019), conversation analysis applied to design (Moore & Arar 2019), and practitioner guidance from Google (deprecated 2023) and NN/g.
+- New source file `content/sources/conversational.ts` (16 records); new plate in `emerging-sheets.tsx`.
+- All gates and suites PASS; build 1005/1005. The Emerging pair is complete.
+- **Next:** `design-critique` (Design Practice), starting with source research.

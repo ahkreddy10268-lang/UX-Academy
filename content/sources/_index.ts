@@ -5,26 +5,27 @@ import m1 from "./ai-ux";
 import m2 from "./cognition-hci";
 import m3 from "./cognitive-effects";
 import m4 from "./comparisons-workshops";
-import m5 from "./core";
-import m6 from "./dataviz";
-import m7 from "./design-systems";
-import m8 from "./disability";
-import m9 from "./ethics";
-import m10 from "./evaluation";
-import m11 from "./findability";
-import m12 from "./fitts";
-import m13 from "./formula-library";
-import m14 from "./foundations-frameworks";
-import m15 from "./fundamentals";
-import m16 from "./hci-history";
-import m17 from "./human-ai";
-import m18 from "./interaction-models";
-import m19 from "./interaction-principles";
-import m20 from "./measurement";
-import m21 from "./research-methods";
-import m22 from "./resources";
-import m23 from "./service-design";
-import m24 from "./ux-writing";
+import m5 from "./conversational";
+import m6 from "./core";
+import m7 from "./dataviz";
+import m8 from "./design-systems";
+import m9 from "./disability";
+import m10 from "./ethics";
+import m11 from "./evaluation";
+import m12 from "./findability";
+import m13 from "./fitts";
+import m14 from "./formula-library";
+import m15 from "./foundations-frameworks";
+import m16 from "./fundamentals";
+import m17 from "./hci-history";
+import m18 from "./human-ai";
+import m19 from "./interaction-models";
+import m20 from "./interaction-principles";
+import m21 from "./measurement";
+import m22 from "./research-methods";
+import m23 from "./resources";
+import m24 from "./service-design";
+import m25 from "./ux-writing";
 
 export const rawSources: Source[] = [
   ...m0,
@@ -51,5 +52,6 @@ export const rawSources: Source[] = [
   ...m21,
   ...m22,
   ...m23,
-  ...m24
+  ...m24,
+  ...m25
 ];

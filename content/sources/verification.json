@@ -197,6 +197,14 @@
     "registeredContainer": "Journal of Experimental Social Psychology",
     "similarity": 1
   },
+  "ashktorab-et-al-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Resilient Chatbots: Repair Strategy Preferences for Conversational Breakdowns",
+    "registeredYear": 2019,
+    "registeredContainer": "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "ashraf-berry-shapiro-2010": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
@@ -558,6 +566,11 @@
     "registeredContainer": "Proceedings of the ACM on Human-Computer Interaction",
     "similarity": 1
   },
+  "budiu-2018-chatbots": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "budiu-2020-information-scent": {
     "status": "url-reachable",
     "checkedAt": "2026-11-20",
@@ -713,6 +726,14 @@
     "registeredContainer": "Lecture Notes in Computer Science",
     "similarity": 1
   },
+  "chaves-gerosa-2020": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "How Should My Chatbot Interact? A Survey on Social Characteristics in Human–Chatbot Interaction Design",
+    "registeredYear": 2020,
+    "registeredContainer": "International Journal of Human–Computer Interaction",
+    "similarity": 1
+  },
   "cheema-bagchi-2011": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -769,6 +790,14 @@
     "registeredTitle": "A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places.",
     "registeredYear": 1990,
     "registeredContainer": "Journal of Personality and Social Psychology",
+    "similarity": 1
+  },
+  "clark-et-al-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "What Makes a Good Conversation?: Challenges in Designing Truly Conversational Agents",
+    "registeredYear": 2019,
+    "registeredContainer": "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
   "clauset-shalizi-newman-2009": {
@@ -874,6 +903,14 @@
     "registeredTitle": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
     "registeredYear": 2001,
     "registeredContainer": "Behavioral and Brain Sciences",
+    "similarity": 1
+  },
+  "cowan-et-al-2017": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "\"What can i help you with?\": infrequent users' experiences of intelligent personal assistants",
+    "registeredYear": 2017,
+    "registeredContainer": "Proceedings of the 19th International Conference on Human-Computer Interaction with Mobile Devices and Services",
     "similarity": 1
   },
   "crossman-1959": {
@@ -1452,6 +1489,11 @@
     "registeredYear": 2008,
     "registeredContainer": "Journal of Consumer Research",
     "similarity": 1
+  },
+  "google-conversation-design": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
   },
   "google-pair-guidebook": {
     "status": "url-reachable",
@@ -2129,6 +2171,14 @@
     "registeredContainer": "Behavioural Public Policy",
     "similarity": 1
   },
+  "jain-et-al-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Evaluating and Informing the Design of Chatbots",
+    "registeredYear": 2018,
+    "registeredContainer": "Proceedings of the 2018 Designing Interactive Systems Conference",
+    "similarity": 1
+  },
   "john-kieras-1996": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -2574,6 +2624,14 @@
     "checkedAt": "2026-11-16",
     "httpStatus": 200
   },
+  "luger-sellen-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "\"Like Having a Really Bad PA\": The Gulf between User Expectation and Experience of Conversational Agents",
+    "registeredYear": 2016,
+    "registeredContainer": "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "luguri-strahilevitz-2021": {
     "status": "doi-verified",
     "checkedAt": "2026-12-15",
@@ -2943,6 +3001,13 @@
     "registeredContainer": "Psychological Bulletin",
     "similarity": 1
   },
+  "moore-arar-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Conversational UX Design: A Practitioner's Guide to the Natural Conversation Framework",
+    "registeredYear": 2019,
+    "similarity": 1
+  },
   "moran-2016-desirability-toolkit": {
     "status": "url-reachable",
     "checkedAt": "2026-11-19",
@@ -3013,6 +3078,14 @@
     "registeredContainer": "Communications of the ACM",
     "similarity": 1
   },
+  "murad-munteanu-2019": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "\"I don't know what you're talking about, HALexa\": the case for voice user interface guidelines",
+    "registeredYear": 2019,
+    "registeredContainer": "Proceedings of the 1st International Conference on Conversational User Interfaces",
+    "similarity": 1
+  },
   "murdock-1962": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -3049,6 +3122,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
     "httpStatus": 200
+  },
+  "nass-moon-2000": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Machines and Mindlessness: Social Responses to Computers",
+    "registeredYear": 2000,
+    "registeredContainer": "Journal of Social Issues",
+    "similarity": 1
   },
   "nei-color-vision-deficiency": {
     "status": "url-reachable",
@@ -3686,6 +3767,14 @@
     "registeredContainer": "Human–Computer Interaction",
     "similarity": 1
   },
+  "porcheron-et-al-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Voice Interfaces in Everyday Life",
+    "registeredYear": 2018,
+    "registeredContainer": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems",
+    "similarity": 1
+  },
   "porter-2009-microcopy": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -3710,6 +3799,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "rapp-curti-boldi-2021": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The human side of human-chatbot interaction: A systematic literature review of ten years of research on text-based chatbots",
+    "registeredYear": 2021,
+    "registeredContainer": "International Journal of Human-Computer Studies",
+    "similarity": 1
   },
   "react-aria": {
     "status": "url-reachable",
@@ -3920,6 +4017,14 @@
     "registeredContainer": "Journal of Experimental Psychology",
     "similarity": 1
   },
+  "sacks-schegloff-jefferson-1974": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "A simplest systematics for the organization of turn-taking for conversation",
+    "registeredYear": 1974,
+    "registeredContainer": "Language",
+    "similarity": 1
+  },
   "saket-endert-demiralp-2019": {
     "status": "doi-verified",
     "checkedAt": "2026-12-15",
@@ -3995,6 +4100,14 @@
     "registeredTitle": "Online Ratings as Constructed Signals: A Systematic Review of Generation, Interpretation, and Consumer Outcomes",
     "registeredYear": 2026,
     "registeredContainer": "International Journal of Consumer Studies",
+    "similarity": 1
+  },
+  "schegloff-jefferson-sacks-1977": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The Preference for Self-Correction in the Organization of Repair in Conversation",
+    "registeredYear": 1977,
+    "registeredContainer": "Language",
     "similarity": 1
   },
   "scheibehenne-greifeneder-todd-2010": {
@@ -4837,6 +4950,14 @@
     "registeredTitle": "The Computer for the 21st Century",
     "registeredYear": 1991,
     "registeredContainer": "Scientific American",
+    "similarity": 1
+  },
+  "weizenbaum-1966": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "ELIZA—A Computer Program For the Study of Natural Language Communication Between Man and Machine",
+    "registeredYear": 1966,
+    "registeredContainer": "Communications of the ACM",
     "similarity": 1
   },
   "wendsche-weigelt-syrek-2026": {

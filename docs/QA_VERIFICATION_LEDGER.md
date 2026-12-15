@@ -1336,3 +1336,19 @@ Change impact: one new entry in a new domain folder, a new source file (9 record
 | Build | `npm run build` | exit 0; 1004/1004; `/library/human-ai-interaction` prerendered | PASS |
 | Entry review | `entry-review.cjs human-ai-interaction` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: conversational-ux published, on `fdea160` + tree
+
+Change impact: one new entry, a new source file (16 records), a second plate in `emerging-sheets.tsx`, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <16 ids>` | 14 doi-verified, 2 url-reachable | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts conversational-ux` | no integrity problems; 16 references all verified | PASS |
+| Check | `npm run check` | exit 0; 689/689 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Emerging & Specialised Disciplines: 2 published, 29 planned | PASS |
+| Plate | `render-plates.tsx conversational-ux`, light + dark | bubbles, chips and markers clear of each other; no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1005/1005; `/library/conversational-ux` prerendered | PASS |
+| Entry review | `entry-review.cjs conversational-ux` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

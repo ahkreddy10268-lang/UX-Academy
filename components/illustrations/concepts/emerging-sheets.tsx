@@ -3,7 +3,7 @@
  * Sheet canvas; colour only through S.* tokens; text at or above T.min.
  */
 import type { IllustrationEntry } from "../illustration-types";
-import { Marker, S, UiButton, UiText } from "../system/sheet";
+import { Marker, S, UiButton, UiChip, UiText } from "../system/sheet";
 
 const hair = { vectorEffect: "non-scaling-stroke" as const, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
 
@@ -78,5 +78,60 @@ export const humanAiInteractionPlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [humanAiInteractionPlate];
+/* Conversational UX: one illustrative returns chat showing four conversational mechanics. */
+const CX_BOT_X = 40;
+const CX_RIGHT = 390;
+const CX_H = 26;
+type CxTurn = { who: "bot" | "user"; y: number; w: number; lines: string[] };
+const CX_TURNS: CxTurn[] = [
+  { who: "bot", y: 8, w: 254, lines: ["I'm the shop's assistant, a bot.", "I can help with orders and returns."] },
+  { who: "user", y: 56, w: 232, lines: ["Return the blue trainers, size 9"] },
+  { who: "bot", y: 90, w: 220, lines: ["Got it: blue trainers, size 9."] },
+  { who: "user", y: 124, w: 208, lines: ["no wait, the ones from March"] },
+  { who: "bot", y: 158, w: 228, lines: ["Sorry, which pair did you mean?"] },
+  { who: "user", y: 222, w: 160, lines: ["That's all, thanks"] },
+  { who: "bot", y: 256, w: 250, lines: ["Return started for the boots. Bye!"] },
+];
+
+function cxBubble(t: CxTurn) {
+  const h = t.lines.length === 1 ? CX_H : 40;
+  const x = t.who === "bot" ? CX_BOT_X : CX_RIGHT - t.w;
+  const user = t.who === "user";
+  return (
+    <g key={`${t.who}-${t.y}`}>
+      <rect x={x} y={t.y} width={t.w} height={h} rx={10} fill={user ? S.ink : S.soft} stroke={user ? S.ink : S.rule} strokeWidth="0.8" {...hair} />
+      {t.lines.map((line, i) => (
+        <UiText key={line} x={x + 10} y={t.y + 17.5 + i * 15} tone={user ? "surface" : "ink"}>{line}</UiText>
+      ))}
+    </g>
+  );
+}
+
+export const conversationalUxPlate: IllustrationEntry = {
+  slug: "conversational-ux",
+  title: "Conversational UX plate",
+  canvas: "sheet",
+  description:
+    "An illustrative text chat with a shop's returns assistant, read from top to bottom, with the assistant's messages on the left and the customer's on the right. The assistant opens: 'I'm the shop's assistant, a bot. I can help with orders and returns.' The customer writes 'Return the blue trainers, size 9', and the assistant uses both details: 'Got it: blue trainers, size 9.' The customer corrects themselves: 'no wait, the ones from March'. The assistant asks 'Sorry, which pair did you mean?' and offers three options, 'Trainers, 2 Feb', 'Boots, 9 Mar' (selected) and 'Something else'. The customer writes 'That's all, thanks', and the assistant closes: 'Return started for the boots. Bye!'",
+  key: [
+    { n: "1", label: "Opening", detail: "say that this is a bot and what it can do, so people can set their expectations and their language (Budiu 2018; Luger and Sellen 2016)" },
+    { n: "2", label: "Cooperative answer", detail: "people often give more than was asked; use all of it rather than asking again (Google conversation design)" },
+    { n: "3", label: "Repair", detail: "the customer corrects themselves; the bot admits it is unsure and offers the likely options, the repair strategy users preferred (Ashktorab et al. 2019)" },
+    { n: "4", label: "Closing", detail: "'That's all, thanks' means goodbye; handle the implied meaning and end the conversation cleanly (Google conversation design; Jain et al. 2018)" },
+  ],
+  Art: () => (
+    <g>
+      {CX_TURNS.map(cxBubble)}
+      <UiChip x={CX_BOT_X} y={190} w={118} label="Trainers, 2 Feb" />
+      <UiChip x={CX_BOT_X + 124} y={190} w={100} label="Boots, 9 Mar" selected />
+      <UiChip x={CX_BOT_X + 230} y={190} w={110} label="Something else" />
+      <Marker x={16} y={28} n={1} />
+      <Marker x={16} y={69} n={2} />
+      <Marker x={16} y={154} n={3} />
+      <Marker x={16} y={235} n={4} />
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [humanAiInteractionPlate, conversationalUxPlate];
 export default plates;
