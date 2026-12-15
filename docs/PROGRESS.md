@@ -676,3 +676,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 
 - Owner approved the merge. ahkreddy10268-lang/UX-Academy#12 (21 commits) merged into `main` as `f85b6b0`; Vercel preview and production deployments succeeded; live pages checked (200). D-141.
 - **Next:** Block B (empty subjects), per D-138 and `docs/V1_CONTENT_SCOPE.md`.
+
+## Session 78 (cont.) — Block B begins: Service Design published (2026-12-15)
+
+- New `discipline` entry `service-design` (subject: Service Design & Systems Thinking, previously empty). Roots in service marketing (Shostack 1982; Bitner, Ostrom & Morgan 2008) and design practice (Kimbell 2011, read); service-dominant logic (Vargo & Lusch 2004); Multilevel Service Design's concept, system and encounter levels (Patrício et al. 2011); case-study evidence (Yu & Sangiorgi 2018); customer journeys across touchpoints (Lemon & Verhoef 2016); transformation design and power (Sangiorgi 2011); GOV.UK Service Standard practice. Limits stated: contested definitions, case-based evidence, need for cross-team authority.
+- New source file `content/sources/service-design.ts` and plate file `components/illustrations/concepts/service-sheets.tsx`.
+- All gates and suites PASS; build 1001/1001.
+- **Next:** `service-blueprints`.

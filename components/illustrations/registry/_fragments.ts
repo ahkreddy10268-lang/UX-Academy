@@ -13,5 +13,6 @@ import researchMetrics from "../concepts/research-metrics";
 import researchSheets from "../concepts/research-sheets";
 import contentSheets from "../concepts/content-sheets";
 import decisionSheets from "../concepts/decision-sheets";
+import serviceSheets from "../concepts/service-sheets";
 
-export const fragments: IllustrationEntry[] = [...lawsPsychology, ...researchMetrics, ...frameworksVisual, ...interactionSheets, ...researchSheets, ...contentSheets, ...findabilitySheets, ...decisionSheets, ...fundamentalsSheets, ...domains];
+export const fragments: IllustrationEntry[] = [...lawsPsychology, ...researchMetrics, ...frameworksVisual, ...interactionSheets, ...researchSheets, ...contentSheets, ...findabilitySheets, ...decisionSheets, ...serviceSheets, ...fundamentalsSheets, ...domains];

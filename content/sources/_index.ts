@@ -20,7 +20,8 @@ import m16 from "./interaction-principles";
 import m17 from "./measurement";
 import m18 from "./research-methods";
 import m19 from "./resources";
-import m20 from "./ux-writing";
+import m20 from "./service-design";
+import m21 from "./ux-writing";
 
 export const rawSources: Source[] = [
   ...m0,
@@ -43,5 +44,6 @@ export const rawSources: Source[] = [
   ...m17,
   ...m18,
   ...m19,
-  ...m20
+  ...m20,
+  ...m21
 ];

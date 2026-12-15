@@ -1221,3 +1221,19 @@ Release check only; no code changed after `c276543`, whose full QA run is record
 | Merge | GitHub API merge (merge commit) | `f85b6b0` on `main` | PASS |
 | Production deploy | commit status on `f85b6b0` | Vercel success | PASS |
 | Live pages | `curl` production `/`, `/library/{occams-razor,parkinsons-law,pareto-principle,loss-aversion}`, `/coverage` | all 200 with correct titles | PASS |
+
+## 2026-12-15 — Block B: service-design published, on `ce13d15` + tree
+
+Change impact: one new entry in a previously empty subject, a new source file (9 records), a new plate file registered in the plate fragments, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <10 ids>` | 7 doi-verified, 3 url-reachable; Kimbell 2011 (open access) read in its main sections, Service Standard index and point 2 read, others at abstract level | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts service-design` | no integrity problems; 3 existing incoming links now resolve to a published entry | PASS |
+| Check | `npm run check` | exit 0; 675/675 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Service Design & Systems Thinking: 1 published, 15 planned | PASS |
+| Plate | `render-plates.tsx service-design`, light + dark | reads correctly; no marker on text | PASS |
+| Build | `npm run build` | exit 0; 1001/1001 | PASS |
+| Entry review | `entry-review.cjs service-design` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

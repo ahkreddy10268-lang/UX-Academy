@@ -339,6 +339,14 @@
     "registeredContainer": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
     "similarity": 1
   },
+  "bitner-ostrom-morgan-2008": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Service Blueprinting: A Practical Technique for Service Innovation",
+    "registeredYear": 2008,
+    "registeredContainer": "California Management Review",
+    "similarity": 1
+  },
   "bjork-whitten-1974": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -1430,7 +1438,7 @@
   },
   "govuk-service-standard": {
     "status": "url-reachable",
-    "checkedAt": "2026-11-20",
+    "checkedAt": "2026-12-15",
     "httpStatus": 200
   },
   "govuk-spacing": {
@@ -2086,6 +2094,11 @@
     "registeredContainer": "Design and Culture",
     "similarity": 1
   },
+  "kimbell-2011-designing-for-service": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "kivetz-urminsky-zheng-2006": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -2185,6 +2198,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
     "httpStatus": 200
+  },
+  "lemon-verhoef-2016": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Understanding Customer Experience Throughout the Customer Journey",
+    "registeredYear": 2016,
+    "registeredContainer": "Journal of Marketing",
+    "similarity": 1
   },
   "leppink-et-al-2013": {
     "status": "doi-verified",
@@ -3176,6 +3197,14 @@
     "registeredContainer": "Trends in Cognitive Sciences",
     "similarity": 1
   },
+  "ostrom-et-al-2010": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Moving Forward and Making a Difference: Research Priorities for the Science of Service",
+    "registeredYear": 2010,
+    "registeredContainer": "Journal of Service Research",
+    "similarity": 1
+  },
   "ovsiankina-1928": {
     "status": "doi-verified",
     "checkedAt": "2026-11-23",
@@ -3216,6 +3245,14 @@
     "registeredTitle": "Rethinking perceptual organization: The role of uniform connectedness",
     "registeredYear": 1994,
     "registeredContainer": "Psychonomic Bulletin &amp; Review",
+    "similarity": 1
+  },
+  "patricio-et-al-2011": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Multilevel Service Design: From Customer Value Constellation to Service Experience Blueprinting",
+    "registeredYear": 2011,
+    "registeredContainer": "Journal of Service Research",
     "similarity": 1
   },
   "pearson-1895": {
@@ -3607,6 +3644,11 @@
     "registeredContainer": "Journal of Risk and Uncertainty",
     "similarity": 1
   },
+  "sangiorgi-2011": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "sarstedt-neubert-barth-2017": {
     "status": "doi-verified",
     "checkedAt": "2026-12-14",
@@ -3788,6 +3830,14 @@
     "status": "url-reachable",
     "checkedAt": "2026-11-11",
     "httpStatus": 200
+  },
+  "shostack-1982": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "How to Design a Service",
+    "registeredYear": 1982,
+    "registeredContainer": "European Journal of Marketing",
+    "similarity": 1
   },
   "sigchi-about": {
     "status": "url-reachable",
@@ -4132,6 +4182,14 @@
     "registeredTitle": "Principles and Heuristics for Designing Minimalist Instruction",
     "registeredYear": 1998,
     "registeredContainer": "Minimalism Beyond the Nurnberg Funnel",
+    "similarity": 1
+  },
+  "vargo-lusch-2004": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Evolving to a New Dominant Logic for Marketing",
+    "registeredYear": 2004,
+    "registeredContainer": "Journal of Marketing",
     "similarity": 1
   },
   "venkatesh-2003": {
@@ -4517,6 +4575,14 @@
     "registeredTitle": "The machine inside the machine: users' models of pocket calculators",
     "registeredYear": 1981,
     "registeredContainer": "International Journal of Man-Machine Studies",
+    "similarity": 1
+  },
+  "yu-sangiorgi-2018": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Service Design as an Approach to Implement the Value Cocreation Perspective in New Service Development",
+    "registeredYear": 2017,
+    "registeredContainer": "Journal of Service Research",
     "similarity": 1
   },
   "zajonc-1968": {
