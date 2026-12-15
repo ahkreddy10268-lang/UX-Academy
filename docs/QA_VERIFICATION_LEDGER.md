@@ -1368,3 +1368,19 @@ Change impact: one new entry in a new domain folder, a new source file (14 recor
 | Build | `npm run build` | exit 0; 1005/1005; `/library/design-critique` prerendered | PASS |
 | Entry review | `entry-review.cjs design-critique` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: prototyping published, on `bd52dfd` + tree
+
+Change impact: one new entry, a new source file (8 records, two existing records reused), a second plate in `practice-sheets.tsx`, one register record, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <8 ids>` | 6 doi-verified, 2 url-reachable | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts prototyping` | no integrity problems; 10 references all verified | PASS |
+| Check | `npm run check` | exit 0; 693/693 tests | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Design Practice & Technical Literacy: 2 published, 20 planned | PASS |
+| Plate | `render-plates.tsx prototyping`, light + dark | corner labels and questions clear of the triangle; markers clear of text; marker 4 in ink (accent reserved) | PASS |
+| Build | `npm run build` | exit 0; 1006/1006; `/library/prototyping` prerendered | PASS |
+| Entry review | `entry-review.cjs prototyping` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |

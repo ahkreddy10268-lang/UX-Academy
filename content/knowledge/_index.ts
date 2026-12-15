@@ -124,27 +124,28 @@ import m120 from "./metrics/sample-size-estimation";
 import m121 from "./metrics/system-usability-scale";
 import m122 from "./metrics/task-success-rate";
 import m123 from "./practice/design-critique";
-import m124 from "./psychology/affordances";
-import m125 from "./psychology/cognitive-load-theory";
-import m126 from "./psychology/gulfs-of-execution-and-evaluation";
-import m127 from "./psychology/mental-models";
-import m128 from "./psychology/recognition-over-recall";
-import m129 from "./psychology/signifiers";
-import m130 from "./psychology/working-memory-model";
-import m131 from "./research/ab-testing";
-import m132 from "./research/card-sorting";
-import m133 from "./research/cognitive-walkthrough";
-import m134 from "./research/contextual-inquiry";
-import m135 from "./research/heuristic-evaluation";
-import m136 from "./research/in-depth-interviews";
-import m137 from "./research/think-aloud-protocol";
-import m138 from "./research/tree-testing";
-import m139 from "./research/usability-testing";
-import m140 from "./service/service-blueprints";
-import m141 from "./service/service-design";
-import m142 from "./type-colour/colour-contrast-ratio";
-import m143 from "./type-colour/modular-type-scale";
-import m144 from "./visual/visual-hierarchy";
+import m124 from "./practice/prototyping";
+import m125 from "./psychology/affordances";
+import m126 from "./psychology/cognitive-load-theory";
+import m127 from "./psychology/gulfs-of-execution-and-evaluation";
+import m128 from "./psychology/mental-models";
+import m129 from "./psychology/recognition-over-recall";
+import m130 from "./psychology/signifiers";
+import m131 from "./psychology/working-memory-model";
+import m132 from "./research/ab-testing";
+import m133 from "./research/card-sorting";
+import m134 from "./research/cognitive-walkthrough";
+import m135 from "./research/contextual-inquiry";
+import m136 from "./research/heuristic-evaluation";
+import m137 from "./research/in-depth-interviews";
+import m138 from "./research/think-aloud-protocol";
+import m139 from "./research/tree-testing";
+import m140 from "./research/usability-testing";
+import m141 from "./service/service-blueprints";
+import m142 from "./service/service-design";
+import m143 from "./type-colour/colour-contrast-ratio";
+import m144 from "./type-colour/modular-type-scale";
+import m145 from "./visual/visual-hierarchy";
 
 export const rawEntries: KnowledgeEntryInput[] = [
   m0,
@@ -291,5 +292,6 @@ export const rawEntries: KnowledgeEntryInput[] = [
   m141,
   m142,
   m143,
-  m144
+  m144,
+  m145
 ];

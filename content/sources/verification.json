@@ -607,6 +607,14 @@
     "checkedAt": "2026-11-19",
     "httpStatus": 200
   },
+  "camburn-et-al-2017": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Design prototyping methods: state of the art in strategies, techniques, and guidelines",
+    "registeredYear": 2017,
+    "registeredContainer": "Design Science",
+    "similarity": 1
+  },
   "carbon-2x-grid": {
     "status": "url-reachable",
     "checkedAt": "2026-11-24",
@@ -1615,6 +1623,11 @@
     "checkedAt": "2026-11-19",
     "httpStatus": 200
   },
+  "govuk-making-prototypes": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "govuk-manage-existing-content": {
     "status": "url-reachable",
     "checkedAt": "2026-11-16",
@@ -2059,6 +2072,14 @@
     "registeredTitle": "Principles of mixed-initiative user interfaces",
     "registeredYear": 1999,
     "registeredContainer": "Proceedings of the SIGCHI conference on Human factors in computing systems the CHI is the limit - CHI '99",
+    "similarity": 1
+  },
+  "houde-hill-1997": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "What do Prototypes Prototype?",
+    "registeredYear": 1997,
+    "registeredContainer": "Handbook of Human-Computer Interaction",
     "similarity": 1
   },
   "hull-1932": {
@@ -2643,6 +2664,14 @@
     "registeredTitle": "Giving Debiasing Away: Can Psychological Research on Correcting Cognitive Errors Promote Human Welfare?",
     "registeredYear": 2009,
     "registeredContainer": "Perspectives on Psychological Science",
+    "similarity": 1
+  },
+  "lim-stolterman-tenenberg-2008": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "The anatomy of prototypes: Prototypes as filters, prototypes as manifestations of design ideas",
+    "registeredYear": 2008,
+    "registeredContainer": "ACM Transactions on Computer-Human Interaction",
     "similarity": 1
   },
   "loewenstein-prelec-1993": {
@@ -3742,6 +3771,11 @@
     "registeredContainer": "Frontiers in Neuroscience",
     "similarity": 1
   },
+  "pernice-2016-prototype-fidelity": {
+    "status": "url-reachable",
+    "checkedAt": "2026-12-15",
+    "httpStatus": 200
+  },
   "pernice-2017-f-pattern": {
     "status": "url-reachable",
     "checkedAt": "2026-11-03",
@@ -4783,6 +4817,22 @@
     "registeredContainer": "Human Factors: The Journal of the Human Factors and Ergonomics Society",
     "similarity": 1
   },
+  "virzi-sokolov-karis-1996": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Usability problem identification using both low- and high-fidelity prototypes",
+    "registeredYear": 1996,
+    "registeredContainer": "Proceedings of the SIGCHI conference on Human factors in computing systems common ground - CHI '96",
+    "similarity": 1
+  },
+  "viswanathan-linsey-2013": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "Role of Sunk Cost in Engineering Idea Generation: An Experimental Investigation",
+    "registeredYear": 2013,
+    "registeredContainer": "Journal of Mechanical Design",
+    "similarity": 1
+  },
   "von-restorff-1933": {
     "status": "doi-verified",
     "checkedAt": "2026-11-03",
@@ -4973,6 +5023,14 @@
     "registeredTitle": "A meta-analysis of loss aversion in risky contexts",
     "registeredYear": 2024,
     "registeredContainer": "Journal of Economic Psychology",
+    "similarity": 1
+  },
+  "walker-takayama-landay-2002": {
+    "status": "doi-verified",
+    "checkedAt": "2026-12-15",
+    "registeredTitle": "High-Fidelity or Low-Fidelity, Paper or Computer? Choosing Attributes when Testing Web Prototypes",
+    "registeredYear": 2002,
+    "registeredContainer": "Proceedings of the Human Factors and Ergonomics Society Annual Meeting",
     "similarity": 1
   },
   "wason-1960": {

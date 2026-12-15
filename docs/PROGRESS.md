@@ -740,3 +740,11 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - New source file `content/sources/critique.ts` (14 records); new plate file `practice-sheets.tsx`.
 - All gates and suites PASS; build 1005/1005.
 - **Next:** `prototyping` (Design Practice), starting with source research; it completes Block B.
+
+## Session 78 (cont.) — Block B: Prototyping published; Block B complete (2026-12-15)
+
+- New `technique` entry `prototyping` (Design Practice › Professional practice & documentation). What prototypes prototype — role, look and feel, implementation, integration (Houde & Hill 1997, read in full); fidelity by interactivity, visuals and content, Wizard of Oz and paper testing (Pernice 2016); low versus high fidelity in usability testing (Virzi, Sokolov & Karis 1996; Walker, Takayama & Landay 2002); parallel prototyping and sunk-cost fixation (Dow et al. 2010; Viswanathan & Linsey 2013); prototypes as filters and manifestations (Lim, Stolterman & Tenenberg 2008); objectives and prototyping cultures (Camburn et al. 2017); code prototypes in public services (GOV.UK).
+- New source file `content/sources/prototyping.ts` (8 records); second plate in `practice-sheets.tsx`.
+- All gates and suites PASS; build 1006/1006.
+- **Block B complete:** all five previously empty subjects (Service Design, Data Visualisation, Ethical & Responsible Design, Emerging, Design Practice) have their foundation and practical entries.
+- **Next:** owner decision on a PR and merge of `claude/domain-completion-20261123` to `main`.

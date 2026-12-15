@@ -838,7 +838,7 @@ How design work actually gets done, documented and built.
 - ◻️ UX Portfolio — *Technique* · `ux-portfolio`
 - ◻️ Stakeholder Communication — *Technique* · `stakeholder-communication`
 - ◻️ Design Collaboration — *Technique* · `design-collaboration`
-- ◻️ Prototyping — *Technique* · `prototyping`
+- ✅ Prototyping — *Technique* · `prototyping`
 - ◻️ Interaction Specifications — *Technique* · `interaction-specifications`
 - ◻️ Design-to-Development Handoff — *Strategy* · `design-to-development-handoff`
 

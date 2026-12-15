@@ -23,10 +23,11 @@ import m19 from "./human-ai";
 import m20 from "./interaction-models";
 import m21 from "./interaction-principles";
 import m22 from "./measurement";
-import m23 from "./research-methods";
-import m24 from "./resources";
-import m25 from "./service-design";
-import m26 from "./ux-writing";
+import m23 from "./prototyping";
+import m24 from "./research-methods";
+import m25 from "./resources";
+import m26 from "./service-design";
+import m27 from "./ux-writing";
 
 export const rawSources: Source[] = [
   ...m0,
@@ -55,5 +56,6 @@ export const rawSources: Source[] = [
   ...m23,
   ...m24,
   ...m25,
-  ...m26
+  ...m26,
+  ...m27
 ];

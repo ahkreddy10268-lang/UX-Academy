@@ -88,5 +88,51 @@ export const designCritiquePlate: IllustrationEntry = {
   ),
 };
 
-const plates: IllustrationEntry[] = [designCritiquePlate];
+/* Prototyping: Houde and Hill's three classes of design question, with illustrative prototypes placed by what they explore. */
+const PR_R: [number, number] = [200, 62];
+const PR_I: [number, number] = [70, 232];
+const PR_L: [number, number] = [330, 232];
+
+export const prototypingPlate: IllustrationEntry = {
+  slug: "prototyping",
+  title: "Prototyping plate",
+  canvas: "sheet",
+  description:
+    "A triangle after Houde and Hill's model of what prototypes prototype. Its top corner is labelled Role, 'What is it for?'; its bottom-left corner Implementation, 'How will it work?'; its bottom-right corner Look and feel, 'What is it like?'. Four numbered markers place illustrative prototypes for a meal-planning app by the question each explores: 1 near Role, 2 near Look and feel, 3 near Implementation, and 4 in the centre, where all three are combined.",
+  key: [
+    { n: "1", label: "Role", detail: "a paper storyboard of a family planning the week's meals: is the app useful in their routine at all?" },
+    { n: "2", label: "Look and feel", detail: "a clickable mock-up of the weekly plan screen: can people read and change it?" },
+    { n: "3", label: "Implementation", detail: "a rough code test of a recipe search: is it fast enough on a phone?" },
+    { n: "4", label: "Integration", detail: "a working prototype that combines all three; the most realistic and the slowest to build" },
+  ],
+  Art: () => (
+    <g>
+      <path d={`M${PR_R[0]} ${PR_R[1]} L${PR_L[0]} ${PR_L[1]} L${PR_I[0]} ${PR_I[1]} Z`} fill={S.soft} stroke={S.ruleStrong} strokeWidth="1" {...hair} />
+      <UiText x={200} y={30} size={T.strong} weight={600} anchor="middle">
+        Role
+      </UiText>
+      <UiText x={200} y={48} tone="ink2" anchor="middle">
+        What is it for?
+      </UiText>
+      <UiText x={70} y={256} size={T.strong} weight={600} anchor="middle">
+        Implementation
+      </UiText>
+      <UiText x={70} y={276} tone="ink2" anchor="middle">
+        How will it work?
+      </UiText>
+      <UiText x={330} y={256} size={T.strong} weight={600} anchor="middle">
+        Look and feel
+      </UiText>
+      <UiText x={330} y={276} tone="ink2" anchor="middle">
+        What is it like?
+      </UiText>
+      <Marker x={200} y={100} n={1} />
+      <Marker x={286} y={212} n={2} />
+      <Marker x={114} y={212} n={3} />
+      <Marker x={200} y={175} n={4} />
+    </g>
+  ),
+};
+
+const plates: IllustrationEntry[] = [designCritiquePlate, prototypingPlate];
 export default plates;
