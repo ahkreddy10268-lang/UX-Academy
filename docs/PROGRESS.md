@@ -690,3 +690,10 @@ Owner: review the D1-7 commit; decide D1-8 (path recommendations) and A11Y-1. Co
 - New plate `serviceBlueprintsPlate` in `service-sheets.tsx`; register record `ux-process` / `relationship`.
 - All gates and suites PASS; build 1002/1002. The Service Design subject pair is complete.
 - **Next:** `graphical-perception` (Data Visualisation), starting with source research.
+
+## Session 78 (cont.) — Block B: Graphical Perception published (2026-12-15)
+
+- New `theory` entry `graphical-perception` (subject: Data Visualisation, previously empty). Cleveland & McGill (1984) read in the theory and experiment sections: ten elementary perceptual tasks, the six-rank ordering with its ties, the psychophysical basis (Stevens' power law, Weber's law and the framed rectangle), and the two experiments. Replication and follow-ups: Heer & Bostock 2010 (read), Talbot, Setlur & Anand 2014; disputes over pies (Spence & Lewandowsky 1991; Skau & Kosara 2016); task and data dependence (Kim & Heer 2018); ensemble coding (Szafir et al. 2016); "beyond precision" (Bertini, Correll & Franconeri 2020); Mackinlay's APT (1986).
+- New source file `content/sources/dataviz.ts`; new plate file `components/illustrations/concepts/dataviz-sheets.tsx`; back-link from `webers-law`.
+- All gates and suites PASS; build 1002/1002.
+- **Next:** `chart-selection`.

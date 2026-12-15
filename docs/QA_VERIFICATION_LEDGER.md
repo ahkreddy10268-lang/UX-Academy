@@ -1253,3 +1253,21 @@ Change impact: one new entry, 4 source records appended to an existing source fi
 | Build | `npm run build` | exit 0; 1002/1002 | PASS |
 | Entry review | `entry-review.cjs service-blueprints` | 8/8 | PASS |
 | Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+## 2026-12-15 — Block B: graphical-perception published, on `ba4cdda` + tree (committed as `b2455a4`)
+
+Change impact: one new entry in a previously empty subject, a new source file (10 records), a new plate file registered in the plate fragments, one register record, one back-link in `webers-law`, generated docs. Full gate sequence and all site-wide suites run against `next start`.
+
+| Check | Command | Result | Verdict |
+|---|---|---|---|
+| Sources | `npm run sources:verify -- <10 ids>` | 10 doi-verified; Cleveland & McGill 1984 pp. 531–539, 542 read; Heer & Bostock 2010 relevant sections read; others at abstract level | PASS |
+| Integrity | `npx tsx scripts/entry-integrity.ts graphical-perception webers-law` | no integrity problems | PASS |
+| Check | `npm run check` | exit 0; 679/679 tests, typecheck, lint | PASS |
+| Taxonomy | `npm run test:taxonomy` | exit 0; all pass | PASS |
+| Generated docs | `npm run docs:generate` | Data Visualisation: 1 published, 16 planned | PASS |
+| Plate | `render-plates.tsx graphical-perception`, light + dark | reads correctly; no marker on text (after separating the header labels and shortening the angle arms) | PASS |
+| Build | `npm run build` | exit 0; 1002/1002; `/library/graphical-perception` prerendered | PASS |
+| Entry review | `entry-review.cjs graphical-perception` | 8/8 | PASS |
+| Suites | e2e, e2e-redesign, keyboard, devices, atlas, colour-studio, crawl, a11y | 44/44, 66/66, 45/45, 155/155, 36/36, 46/46, 0 problems, 0 violations | PASS |
+
+Note: the doc-update script for this entry stopped after the scope and state edits, so `b2455a4` went out without the PROGRESS and ledger rows; they were added in the follow-up docs commit. Content and code were unaffected.
